@@ -1,0 +1,2021 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F7F3EB">
+<meta name="description" content="赣美版二年级下册艺术教师工作台 iPhone 版：20 课课件、教案、课堂游戏与江西文化素材">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="赣美艺术">
+<meta name="format-detection" content="telephone=no">
+<title>赣美艺术·教师工作台 iPhone 版</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<style>
+:root{--blue:#2F6B9A;--deep:#1F4A6E;--red:#C05038;--gold:#C79A3B;--green:#3E7D64;--leaf:#6FA287;--pink:#C97B92;--purple:#7A6AA8;--cream:#F7F3EB;--paper:#FDFBF7;--ink:#22303A;--mut:#7C7668;--line:#DDD3BF}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;font-size:16px}
+h1,h2,h3,.serif{font-family:"Songti SC","STSong","SimSun",serif}
+button{font:inherit;cursor:pointer;border:0;border-radius:5px}
+input,textarea,select{font:inherit;border:1.5px solid var(--line);border-radius:5px;padding:11px 12px;background:#fff;width:100%}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.hero{background:var(--blue);color:#fff;padding:calc(18px + env(safe-area-inset-top)) 18px 0;position:relative;overflow:hidden}
+.hero h1{margin:0;font-size:27px;letter-spacing:1px}
+.hero .sub{opacity:.92;margin:6px 0 14px;font-size:14px}
+.seal{display:inline-grid;place-items:center;width:46px;height:46px;background:var(--red);border-radius:5px;font-family:"Songti SC",serif;font-size:19px;line-height:1.05;vertical-align:-12px;margin-right:10px;border:2px solid #ffffff55}
+.stats{display:flex;gap:10px;padding-bottom:16px;position:relative;z-index:2}
+.stat{background:#ffffff22;border-radius:5px;padding:9px 12px;min-width:74px}
+.stat b{font-size:21px;display:block}.stat span{font-size:12px;opacity:.92}
+.hills{display:block;width:calc(100% + 36px);margin:0 -18px;height:44px}
+main{max-width:1080px;margin:0 auto;padding:16px 14px 96px}
+.view{display:none}.view.on{display:block}
+.search{margin:4px 0 14px}
+.unit{font-size:19px;margin:20px 2px 10px}
+.unit::before{content:"☁ ";color:var(--red)}
+.grid{display:grid;gap:11px}
+.card{background:var(--paper);border:1.5px solid var(--line);border-radius:5px;padding:14px;box-shadow:0 2px 0 #DDD3BF}
+.lesson{display:flex;gap:12px;align-items:center;text-align:left;width:100%;background:var(--paper);border:1.5px solid var(--line);padding:13px;box-shadow:0 2px 0 #DDD3BF}
+.no{flex:0 0 46px;height:46px;display:grid;place-items:center;color:#fff;font-family:"Songti SC",serif;font-size:21px;border-radius:5px}
+.lesson h3{margin:0 0 4px;font-size:17.5px}
+.lesson p{margin:0;color:var(--mut);font-size:13.5px;line-height:1.45}
+.tag{display:inline-block;padding:2px 8px;border-radius:5px;font-size:12px;color:#fff;margin-left:6px;vertical-align:2px}
+.gamechip{margin-left:auto;flex:0 0 auto;background:#EDF2EC;color:#1e7a57;padding:7px 10px;border-radius:5px;font-size:13px;font-weight:600}
+nav.tabs{position:fixed;left:0;right:0;bottom:0;background:#FDFBF7f2;backdrop-filter:blur(8px);border-top:1.5px solid var(--line);display:flex;padding:7px 8px calc(7px + env(safe-area-inset-bottom));z-index:20}
+nav.tabs button{flex:1;background:none;padding:8px 2px;color:var(--mut);font-size:13.5px;border-radius:5px}
+nav.tabs button b{display:block;font-size:21px;line-height:1.15}
+nav.tabs button.on{color:#fff}
+.back{background:#fff;border:1.5px solid var(--line);padding:9px 14px;font-weight:600}
+.sec{margin-top:13px}.sec h3{margin:0 0 7px;font-size:18px}.sec p{margin:0;line-height:1.65}
+.btn{padding:12px 16px;color:#fff;font-weight:700;background:var(--red)}
+.btn.blue{background:var(--blue)}.btn.green{background:var(--green)}.btn.gold{background:var(--gold);color:#4A3A1E}.btn.ghost{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
+.row{display:flex;gap:10px;flex-wrap:wrap}.row>*{flex:1}
+label.f{display:block;margin:11px 0 5px;font-weight:700;font-size:14px}
+textarea{min-height:74px;resize:vertical}
+.opt{display:block;width:100%;text-align:left;background:#fff;border:1.5px solid var(--line);padding:13px;margin:9px 0}
+.opt.right{background:#EDF2EC;border-color:var(--green)}.opt.wrong{background:#F7ECE8;border-color:var(--red)}
+.feedback{font-weight:700;min-height:24px;margin-top:8px}
+.ggrid{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}
+.gbtn{padding:18px 6px;color:#fff;font-weight:800;font-size:15.5px;min-height:86px}
+.gbtn b{display:block;font-size:30px;margin-bottom:6px}
+.flip{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.flip button{aspect-ratio:.82;background:var(--blue);color:#fff;font-size:30px;border-radius:5px}
+.flip button.open{background:#fff;color:var(--ink);border:2px solid var(--gold)}
+.flip button.done{background:#EDF2EC;border:2px solid var(--green)}
+.swatch{height:120px;border-radius:5px;border:2px solid var(--line);display:grid;place-items:center;font-weight:800;font-size:19px}
+.mixrow{display:flex;gap:9px;margin:12px 0}.mixrow button{flex:1;padding:15px 0;color:#fff;font-weight:800}
+.seq{font-size:42px;letter-spacing:8px;text-align:center;padding:14px 0}
+.dice{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;text-align:center}
+.dice .d{background:#fff;border:2px solid var(--line);border-radius:5px;padding:16px 4px;font-weight:800;min-height:96px}
+.dice .d b{display:block;font-size:34px;margin-bottom:6px}
+.teams{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.team{color:#fff;border-radius:5px;padding:14px;text-align:center}
+.team .stars{font-size:25px;letter-spacing:2px;min-height:34px;word-break:break-all}
+.team button{background:#ffffff33;color:#fff;padding:10px 18px;font-weight:800;margin:4px}
+.mat h3{margin:0 0 4px}.mat p{margin:3px 0;color:var(--mut);line-height:1.55;font-size:14.5px}
+.rub{display:flex;gap:11px;align-items:flex-start}
+.rub input{width:24px;height:24px;flex:0 0 auto;accent-color:var(--green)}
+.score{font-size:40px;font-weight:900;color:var(--red)}
+.bar{height:16px;background:#EAE0CC;border-radius:5px;overflow:hidden}.bar i{display:block;height:100%;background:var(--green);width:0;transition:width .3s}
+.small{font-size:13px;color:var(--mut);line-height:1.6}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:92px;background:var(--deep);color:#fff;padding:11px 18px;border-radius:5px;opacity:0;pointer-events:none;transition:.25s;z-index:30;max-width:88vw;text-align:center}
+.toast.on{opacity:1}
+@media(min-width:760px){
+ main{padding-bottom:40px}
+ .grid{grid-template-columns:1fr 1fr}
+ .ggrid{grid-template-columns:repeat(4,1fr)}
+ nav.tabs{top:0;bottom:auto;left:auto;right:22px;background:none;border:0;backdrop-filter:none;padding-top:20px}
+ nav.tabs button{flex:0 0 auto;padding:10px 16px;color:#fff;font-size:15px}
+ nav.tabs button b{display:none}
+ nav.tabs button.on{background:#ffffff33}
+ .hero h1{font-size:34px}
+ .toast{bottom:30px}
+}
+
+/* ===== 游戏视觉系统 v2：童趣国风插画风 ===== */
+.gmenu{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.gcard{position:relative;border:0;border-radius:5px;padding:14px 6px 12px;color:#fff;text-align:center;overflow:hidden;box-shadow:0 4px 0 rgba(0,0,0,.18);transition:transform .12s}
+.gcard:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(0,0,0,.18)}
+.gcard svg{width:62px;height:62px;display:block;margin:0 auto 6px;filter:drop-shadow(0 3px 0 rgba(0,0,0,.15))}
+.gcard b{font-size:16.5px;display:block;letter-spacing:1px}
+.gcard span{font-size:11.5px;opacity:.92}
+.gcard::after{content:"";position:absolute;inset:auto -14px -26px auto;width:74px;height:74px;border-radius:5px;background:#ffffff26}
+.stage{position:relative;border-radius:5px;overflow:hidden;border:2px solid var(--line);box-shadow:0 4px 0 #DDD3BF;background:#FDFBF7}
+.stage .scene{position:relative;padding:16px 16px 8px;color:#fff}
+.stage .scene svg.bg{position:absolute;inset:0;width:100%;height:100%}
+.stage .scene>*{position:relative;z-index:2}
+.stage h3{margin:0;font-size:23px;letter-spacing:1px}
+.stage .body{padding:16px}
+.mascot{display:flex;gap:11px;align-items:flex-end;margin:2px 0 13px}
+.mascot svg{width:64px;height:64px;flex:0 0 auto;animation:bob 1.6s ease-in-out infinite}
+.bubble{background:#fff;border:2px solid var(--line);border-radius:5px;padding:10px 13px;line-height:1.55;position:relative;flex:1}
+.bubble::before{content:"";position:absolute;left:-9px;bottom:14px;width:14px;height:14px;background:#fff;border-left:2px solid var(--line);border-bottom:2px solid var(--line);transform:rotate(45deg)}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes pop{0%{transform:scale(.6)}60%{transform:scale(1.12)}100%{transform:scale(1)}}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+@keyframes roll{0%{transform:rotate(0) scale(1)}30%{transform:rotate(-14deg) scale(1.15)}60%{transform:rotate(12deg) scale(1.08)}100%{transform:rotate(0) scale(1)}}
+.pop{animation:pop .35s ease}.shake{animation:shake .35s ease}.rolling{animation:roll .55s ease}
+.hud{display:flex;gap:9px;margin-bottom:13px}
+.hud div{flex:1;text-align:center;background:#F7F1E3;border:2px solid #f3dfae;border-radius:5px;padding:8px 2px;font-weight:800}
+.hud small{display:block;font-weight:600;color:var(--mut);font-size:11.5px}
+.bigbtn{display:block;width:100%;padding:16px;color:#fff;font-weight:900;font-size:18px;letter-spacing:2px;border-radius:5px;box-shadow:0 4px 0 rgba(0,0,0,.2);margin-top:14px}
+.bigbtn:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(0,0,0,.2)}
+.qopt{display:flex;align-items:center;gap:11px;width:100%;text-align:left;background:#fff;border:2.5px solid var(--line);border-radius:5px;padding:14px;margin:10px 0;font-size:16.5px;font-weight:600;box-shadow:0 3px 0 #DDD3BF}
+.qopt .abc{flex:0 0 34px;height:34px;display:grid;place-items:center;border-radius:5px;color:#fff;font-weight:900}
+.qopt.right{background:#EDF2EC;border-color:var(--green)}
+.qopt.wrong{background:#F7ECE8;border-color:var(--red)}
+.timerbar{height:11px;background:#EAE0CC;border-radius:5px;overflow:hidden;margin:10px 0}
+.timerbar i{display:block;height:100%;background:var(--gold);transition:width 1s linear}
+.flipgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;perspective:700px}
+.fcard{aspect-ratio:.8;border:0;background:none;padding:0;position:relative;transform-style:preserve-3d;transition:transform .45s}
+.fcard .face{position:absolute;inset:0;display:grid;place-items:center;border-radius:5px;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.fcard .back{background:var(--blue);border:3px solid #fff;box-shadow:0 3px 0 rgba(0,0,0,.2)}
+.fcard .back svg{width:72%;height:72%}
+.fcard .front{background:#fff;border:3px solid var(--gold);transform:rotateY(180deg)}
+.fcard .front svg{width:82%;height:82%}
+.fcard.open{transform:rotateY(180deg)}
+.fcard.done .front{background:#EDF2EC;border-color:var(--green)}
+.pots{display:grid;grid-template-columns:repeat(5,1fr);gap:9px;margin:14px 0}
+.pot{border:0;background:none;padding:0;text-align:center;font-weight:800}
+.pot svg{width:100%;max-width:74px;display:block;margin:0 auto;transition:transform .12s}
+.pot:active svg{transform:translateY(4px) rotate(-7deg)}
+.bowlwrap{text-align:center}
+.bowlwrap svg{width:min(250px,72vw)}
+.target{display:inline-flex;align-items:center;gap:8px;background:#F7F1E3;border:2px dashed var(--gold);border-radius:5px;padding:8px 13px;font-weight:800}
+.target i{width:26px;height:26px;border-radius:5px;display:inline-block;border:2px solid #fff;box-shadow:0 0 0 2px var(--line)}
+.patrow{display:flex;gap:9px;justify-content:center;flex-wrap:wrap;margin:14px 0}
+.pat{width:56px;height:56px;background:#fff;border:2.5px solid var(--line);border-radius:5px;display:grid;place-items:center}
+.pat svg{width:44px;height:44px}
+.pat.q{border-style:dashed;border-color:var(--gold);font-size:27px;font-weight:900;color:var(--gold);animation:bob 1.2s ease-in-out infinite}
+.patopts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.patopts button{background:#fff;border:2.5px solid var(--line);border-radius:5px;padding:9px 0;box-shadow:0 3px 0 #DDD3BF}
+.patopts svg{width:50px;height:50px}
+.patopts button.right{background:#EDF2EC;border-color:var(--green)}
+.patopts button.wrong{background:#F7ECE8;border-color:var(--red)}
+.dicerow{display:grid;grid-template-columns:repeat(3,1fr);gap:11px;text-align:center}
+.die{background:#fff;border:3px solid var(--line);border-radius:5px;padding:13px 4px 11px;box-shadow:0 4px 0 #DDD3BF}
+.die svg{width:64px;height:64px}
+.die b{display:block;font-size:17px;margin-top:5px}
+.die small{color:var(--mut)}
+.prompt{background:#F7F1E3;border:2px dashed var(--gold);border-radius:5px;padding:13px;line-height:1.65;margin-top:14px;font-size:16.5px}
+.teamgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.teamcard{border-radius:5px;color:#fff;padding:14px 10px;text-align:center;box-shadow:0 4px 0 rgba(0,0,0,.18);position:relative;overflow:hidden}
+.teamcard svg{width:70px;height:70px}
+.teamcard .tstars{font-size:21px;min-height:30px;letter-spacing:2px;word-break:break-all;line-height:1.35}
+.teamcard .score2{font-size:15px;font-weight:800;opacity:.95}
+.teamcard button{background:#fff;color:var(--ink);font-weight:900;padding:11px 17px;margin:7px 3px 0;border-radius:5px;box-shadow:0 3px 0 rgba(0,0,0,.22)}
+.teamcard button:active{transform:translateY(2px)}
+.crown{position:absolute;top:7px;right:9px;font-size:25px}
+.findgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.findgrid button{background:#fff;border:2.5px solid var(--line);border-radius:5px;padding:8px 0;box-shadow:0 3px 0 #DDD3BF}
+.findgrid svg{width:54px;height:54px}
+.findgrid button.right{background:#EDF2EC;border-color:var(--green)}
+.findgrid button.wrong{background:#F7ECE8;border-color:var(--red)}
+.shadowbox{text-align:center;background:#F7F3EB;border:2.5px dashed var(--gold);border-radius:5px;padding:18px 0 10px}
+.shadowbox svg{width:150px;height:150px}
+.shadowbox .sil{filter:brightness(0);opacity:.82}
+.drawwrap{text-align:center}
+#drawcv{width:100%;max-width:460px;aspect-ratio:1;background:#fff;border:3px solid var(--line);border-radius:5px;touch-action:none}
+.palette{display:flex;gap:9px;justify-content:center;margin:13px 0;flex-wrap:wrap}
+.palette button{width:44px;height:44px;border-radius:5px;border:3px solid #fff;box-shadow:0 0 0 2px var(--line)}
+.palette button.on{box-shadow:0 0 0 3.5px var(--ink);transform:scale(1.12)}
+.confetti{position:fixed;top:-4vh;width:11px;height:16px;z-index:60;pointer-events:none;animation:fall linear forwards;border-radius:5px}
+@media(min-width:760px){.gmenu{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:400px){.gmenu{grid-template-columns:repeat(3,1fr);gap:9px}.gcard svg{width:50px;height:50px}.gcard b{font-size:14.5px}}
+
+/* ===== iPhone 专属适配 ===== */
+html{-webkit-text-size-adjust:100%}
+body{-webkit-font-smoothing:antialiased;overscroll-behavior-y:none}
+input,textarea,select{font-size:16px} /* 防 iOS 聚焦自动放大 */
+button{min-height:44px;-webkit-touch-callout:none;touch-action:manipulation}
+button:active{filter:brightness(.96)}
+nav.tabs{padding-bottom:calc(7px + env(safe-area-inset-bottom))}
+nav.tabs button{min-height:52px}
+main{padding-bottom:calc(104px + env(safe-area-inset-bottom))}
+.toast{bottom:calc(96px + env(safe-area-inset-bottom))}
+.install{display:none;margin:14px 14px 0;background:#FDFBF7;border:2px solid var(--gold);
+ border-radius:5px;padding:14px;box-shadow:0 3px 0 #DDD3BF;max-width:1052px}
+@media(min-width:1080px){.install{margin-left:auto;margin-right:auto}}
+.install.on{display:block}
+.install h3{margin:0 0 6px;font-size:17px}
+.install p{margin:0 0 11px;line-height:1.6;font-size:14.5px;color:var(--mut)}
+.install .row button{flex:1}
+.share-ico{display:inline-grid;place-items:center;width:24px;height:24px;background:var(--blue);
+ color:#fff;border-radius:5px;font-size:14px;vertical-align:-6px;margin:0 2px}
+@media(max-width:430px){
+ .hero{padding-left:16px;padding-right:16px}
+ .hero h1{font-size:23px}
+ .seal{width:42px;height:42px;font-size:17px}
+ .hero .sub{font-size:13px;line-height:1.55}
+ .stats{gap:8px}.stat{flex:1;min-width:0;padding:8px 9px}
+ .stat b{font-size:17px;white-space:nowrap}
+ main{padding-left:12px;padding-right:12px}
+ .lesson{padding:12px;gap:10px}
+ .lesson h3{font-size:16.5px}
+ .gamechip{padding:6px 8px;font-size:12px}
+ .gmenu{gap:9px}
+ .row{gap:8px}
+ .btn{padding:12px 10px}
+}
+@media(max-width:360px){.gamechip{display:none}.hero h1{font-size:21px}}
+
+/* ===== v2 赣江雅集 · 东方现代设计系统 ===== */
+:root{--blue:#2F6B9A;--deep:#1F4A6E;--red:#C05038;--gold:#C79A3B;--green:#3E7D64;
+ --leaf:#6FA287;--pink:#C97B92;--purple:#7A6AA8;--cream:#F7F3EB;--paper:#FDFBF7;
+ --ink:#22303A;--mut:#7C7668;--line:#DDD3BF}
+body{background:var(--cream);letter-spacing:.01em}
+::selection{background:#D7E4EC}
+
+/* 页眉 */
+.hero{background:var(--cream);color:var(--ink);
+ padding:calc(26px + env(safe-area-inset-top)) 22px 0;overflow:hidden}
+.hero-top{display:flex;justify-content:space-between;align-items:center}
+.eyebrow{font-size:12px;letter-spacing:.42em;color:var(--mut)}
+.seal{width:36px;height:36px;font-size:13px;letter-spacing:.14em;margin:0;
+ background:var(--red);border:0;border-radius:5px;vertical-align:0}
+.hero-main{display:flex;justify-content:space-between;align-items:flex-start;margin-top:26px}
+.hero h1{font-size:44px;font-weight:600;letter-spacing:.14em;line-height:1.15;color:var(--ink)}
+.hero-en{margin-top:10px;font-size:10.5px;letter-spacing:.38em;color:var(--gold)}
+.hero .sub{margin:16px 0 0;font-size:14px;line-height:1.9;color:var(--mut);opacity:1}
+.vertical{writing-mode:vertical-rl;font-family:"Songti SC","STSong",serif;
+ font-size:14px;letter-spacing:.52em;color:var(--deep);padding-top:6px}
+.landscape{display:block;width:calc(100% + 44px);margin:20px -22px 0;height:96px}
+.stats{display:flex;gap:0;padding:18px 0 20px;border-top:1px solid var(--line)}
+.stat{flex:1;background:none;border-radius:5px;padding:0 14px;min-width:0}
+.stat:first-child{padding-left:0}
+.stat + .stat{border-left:1px solid var(--line)}
+.stat b{font-family:"Songti SC","STSong",serif;font-size:21px;font-weight:600;
+ color:var(--deep);letter-spacing:.06em}
+.stat span{font-size:11.5px;color:var(--mut);letter-spacing:.08em;opacity:1}
+
+/* 版面与标题 */
+main{padding:22px 18px calc(112px + env(safe-area-inset-bottom))}
+.view > h2{font-size:26px;font-weight:600;letter-spacing:.12em;margin:4px 0 20px}
+.view > h2::after{content:"";display:block;width:38px;height:2px;background:var(--gold);margin-top:12px}
+.view > h3{letter-spacing:.1em}
+.unit{display:flex;align-items:center;gap:16px;font-size:18px;font-weight:600;
+ letter-spacing:.14em;margin:30px 2px 14px;color:var(--ink)}
+.unit::before{content:"";width:7px;height:7px;background:var(--red);border-radius:5px;flex:0 0 auto}
+.unit::after{content:"";flex:1;height:1px;background:var(--line)}
+.grid{gap:12px}
+.small{color:var(--mut);line-height:1.75}
+
+/* 搜索与表单 */
+.search{height:52px;padding:0 18px;margin:2px 0 6px;background:var(--paper);
+ border:1px solid var(--line);box-shadow:none}
+input,textarea,select{border:1px solid var(--line);background:#fff;padding:13px 15px}
+input:focus,textarea:focus,select:focus{outline:none;border-color:var(--blue);
+ box-shadow:0 0 0 3px rgba(46,95,134,.13)}
+label.f{font-size:12.5px;letter-spacing:.18em;color:var(--mut);font-weight:600;margin:16px 0 7px}
+textarea{line-height:1.75}
+
+/* 卡片与课程 */
+.card{background:var(--paper);border:1px solid var(--line);padding:20px;
+ box-shadow:0 1px 3px rgba(34,48,58,.05)}
+.lesson{background:var(--paper);border:1px solid var(--line);padding:18px 16px;
+ gap:16px;align-items:flex-start;box-shadow:0 1px 3px rgba(34,48,58,.05)}
+.lesson:active{background:#FBF7EE}
+.no{flex:0 0 46px;height:46px;background:transparent;border:1px solid;
+ font-size:19px;font-weight:600}
+.lesson h3{font-family:"Songti SC","STSong",serif;font-size:17.5px;font-weight:600;
+ letter-spacing:.05em;margin:1px 0 6px;line-height:1.45}
+.lesson p{font-size:13.5px;line-height:1.7}
+.tag{background:transparent;border:1px solid;padding:2px 8px;font-size:11px;
+ letter-spacing:.12em;font-weight:600;vertical-align:3px}
+.gamechip{background:#EEF1EA;color:var(--green);border:1px solid #D9E0D2;
+ padding:6px 10px;font-size:12px;font-weight:600;letter-spacing:.06em;white-space:nowrap}
+.sec{margin-top:14px}
+.sec h3{font-size:17px;font-weight:600;letter-spacing:.1em;margin-bottom:10px;
+ padding-left:13px;position:relative}
+.sec h3::before{content:"";position:absolute;left:0;top:3px;bottom:3px;width:3px;
+ background:var(--gold);border-radius:5px}
+.sec p{line-height:1.85;color:#3A454E}
+.mat h3{font-family:"Songti SC","STSong",serif;letter-spacing:.06em}
+.mat p{line-height:1.75}
+
+/* 按钮 */
+.btn{padding:14px 16px;background:var(--deep);font-weight:600;letter-spacing:.1em;
+ box-shadow:none}
+.btn.blue{background:var(--deep)}
+.btn.green{background:var(--green)}
+.btn.gold{background:var(--gold);color:#fff}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.back{background:transparent;border:1px solid var(--line);padding:10px 18px;
+ letter-spacing:.1em;font-weight:600;color:var(--deep)}
+.bigbtn{box-shadow:none;letter-spacing:.22em;font-weight:700;padding:17px}
+.bigbtn:active{transform:none;filter:brightness(.95)}
+.row{gap:10px}
+
+/* 底部导航：细线图标 + 金线指示 */
+nav.tabs{background:rgba(253,251,247,.96);backdrop-filter:blur(14px);
+ -webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);
+ padding:6px 10px calc(6px + env(safe-area-inset-bottom))}
+nav.tabs button{position:relative;background:none;color:#9A937F;font-size:11.5px;
+ letter-spacing:.18em;padding:7px 2px 5px;font-weight:600}
+nav.tabs button b{display:block;line-height:1;margin-bottom:4px}
+nav.tabs button b svg{width:23px;height:23px}
+nav.tabs button.on{color:var(--deep);background:none}
+nav.tabs button.on::before{content:"";position:absolute;top:-7px;left:50%;
+ transform:translateX(-50%);width:26px;height:2px;background:var(--gold);border-radius:5px}
+
+/* 游戏：纸面卡 + 顶部色线 */
+.gmenu{gap:12px}
+.gcard{background:var(--paper);color:var(--ink);border:1px solid var(--line);
+ padding:20px 6px 15px;box-shadow:0 1px 3px rgba(34,48,58,.05)}
+.gcard::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--gc,var(--deep))}
+.gcard::after{display:none}
+.gcard:active{transform:none;background:#FBF7EE;box-shadow:0 1px 3px rgba(34,48,58,.05)}
+.gcard svg{width:58px;height:58px;filter:none;background:#F3EDE0;border-radius:5px;padding:7px}
+.gcard b{font-family:"Songti SC","STSong",serif;font-size:16px;font-weight:600;letter-spacing:.12em}
+.gcard span{color:var(--mut);font-size:11.5px;letter-spacing:.05em}
+.stage{border:1px solid var(--line);box-shadow:0 2px 8px rgba(34,48,58,.06);background:var(--paper)}
+.stage .scene{padding:22px 20px 16px}
+.stage h3{font-family:"Songti SC","STSong",serif;font-size:23px;font-weight:600;letter-spacing:.12em}
+.stage .body{padding:20px}
+.bubble{border:1px solid var(--line);line-height:1.75;padding:13px 16px}
+.bubble::before{border-left:1px solid var(--line);border-bottom:1px solid var(--line)}
+.hud div{background:#F7F1E3;border:1px solid var(--line);padding:10px 2px}
+.hud small{letter-spacing:.14em}
+.qopt{border:1px solid var(--line);box-shadow:none;padding:16px;letter-spacing:.03em}
+.qopt.right{background:#EDF2EC;border-color:var(--green)}
+.qopt.wrong{background:#F7ECE8;border-color:var(--red)}
+.opt{border:1px solid var(--line);padding:15px}
+.timerbar{height:6px;background:#EAE0CC}
+.timerbar i{background:var(--gold)}
+.fcard .back{border:1px solid var(--line);box-shadow:none}
+.fcard .front{border:1px solid var(--gold)}
+.pat,.die,.findgrid button,.patopts button{border:1px solid var(--line);box-shadow:none}
+.die{border-width:1px}
+.prompt{background:#F7F1E3;border:1px dashed var(--gold);line-height:1.8}
+.target{background:#F7F1E3;border:1px dashed var(--gold)}
+.teamcard{box-shadow:none;padding:18px 10px}
+.teamcard button{box-shadow:none;letter-spacing:.06em}
+.shadowbox{background:#F7F3EB;border:1px dashed var(--gold)}
+#drawcv{border:1px solid var(--line)}
+.palette button{border:2px solid #fff}
+.swatch{border:1px solid var(--line)}
+.score{font-family:"Songti SC","STSong",serif;color:var(--deep);font-weight:600}
+.bar{height:7px;background:#EAE0CC}
+.bar i{background:var(--green)}
+.rub input{accent-color:var(--deep)}
+.toast{background:var(--ink);letter-spacing:.06em;padding:13px 22px;
+ box-shadow:0 6px 20px rgba(34,48,58,.22)}
+.install{background:var(--paper);border:1px solid var(--gold);padding:20px;
+ box-shadow:0 2px 8px rgba(34,48,58,.06);margin:18px 18px 0}
+.install h3{font-family:"Songti SC","STSong",serif;letter-spacing:.1em}
+.share-ico{background:var(--deep)}
+
+@media(min-width:760px){
+ nav.tabs{top:0;bottom:auto;left:auto;right:26px;background:none;border:0;
+  backdrop-filter:none;-webkit-backdrop-filter:none;padding-top:30px}
+ nav.tabs button{color:var(--mut);font-size:14px;padding:10px 14px}
+ nav.tabs button b{display:none}
+ nav.tabs button.on{color:var(--deep);background:none}
+ nav.tabs button.on::before{top:auto;bottom:2px}
+ .hero h1{font-size:54px}
+ .landscape{height:130px}
+}
+@media(max-width:430px){
+ .hero{padding-left:20px;padding-right:20px}
+ .hero h1{font-size:40px}
+ .seal{width:34px;height:34px;font-size:12px}
+ .landscape{width:calc(100% + 40px);margin-left:-20px;margin-right:-20px}
+ .stat{padding:0 10px}.stat b{font-size:18px}
+ main{padding-left:16px;padding-right:16px}
+ .lesson{padding:16px 14px;gap:13px}
+ .gmenu{gap:10px}
+}
+@media(max-width:360px){.gamechip{display:none}.hero h1{font-size:34px}.vertical{display:none}}
+
+
+/* ===== v2.1 雅致中添童趣色彩 ===== */
+:root{--blue:#2F6B9A;--red:#C05038;--gold:#C79A3B;--green:#3E7D64;
+ --leaf:#6FA287;--pink:#C97B92;--purple:#7A6AA8}
+.eyebrow{color:#A07C2C}
+.hero-en{color:var(--gold)}
+.vertical{color:var(--green)}
+.stat:nth-child(1) b{color:var(--deep)}
+.stat:nth-child(2) b{color:var(--red)}
+.stat:nth-child(3) b{color:var(--green)}
+.unit::before{background:var(--gold)}
+.unit:nth-of-type(3n+1)::before{background:var(--red)}
+.unit:nth-of-type(3n+2)::before{background:var(--green)}
+.no{background:color-mix(in srgb,currentColor 13%,#FDFBF7)}
+.tag{background:color-mix(in srgb,currentColor 11%,#FDFBF7)}
+.gamechip{background:#EAF2E2;color:#2F6B4F;border-color:#CBDFC0}
+.lesson:active{background:#FBF6EA}
+.search{border-color:#D8C9A8}
+.view > h2::after{background:var(--red);width:30px;box-shadow:36px 0 0 var(--gold),72px 0 0 var(--green)}
+.sec h3::before{background:var(--gold)}
+.card.sec:nth-child(3n+2) h3::before{background:var(--red)}
+.card.sec:nth-child(3n) h3::before{background:var(--green)}
+.btn{background:var(--deep)} .btn.green{background:var(--green)}
+.btn.gold{background:#D9A441;color:#fff}
+.gcard::before{height:4px}
+.gcard svg{background:color-mix(in srgb,var(--gc) 17%,#FDFBF7)}
+.gcard:active{background:#FBF6EA}
+nav.tabs button.on{color:var(--deep)}
+nav.tabs button.on b{color:var(--red)}
+nav.tabs button.on::before{background:var(--red);box-shadow:30px 0 0 var(--gold),-30px 0 0 var(--green);width:22px}
+.hud div{background:#FBF3DF;border-color:#E8D9B4}
+.prompt{background:#FBF3DF}
+.target{background:#FBF3DF}
+.bubble{border-color:#E3D3AC}
+.score{color:var(--red)}
+.bar i{background:var(--green)}
+.install{border-color:var(--gold)}
+@media(max-width:430px){.vertical{color:var(--green)}}
+
+
+/* ===== v3 图标与新游戏 ===== */
+nav.tabs button b svg{width:25px;height:25px;padding:5px;border-radius:5px;
+ background:#F3EDE0;box-sizing:content-box}
+nav.tabs button:nth-child(1) b{color:#2F6B9A} nav.tabs button:nth-child(2) b{color:#C05038}
+nav.tabs button:nth-child(3) b{color:#3E7D64} nav.tabs button:nth-child(4) b{color:#C79A3B}
+nav.tabs button:nth-child(5) b{color:#C97B92} nav.tabs button:nth-child(6) b{color:#7A6AA8}
+nav.tabs button.on b svg{background:#FBEED3;box-shadow:inset 0 0 0 1px #E8D9B4}
+.gcard svg{width:64px;height:64px;padding:6px}
+.tempbar{height:16px;background:#D7E4EC;border-radius:5px;overflow:hidden;margin:14px 0}
+.tempbar i{display:block;height:100%;background:#C05038;transition:width .4s;border-radius:5px}
+.cutwrap{display:flex;justify-content:center}
+.cutgrid{display:grid;grid-template-columns:repeat(8,1fr);gap:3px;width:min(340px,86vw);
+ background:#C05038;padding:10px;border-radius:5px;border:1px solid var(--line)}
+.cutgrid button{aspect-ratio:1;background:#B44A36;border-radius:5px;min-height:0;padding:0}
+.cutgrid button.on{background:#F7F3EB}
+.facebox{text-align:center;margin:6px 0 2px}
+.facebox svg{width:150px;height:150px}
+.faceopts{display:flex;gap:8px;flex-wrap:wrap}
+.faceopts button{flex:1;background:#fff;border:1px solid var(--line);border-radius:5px;
+ padding:11px 4px;font-weight:600;white-space:nowrap}
+.faceopts button.on{background:#FBEED3;border-color:var(--gold);color:#7A6234}
+.sortitem{display:flex;align-items:center;justify-content:center;gap:14px;
+ background:#F7F1E3;border:1px dashed var(--gold);border-radius:5px;padding:14px;margin:12px 0}
+.sortitem svg{width:64px;height:64px}
+.sortitem b{font-family:"Songti SC","STSong",serif;font-size:24px;letter-spacing:.14em}
+.bins{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.bins button{padding:16px 4px;border-radius:5px;color:#fff;font-weight:700;letter-spacing:.08em}
+.bins button:nth-child(1){background:#2F6B9A}.bins button:nth-child(2){background:#3E7D64}
+.bins button:nth-child(3){background:#C97B92}
+.routeseq{text-align:center;font-size:76px;font-weight:900;color:var(--deep);
+ min-height:104px;display:grid;place-items:center;background:#F7F1E3;
+ border:1px dashed var(--gold);border-radius:5px;margin:12px 0}
+.dirpad{display:grid;grid-template-columns:repeat(3,76px);gap:10px;justify-content:center}
+.dirpad button{height:64px;font-size:30px;background:var(--paper);color:var(--deep);
+ border:1px solid var(--line);border-radius:5px;font-weight:900}
+.dirpad button:active{background:#FBEED3}
+.treasuregrid{grid-template-columns:repeat(4,1fr)}
+.treasuregrid button{padding:6px 0}
+.treasuregrid svg{width:52px;height:52px}
+.drumbtn{display:block;margin:8px auto;width:min(230px,70vw);background:#F7F1E3;
+ border:1px dashed var(--gold);border-radius:5px;padding:16px;color:var(--ink)}
+.drumbtn svg{width:120px;height:120px;display:block;margin:0 auto}
+.drumbtn b{font-family:"Songti SC","STSong",serif;font-size:19px;letter-spacing:.3em}
+@media(max-width:430px){.gcard svg{width:56px;height:56px}}
+
+
+/* ===== v5 逐字稿 ===== */
+.scriptbox{margin-top:12px;border:1px solid var(--line);border-radius:5px;background:#FDFBF7}
+.scriptbox summary{cursor:pointer;padding:13px 14px;font-weight:700;color:var(--deep);
+ font-family:"Songti SC","STSong",serif;letter-spacing:.08em}
+.scriptbox pre{white-space:pre-wrap;font:inherit;line-height:1.8;margin:0;
+ padding:0 14px 14px;color:#4A4438;max-height:60vh;overflow:auto}
+
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="hero-top">
+  <span class="eyebrow">义务教育教科书 · 赣美版</span>
+  <span class="seal">赣美</span>
+ </div>
+ <div class="hero-main">
+  <div>
+   <h1>赣美艺术</h1>
+   <div class="hero-en">GANMEI ART · TEACHER STUDIO</div>
+   <p class="sub">教师工作台 · 二年级下册艺术<br>对标 2022 版艺术课程标准 · 2026 教学适用</p>
+  </div>
+  <div class="vertical">赣江春日 · 美育童心</div>
+ </div>
+ <svg class="landscape" viewBox="0 0 800 118" preserveAspectRatio="none" aria-hidden="true">
+  <circle cx="664" cy="30" r="18" fill="#E0A93E" opacity="0.95"/>
+  
+  <g>
+   <path d="M470 12 L494 34 L470 58 L446 34 Z" fill="#C97B92"/>
+   <path d="M470 12 L494 34 L470 34 Z" fill="#E0A93E"/>
+   <path d="M470 34 L494 34 L470 58 Z" fill="#3E7D64"/>
+   <path d="M470 58 q-6 14 4 22 q8 7 2 16" fill="none" stroke="#22303A" stroke-width="1.6" stroke-linecap="round"/>
+   <circle cx="466" cy="72" r="3.2" fill="#C05038"/><circle cx="476" cy="86" r="3.2" fill="#2F6B9A"/>
+  </g>
+  <g opacity="0.9">
+   <rect x="286" y="18" width="9" height="5" rx="2" fill="#C05038" transform="rotate(24 290 20)"/>
+   <rect x="356" y="34" width="9" height="5" rx="2" fill="#3E7D64" transform="rotate(-18 360 36)"/>
+   <circle cx="408" cy="16" r="3.4" fill="#C97B92"/>
+   <circle cx="540" cy="26" r="3.4" fill="#E0A93E"/>
+   <rect x="576" y="44" width="9" height="5" rx="2" fill="#7A6AA8" transform="rotate(30 580 46)"/>
+   <circle cx="70" cy="58" r="3.4" fill="#2F6B9A"/>
+  </g>
+  <path d="M118 26 q10-9 20 0 q10-9 20 0" fill="none" stroke="#22303A" stroke-width="2" stroke-linecap="round"/>
+  <path d="M196 42 q8-7 16 0 q8-7 16 0" fill="none" stroke="#22303A" stroke-width="1.6" stroke-linecap="round" opacity="0.6"/>
+  <path d="M0 118 L110 52 L210 88 L330 34 L450 82 L560 44 L680 84 L800 56 L800 118 Z" fill="#6E8B7A" opacity="0.20"/>
+  <path d="M0 118 L150 70 L280 100 L420 58 L560 96 L690 66 L800 92 L800 118 Z" fill="#3E7D64" opacity="0.28"/>
+  <path d="M0 118 L190 88 L360 108 L540 82 L800 106 L800 118 Z" fill="#1F4A6E" opacity="0.16"/>
+  <g fill="#1F4A6E">
+   <path d="M596 84 L624 66 L652 84 L643 84 L643 90 L605 90 L605 84 Z"/>
+   <rect x="610" y="90" width="28" height="14"/>
+   <path d="M602 104 L624 94 L646 104 L640 104 L640 110 L608 110 L608 104 Z" opacity="0.85"/>
+  </g>
+  <path d="M60 112 q60-8 120 0 t120 0 t120 0 t120 0 t120 0" fill="none" stroke="#2F6B9A" stroke-width="1.6" opacity="0.55"/>
+ </svg>
+ <div class="stats">
+  <div class="stat"><b>20</b><span>课时 · 八个单元</span></div>
+  <div class="stat"><b>每课一戏</b><span>游戏巩固知识点</span></div>
+  <div class="stat"><b>12</b><span>江西文化素材</span></div>
+ </div>
+</header>
+
+
+<div class="install" id="installTip" role="region" aria-label="安装到 iPhone 主屏幕">
+ <h3>装到 iPhone 主屏幕</h3>
+ <p>在 Safari 里点下方工具栏的分享按钮 <span class="share-ico">⬆</span>，再选「添加到主屏幕」。
+ 之后就像普通 App 一样全屏打开，离线也能备课、玩课堂游戏。</p>
+ <div class="row">
+  <button class="btn blue" onclick="shareApp()">分享给同事</button>
+  <button class="btn ghost" onclick="hideInstall()">知道了</button>
+ </div>
+</div>
+
+<main>
+ <section id="v-home" class="view on">
+  <input class="search" id="q" type="search" placeholder="搜索课题 / 游戏，如：青花、剪窗花">
+  <div id="lessons"></div>
+ </section>
+
+ <section id="v-detail" class="view">
+  <button class="back" onclick="show('home')">← 返回课程</button>
+  <div id="detail"></div>
+ </section>
+
+ <section id="v-studio" class="view"><h2 class="serif">课件工坊</h2><div id="studio"></div></section>
+
+ <section id="v-plan" class="view"><h2 class="serif">教案设计</h2><div id="plan"></div></section>
+
+ <section id="v-games" class="view">
+  <h2 class="serif">课堂小游戏</h2>
+  <p class="small">十八个互动游戏 · 闯关集星 · 适合手机与教室大屏投影</p>
+  <div class="gmenu" id="gmenu"></div>
+  <div id="gstage" style="margin-top:16px"></div>
+  <h3 class="serif" style="margin-top:24px">游戏库（28 个）</h3>
+  <div class="grid" id="glibrary"></div>
+ </section>
+
+ <section id="v-mat" class="view">
+  <h2 class="serif">江西素材库</h2>
+  <input class="search" id="mq" type="search" placeholder="搜索素材，如：青花、滕王阁">
+  <div class="grid" id="mats"></div>
+  <div class="card sec"><h3>添加我的家乡素材</h3>
+   <label class="f">素材名称</label><input id="cm-name" placeholder="如：家乡老桥">
+   <label class="f">类别</label><input id="cm-cat" placeholder="如：建筑 / 非遗 / 自然">
+   <label class="f">一句话介绍</label><textarea id="cm-desc" placeholder="它美在哪里？"></textarea>
+   <label class="f">课堂用法</label><input id="cm-use" placeholder="如：观察桥的弧线，画一画">
+   <button class="btn green" style="margin-top:12px" onclick="addCustomMat()">保存素材</button>
+  </div>
+ </section>
+
+ <section id="v-rubric" class="view">
+  <h2 class="serif">国家级参赛评价量规</h2>
+  <div class="card">
+   <div class="score"><span id="score">0</span> 分</div>
+   <div class="bar"><i id="bar"></i></div>
+   <p class="small" id="grade">逐项勾选自查，每项 10 分。</p>
+  </div>
+  <div class="grid" id="rubrics" style="margin-top:12px"></div>
+ </section>
+</main>
+
+<nav class="tabs" id="tabs">
+ <button data-v="home" class="on"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19a2 2 0 0 1 2-2h13"/></svg></b>课程</button>
+ <button data-v="studio"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></b>工坊</button>
+ <button data-v="plan"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6"/><path d="M9 13h6M9 17h6"/></svg></b>教案</button>
+ <button data-v="games"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="8.5" cy="8.5" r="1.4" fill="currentColor" stroke="none"/><circle cx="15.5" cy="15.5" r="1.4" fill="currentColor" stroke="none"/><circle cx="15.5" cy="8.5" r="1.4" fill="currentColor" stroke="none"/><circle cx="8.5" cy="15.5" r="1.4" fill="currentColor" stroke="none"/></svg></b>游戏</button>
+ <button data-v="mat"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v3"/><path d="M7 5h10l2 4H5z"/><path d="M6 9v9h12V9"/><path d="M9 21v-3h6v3"/><path d="M12 9v9"/></svg></b>素材</button>
+ <button data-v="rubric"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/><path d="m17 17 2 2 4-4"/></svg></b>量规</button>
+</nav>
+<div class="toast" id="toast"></div>
+
+<script>
+const DATA = {"lessons": [{"no": 1, "unit": "儿童的世界", "title": "难忘的外国童话故事形象", "practice": "欣赏·评述", "focus": "人物特征与夸张造型：抓住帽子、发型、表情等最鲜明的特点", "famous": "《爱丽丝梦游仙境》插图（约翰·坦尼尔）与迪士尼经典童话形象——用夸张比例让角色一眼被认出", "jiangxi": "江西童谣与赣南采茶戏的丑角造型：大花脸、矮子步，同样靠夸张特征塑造人物", "game": "影子猜猜猜", "game_rule": "只出示角色剪影/局部特征（帽子、耳朵、胡子），小组抢答是谁，并说出判断依据", "task": "为一位童话朋友画一张“特征身份证”：大特征+小细节+一句自我介绍", "materials": "彩笔、素描纸、角色卡", "hook": "谜语导入：“红帽子、篮子提，森林里遇大灰狼——我是谁？”只听特征猜人物。", "cross": "语文：复述童话片段；音乐：采茶戏唱腔欣赏", "chant": "小眼睛，看老师；小画笔，听指挥——影子猜猜猜，开始啦！", "reward": "集星奖励：发现星、创意星、合作星、文化星，集满四星兑换“小小艺术家”印章。", "goals": ["审美感知：观察与欣赏中发现“人物特征与夸张造型”的美，能用美术语言简单描述感受。", "艺术表现：运用线条、形状、色彩或剪贴等方法，围绕《难忘的外国童话故事形象》完成一件有想法的作品。", "创意实践：在小游戏与创作中大胆尝试、与同伴合作，能说明自己的创意从哪里来。", "文化理解：联系江西本土文化与中外经典案例，感受美术与生活、家乡的联系。"], "key": "理解并运用：人物特征与夸张造型：抓住帽子、发型、表情等最鲜明的特点。", "difficulty": "把观察到的特征转化为自己的画面/作品，避免照抄范例；教师以分层任务与同伴互助突破。", "quiz": [["这节课我们最要练好的本领是？", "人物特征与夸张造型", ["把颜色涂得越满越好", "只画自己最拿手的东西", "画得和范例一模一样"]], ["欣赏名作时，好的观察方法是？", "先整体看，再找线条、形状、色彩的秘密", ["只看画框好不好看", "数一数画了几笔就走", "不看作品直接画"]], ["作品完成后，最值得分享的是？", "我的创意和遇到的困难", ["谁画得最快", "谁用的颜色最多", "不用介绍，交上去就行"]]]}, {"no": 2, "unit": "神奇的笔", "title": "造型多样的生活用品", "practice": "造型·表现", "focus": "用基本形概括物品：圆、方、三角组合出壶、杯、台灯的轮廓", "famous": "荷兰风格派蒙德里安《红黄蓝构图》与包豪斯经典茶壶设计——简单几何也能很美", "jiangxi": "景德镇陶瓷茶具：圆润壶身配弯曲壶嘴，造型里藏着匠人的巧思", "game": "形状寻宝", "game_rule": "在教室/图片中60秒找出藏着圆形、方形、三角形的用品，贴上形状贴纸并汇报", "task": "把一件生活用品变身成小动物或小房子，先画基本形再添细节", "materials": "铅笔、彩笔、实物用品", "hook": "神秘盒子：摸一摸盒里的生活用品，只凭形状猜它是什么、像什么。", "cross": "数学：认识基本形；科学：材料与功能", "chant": "小眼睛，看老师；小画笔，听指挥——形状寻宝，开始啦！", "reward": "集星奖励：发现星、创意星、合作星、文化星，集满四星兑换“小小艺术家”印章。", "goals": ["审美感知：观察与欣赏中发现“用基本形概括物品”的美，能用美术语言简单描述感受。", "艺术表现：运用线条、形状、色彩或剪贴等方法，围绕《造型多样的生活用品》完成一件有想法的作品。", "创意实践：在小游戏与创作中大胆尝试、与同伴合作，能说明自己的创意从哪里来。", "文化理解：联系江西本土文化与中外经典案例，感受美术与生活、家乡的联系。"], "key": "理解并运用：用基本形概括物品：圆、方、三角组合出壶、杯、台灯的轮廓。", "difficulty": "把观察到的特征转化为自己的画面/作品，避免照抄范例；教师以分层任务与同伴互助突破。", "quiz": [["这节课我们最要练好的本领是？", "用基本形概括物品", ["把颜色涂得越满越好", "只画自己最拿手的东西", "画得和范例一模一样"]], ["欣赏名作时，好的观察方法是？", "先整体看，再找线条、形状、色彩的秘密", ["只看画框好不好看", "数一数画了几笔就走", "不看作品直接画"]], ["作品完成后，最值得分享的是？", "我的创意和遇到的困难", ["谁画得最快", "谁用的颜色最多", "不用介绍，交上去就行"]]]}, {"no": 3, "unit": "神奇的笔", "title": "画房子", "practice": "造型·表现", "focus": "房子的结构：屋顶、墙体、门窗的比例与前后遮挡", "famous": "梵高《星月夜》下的小镇与霍克尼的彩色建筑——房子也可以有情绪和节奏", "jiangxi": "婺源徽派民居：白墙黛瓦、马头墙层层叠叠，是江西最美的“房子画”", "game": "房子拼图赛", "game_rule": "小组用形状卡拼一座房子，要求有屋顶、门、两扇窗，拼完互相找一找遮挡关系", "task": "画一座“会讲故事的房子”：住在婺源、鄱阳湖边或自己家乡，添上主人和植物", "materials": "彩笔、油画棒、素描纸", "hook": "魔法照片：出示婺源民居局部图，猜猜这座房子住在哪里、主人是谁。", "cross": "数学：数门窗、对称；语文：描写家乡建筑", "chant": "小眼睛，看老师；小画笔，听指挥——房子拼图赛，开始啦！", "reward": "集星奖励：发现星、创意星、合作星、文化星，集满四星兑换“小小艺术家”印章。", "goals": ["审美感知：观察与欣赏中发现“房子的结构”的美，能用美术语言简单描述感受。", "艺术表现：运用线条、形状、色彩或剪贴等方法，围绕《画房子》完成一件有想法的作品。", "创意实践：在小游戏与创作中大胆尝试、与同伴合作，能说明自己的创意从哪里来。", "文化理解：联系江西本土文化与中外经典案例，感受美术与生活、家乡的联系。"], "key": "理解并运用：房子的结构：屋顶、墙体、门窗的比例与前后遮挡。", "difficulty": "把观察到的特征转化为自己的画面/作品，避免照抄范例；教师以分层任务与同伴互助突破。", "quiz": [["这节课我们最要练好的本领是？", "房子的结构", ["把颜色涂得越满越好", "只画自己最拿手的东西", "画得和范例一模一样"]], ["欣赏名作时，好的观察方法是？", "先整体看，再找线条、形状、色彩的秘密", ["只看画框好不好看", "数一数画了几笔就走", "不看作品直接画"]], ["作品完成后，最值得分享的是？", "我的创意和遇到的困难", ["谁画得最快", "谁用的颜色最多", "不用介绍，交上去就行"]]]}, {"no": 4, "unit": "神奇的笔", "title": "春夏的色彩", "practice": "造型·表现", "focus": "冷暖色与季节感受：春的嫩绿粉黄、夏的浓绿艳红", "famous": "莫奈《睡莲》与《干草堆》——同一景物在不同季节、光线下色彩完全不同", "jiangxi": "婺源油菜花海的金黄与庐山夏日的浓绿，是江西春夏的代表色", "game": "色彩温度计", "game_rule": "听季节词语（桃花、蝉鸣、荷花、梅雨）举起冷/暖色卡，并选一种颜色说明理由", "task": "左右分格画“春天的我家乡/夏天的我家乡”，用色彩讲清季节变化", "materials": "水彩、调色盘、素描纸", "hook": "色彩魔术：红+黄变橙、蓝+黄变绿，现场调色猜季节。", "cross": "科学：四季变化；音乐：春夏主题旋律", "chant": "小眼睛，看老师；小画笔，听指挥——色彩温度计，开始啦！", "reward": "集星奖励：发现星、创意星、合作星、文化星，集满四星兑换“小小艺术家”印章。", "goals": ["审美感知：观察与欣赏中发现“冷暖色与季节感受”的美，能用美术语言简单描述感受。", "艺术表现：运用线条、形状、色彩或剪贴等方法，围绕《春夏的色彩》完成一件有想法的作品。", "创意实践：在小游戏与创作中大胆尝试、与同伴合作，能说明自己的创意从哪里来。", "文化理解：联系江西本土文化与中外经典案例，感受美术与生活、家乡的联系。"], "key": "理解并运用：冷暖色与季节感受：春的嫩绿粉黄、夏的浓绿艳红。", "difficulty": "把观察到的特征转化为自己的画面/作品，避免照抄范例；教师以分层任务与同伴互助突破。", "quiz": [["这节课我们最要练好的本领是？", "冷暖色与季节感受", ["把颜色涂得越满越好", "只画自己最拿手的东西", "画得和范例一模一样"]], ["欣赏名作时，好的观察方法是？", "先整体看，再找线条、形状、色彩的秘密", ["只看画框好不好看", "数一数画了几笔就走", "不看作品直接画"]], ["作品完成后，最值得分享的是？", "我的创意和遇到的困难", ["谁画得最快", "谁用的颜色最多", "不用介绍，交上去就行"]]]}, {"no": 5, "unit": "多变的纸", "title": "虫虫世界", "practice": "造型·表现", "focus": "昆虫结构：头、胸、腹与六条腿，对称的翅膀花纹", "famous": "法布尔《昆虫记》科学插图与齐白石笔下的草虫——观察得细，画得才活", "jiangxi": "鄱阳湖湿地的蜻蜓与蝴蝶，江西稻田里的瓢虫都是小小“益虫卫士”", "game": "虫虫对对碰", "game_rule": "翻牌配对昆虫身体部位与名称，配对成功要说出它的一个本领", "task": "设计一只对称翅膀的“江西花园虫虫”，给它取名字并写一句本领介绍", "materials": "彩纸、剪刀、胶棒、彩笔", "hook": "昆虫侦探：播放蝉鸣声，猜猜是谁在唱歌，它的翅膀长什么样。", "cross": "科学：昆虫身体结构；语文：昆虫谜语", "chant": "小眼睛，看老师；小画笔，听指挥——虫虫对对碰，开始啦！", "reward": "集星奖励：发现星、创意星、合作星、文化星，集满四星兑换“小小艺术家”印章。", "goals": ["审美感知：观察与欣赏中发现“昆虫结构”的美，能用美术语言简单描述感受。", "艺术表现：运用线条、形状、色彩或剪贴等方法，围绕《虫虫世界》完成一件有想法的作品。", "创意实践：在小游戏与创作中大胆尝试、与同伴合作，能说明自己的创意从哪里来。", "文化理解：联系江西本土文化与中外经典案例，感受美术与生活、家乡的联系。"], "key": "理解并运用：昆虫结构：头、胸、腹与六条腿，对称的翅膀花纹。", "difficulty": "把观察到的特征转化为自己的画面/作品，避免照抄范例；教师以分层任务与同伴互助突破。", "quiz": [["这节课我们最要练好的本领是？", "昆虫结构", ["把颜色涂得越满越好", "只画自己最拿手的东西", "画得和范例一模一样"]], ["欣赏名作时，好的观察方法是？", "先整体看，再找线条、形状、色彩的秘密", ["只看画框好不好看", "数一数画了几笔就走", "不看作品直接画"]], ["作品完成后，最值得分享的是？", "我的创意和遇到的困难", ["谁画得最快", "谁用的颜色最多", "不用介绍，交上去就行"]]]}, {"no": 6, "unit": "多变的纸", "title": "动物乐园", "practice": "综合·探索", "focus": "动物外形特征与动态：长颈、圆耳、条纹等识别标志", "famous": "徐悲鸿《奔马》与《群马图》——几笔墨色就画出奔跑的力量", "jiangxi": "鄱阳湖越冬白鹤是“湿地精灵”，江豚是“微笑天使”，都是江西的生态名片", "game": "动物模仿秀", "game_rule": "抽动物卡用动作+声音表演，同学猜中后补充一个外形特征词", "task": "合作拼贴一幅“鄱阳湖动物乐园”，每人负责一只动物并介绍它", "materials": "彩纸、剪刀、胶棒、背景大纸", "hook": "动物声音秀：听白鹤鸣叫、江豚跃水声，猜江西的动物朋友。", "cross": "科学：湿地生态；体育：模仿动物动作", "chant": "小眼睛，看老师；小画笔，听指挥——动物模仿秀，开始啦！", "reward": "集星奖励：发现星、创意星、合作星、文化星，集满四星兑换“小小艺术家”印章。", "goals": ["审美感知：观察与欣赏中发现“动物外形特征与动态”的美，能用美术语言简单描述感受。", "艺术表现：运用线条、形状、色彩或剪贴等方法，围绕《动物乐园》完成一件有想法的作品。", "创意实践：在小游戏与创作中大胆尝试、与同伴合作，能说明自己的创意从哪里来。", "文化理解：联系江西本土文化与中外经典案例，感受美术与生活、家乡的联系。"], "key": "理解并运用：动物外形特征与动态：长颈、圆耳、条纹等识别标志。", "difficulty": "把观察到的特征转化为自己的画面/作品，避免照抄范例；教师以分层任务与同伴互助突破。", "quiz": [["这节课我们最要练好的本领是？", "动物外形特征与动态", ["把颜色涂得越满越好", "只画自己最拿手的东西", "画得和范例一模一样"]], ["欣赏名作时，好的观察方法是？", "先整体看，再找线条、形状、色彩的秘密", ["只看画框好不好看", "数一数画了几笔就走", "不看作品直接画"]], ["作品完成后，最值得分享的是？", "我的创意和遇到的困难", ["谁画得最快", "谁用的颜色最多", "不用介绍，交上去就行"]]]}, {"no": 7, "unit": "多变的纸", "title": "水族馆", "practice": "造型·表现", "focus": "鱼的造型与水下空间：大小、疏密、遮挡营造纵深感", "famous": "马蒂斯剪纸《爵士》系列的海洋生物——大色块剪贴也能游出大海", "jiangxi": "鄱阳湖与赣江的鱼类：鲤鱼、鲫鱼、白条，家乡水里也有水族馆", "game": "鱼儿找朋友", "game_rule": "按颜色/花纹/大小三种规则快速分组站队，体会分类与疏密", "task": "剪贴一座水族馆：大鱼在前、小鱼在后，添水草、泡泡和光线", "materials": "彩纸、剪刀、胶棒、蓝色底纸", "hook": "泡泡潜水艇：假装坐潜水艇下潜，依次遇见大鱼小鱼，谁在前谁在后。", "cross": "科学：水生动物；数学：分类与排序", "chant": "小眼睛，看老师；小画笔，听指挥——鱼儿找朋友，开始啦！", "reward": "集星奖励：发现星、创意星、合作星、文化星，集满四星兑换“小小艺术家”印章。", "goals": ["审美感知：观察与欣赏中发现“鱼的造型与水下空间”的美，能用美术语言简单描述感受。", "艺术表现：运用线条、形状、色彩或剪贴等方法，围绕《水族馆》完成一件有想法的作品。", "创意实践：在小游戏与创作中大胆尝试、与同伴合作，能说明自己的创意从哪里来。", "文化理解：联系江西本土文化与中外经典案例，感受美术与生活、家乡的联系。"], "key": "理解并运用：鱼的造型与水下空间：大小、疏密、遮挡营造纵深感。", "difficulty": "把观察到的特征转化为自己的画面/作品，避免照抄范例；教师以分层任务与同伴互助突破。", "quiz": [["这节课我们最要练好的本领是？", "鱼的造型与水下空间", ["把颜色涂得越满越好", "只画自己最拿手的东西", "画得和范例一模一样"]], ["欣赏名作时，好的观察方法是？", "先整体看，再找线条、形状、色彩的秘密", ["只看画框好不好看", "数一数画了几笔就走", "不看作品直接画"]], ["作品完成后，最值得分享的是？", "我的创意和遇到的困难", ["谁画得最快", "谁用的颜色最多", "不用介绍，交上去就行"]]]}, {"no": 8, "unit": "有趣的生活", "title": "勇敢的我", "practice": "造型·表现", "focus": "人物动态与表情：张开的双臂、坚定的眼神表现勇敢", "famous": "罗丹雕塑与奥运海报中的运动员形象——身体姿态能“说话”", "jiangxi": "井冈山小红军的故事：勇敢也可以是坚持、互助和不怕困难", "game": "表情变变变", "game_rule": "抽情境卡（打针、登台、帮助同学）表演表情与动作，同学猜情绪并点评", "task": "画“勇敢的我”：一个真实小事+夸张动态+勇敢宣言气泡", "materials": "彩笔、素描纸", "hook": "勇气徽章：老师讲述自己小时候害怕打针的故事，你的勇敢瞬间是什么。", "cross": "心理健康：认识情绪；体育：勇敢者姿态", "chant": "小眼睛，看老师；小画笔，听指挥——表情变变变，开始啦！", "reward": "集星奖励：发现星、创意星、合作星、文化星，集满四星兑换“小小艺术家”印章。", "goals": ["审美感知：观察与欣赏中发现“人物动态与表情”的美，能用美术语言简单描述感受。", "艺术表现：运用线条、形状、色彩或剪贴等方法，围绕《勇敢的我》完成一件有想法的作品。", "创意实践：在小游戏与创作中大胆尝试、与同伴合作，能说明自己的创意从哪里来。", "文化理解：联系江西本土文化与中外经典案例，感受美术与生活、家乡的联系。"], "key": "理解并运用：人物动态与表情：张开的双臂、坚定的眼神表现勇敢。", "difficulty": "把观察到的特征转化为自己的画面/作品，避免照抄范例；教师以分层任务与同伴互助突破。", "quiz": [["这节课我们最要练好的本领是？", "人物动态与表情", ["把颜色涂得越满越好", "只画自己最拿手的东西", "画得和范例一模一样"]], ["欣赏名作时，好的观察方法是？", "先整体看，再找线条、形状、色彩的秘密", ["只看画框好不好看", "数一数画了几笔就走", "不看作品直接画"]], ["作品完成后，最值得分享的是？", "我的创意和遇到的困难", ["谁画得最快", "谁用的颜色最多", "不用介绍，交上去就行"]]]}, {"no": 9, "unit": "有趣的生活", "title": "幸福一家", "practice": "造型·表现", "focus": "人物组合与亲密关系：靠近、牵手、围坐表现幸福感", "famous": "夏加尔画中的家庭与村庄、丰子恺漫画里的亲子日常——平凡日子最动人", "jiangxi": "江西客家围屋里几代同堂的团圆饭，是“幸福一家”的家乡版本", "game": "幸福接龙", "game_rule": "一人说一个幸福瞬间并做动作，下一人复述+接龙，考验倾听与记忆", "task": "画全家福：人物有高低大小变化，背景添上家里最温暖的角落", "materials": "彩笔、油画棒、素描纸", "hook": "幸福密码：出示一张全家福剪影，猜猜他们在做什么、为什么开心。", "cross": "语文：写一句感谢家人的话；音乐：家庭歌曲", "chant": "小眼睛，看老师；小画笔，听指挥——幸福接龙，开始啦！", "reward": "集星奖励：发现星、创意星、合作星、文化星，集满四星兑换“小小艺术家”印章。", "goals": ["审美感知：观察与欣赏中发现“人物组合与亲密关系”的美，能用美术语言简单描述感受。", "艺术表现：运用线条、形状、色彩或剪贴等方法，围绕《幸福一家》完成一件有想法的作品。", "创意实践：在小游戏与创作中大胆尝试、与同伴合作，能说明自己的创意从哪里来。", "文化理解：联系江西本土文化与中外经典案例，感受美术与生活、家乡的联系。"], "key": "理解并运用：人物组合与亲密关系：靠近、牵手、围坐表现幸福感。", "difficulty": "把观察到的特征转化为自己的画面/作品，避免照抄范例；教师以分层任务与同伴互助突破。", "quiz": [["这节课我们最要练好的本领是？", "人物组合与亲密关系", ["把颜色涂得越满越好", "只画自己最拿手的东西", "画得和范例一模一样"]], ["欣赏名作时，好的观察方法是？", "先整体看，再找线条、形状、色彩的秘密", ["只看画框好不好看", "数一数画了几笔就走", "不看作品直接画"]], ["作品完成后，最值得分享的是？", "我的创意和遇到的困难", ["谁画得最快", "谁用的颜色最多", "不用介绍，交上去就行"]]]}, {"no": 10, "unit": "有趣的生活", "title": "校园趣事多", "practice": "综合·探索", "focus": "场景叙事：人物+地点+事件三要素讲清一件事", "famous": "丰子恺《学生生活》漫画——用幽默小画面记录校园日常", "jiangxi": "把滕王阁写生、校园采茶戏社团等江西校园生活画进故事里", "game": "故事三格画", "game_rule": "抽“人物+地点+事件”三张卡，30秒编一个校园小故事并表演", "task": "画四格校园趣事漫画，每格一句话，结尾要有小反转或暖心点", "materials": "素描纸、勾线笔、彩笔", "hook": "校园广播站：播报一条“校园趣闻”，请学生猜地点和人物。", "cross": "语文：四格漫画配文；信息：拍照记录校园", "chant": "小眼睛，看老师；小画笔，听指挥——故事三格画，开始啦！", "reward": "集星奖励：发现星、创意星、合作星、文化星，集满四星兑换“小小艺术家”印章。", "goals": ["审美感知：观察与欣赏中发现“场景叙事”的美，能用美术语言简单描述感受。", "艺术表现：运用线条、形状、色彩或剪贴等方法，围绕《校园趣事多》完成一件有想法的作品。", "创意实践：在小游戏与创作中大胆尝试、与同伴合作，能说明自己的创意从哪里来。", "文化理解：联系江西本土文化与中外经典案例，感受美术与生活、家乡的联系。"], "key": "理解并运用：场景叙事：人物+地点+事件三要素讲清一件事。", "difficulty": "把观察到的特征转化为自己的画面/作品，避免照抄范例；教师以分层任务与同伴互助突破。", "quiz": [["这节课我们最要练好的本领是？", "场景叙事", ["把颜色涂得越满越好", "只画自己最拿手的东西", "画得和范例一模一样"]], ["欣赏名作时，好的观察方法是？", "先整体看，再找线条、形状、色彩的秘密", ["只看画框好不好看", "数一数画了几笔就走", "不看作品直接画"]], ["作品完成后，最值得分享的是？", "我的创意和遇到的困难", ["谁画得最快", "谁用的颜色最多", "不用介绍，交上去就行"]]]}, {"no": 11, "unit": "有趣的生活", "title": "回家的路上", "practice": "造型·表现", "focus": "近大远小与道路透视的初步感受，沿途景物排列", "famous": "霍克尼的道路风景与中国山水画的“游观”——路把风景串成故事", "jiangxi": "从学校回家的赣江边、老街巷、油菜花田，都是江西孩子的回家路", "game": "路标大冒险", "game_rule": "按教师口令在“地图”上走：直行、左转、过桥，认识标识与方向", "task": "画“我的回家路”长卷：学校—标志建筑—家，景物近大远小", "materials": "长条纸、彩笔", "hook": "地图寻宝：沿着回家路线图找标志建筑，猜猜终点是哪里。", "cross": "数学：方向与位置；科学：观察沿途植物", "chant": "小眼睛，看老师；小画笔，听指挥——路标大冒险，开始啦！", "reward": "集星奖励：发现星、创意星、合作星、文化星，集满四星兑换“小小艺术家”印章。", "goals": ["审美感知：观察与欣赏中发现“近大远小与道路透视的初步感受，沿途景物排列”的美，能用美术语言简单描述感受。", "艺术表现：运用线条、形状、色彩或剪贴等方法，围绕《回家的路上》完成一件有想法的作品。", "创意实践：在小游戏与创作中大胆尝试、与同伴合作，能说明自己的创意从哪里来。", "文化理解：联系江西本土文化与中外经典案例，感受美术与生活、家乡的联系。"], "key": "理解并运用：近大远小与道路透视的初步感受，沿途景物排列。", "difficulty": "把观察到的特征转化为自己的画面/作品，避免照抄范例；教师以分层任务与同伴互助突破。", "quiz": [["这节课我们最要练好的本领是？", "近大远小与道路透视的初步感受，沿途景物排列", ["把颜色涂得越满越好", "只画自己最拿手的东西", "画得和范例一模一样"]], ["欣赏名作时，好的观察方法是？", "先整体看，再找线条、形状、色彩的秘密", ["只看画框好不好看", "数一数画了几笔就走", "不看作品直接画"]], ["作品完成后，最值得分享的是？", "我的创意和遇到的困难", ["谁画得最快", "谁用的颜色最多", "不用介绍，交上去就行"]]]}, {"no": 12, "unit": "巧手创新", "title": "大嘴巴朋友", "practice": "设计·应用", "focus": "夸张与拟人：放大嘴巴、添加眼睛让物品有性格", "famous": "毕加索的变形肖像与波普艺术——夸张不是乱画，是有目的地突出", "jiangxi": "瑞昌剪纸与江西傩面具的夸张五官，藏着老百姓的幽默感", "game": "嘴巴猜猜猜", "game_rule": "只看嘴巴局部猜情绪/食物/声音，体会局部特征的表现力", "task": "把书包、水杯或垃圾桶改造成“大嘴巴朋友”，并说明它的用途", "materials": "废旧纸盒、彩纸、剪刀、胶棒", "hook": "大嘴巴模仿秀：老师做夸张口型，学生猜在吃什么、说什么。", "cross": "语文：拟声词与表情词；戏剧：角色扮演", "chant": "小眼睛，看老师；小画笔，听指挥——嘴巴猜猜猜，开始啦！", "reward": "集星奖励：发现星、创意星、合作星、文化星，集满四星兑换“小小艺术家”印章。", "goals": ["审美感知：观察与欣赏中发现“夸张与拟人”的美，能用美术语言简单描述感受。", "艺术表现：运用线条、形状、色彩或剪贴等方法，围绕《大嘴巴朋友》完成一件有想法的作品。", "创意实践：在小游戏与创作中大胆尝试、与同伴合作，能说明自己的创意从哪里来。", "文化理解：联系江西本土文化与中外经典案例，感受美术与生活、家乡的联系。"], "key": "理解并运用：夸张与拟人：放大嘴巴、添加眼睛让物品有性格。", "difficulty": "把观察到的特征转化为自己的画面/作品，避免照抄范例；教师以分层任务与同伴互助突破。", "quiz": [["这节课我们最要练好的本领是？", "夸张与拟人", ["把颜色涂得越满越好", "只画自己最拿手的东西", "画得和范例一模一样"]], ["欣赏名作时，好的观察方法是？", "先整体看，再找线条、形状、色彩的秘密", ["只看画框好不好看", "数一数画了几笔就走", "不看作品直接画"]], ["作品完成后，最值得分享的是？", "我的创意和遇到的困难", ["谁画得最快", "谁用的颜色最多", "不用介绍，交上去就行"]]]}, {"no": 13, "unit": "巧手创新", "title": "文具的家", "practice": "设计·应用", "focus": "收纳设计：分类、分区、拿取方便，美观与实用兼顾", "famous": "包豪斯与无印良品的收纳设计——好设计让生活井井有条", "jiangxi": "景德镇笔筒与文房四宝：江西匠人早就为文具安了漂亮的家", "game": "文具回家赛", "game_rule": "计时把打乱的文具按类别送回对应格子，讨论怎样分最快最好找", "task": "用废旧盒子做文具收纳家，贴标签、分区，并做使用说明小卡", "materials": "废旧纸盒、彩纸、标签贴、胶棒", "hook": "文具大搬家：文具散落一桌，计时比赛谁能最快让它们“回家”。", "cross": "数学：分类整理；劳动：收纳自己的书包", "chant": "小眼睛，看老师；小画笔，听指挥——文具回家赛，开始啦！", "reward": "集星奖励：发现星、创意星、合作星、文化星，集满四星兑换“小小艺术家”印章。", "goals": ["审美感知：观察与欣赏中发现“收纳设计”的美，能用美术语言简单描述感受。", "艺术表现：运用线条、形状、色彩或剪贴等方法，围绕《文具的家》完成一件有想法的作品。", "创意实践：在小游戏与创作中大胆尝试、与同伴合作，能说明自己的创意从哪里来。", "文化理解：联系江西本土文化与中外经典案例，感受美术与生活、家乡的联系。"], "key": "理解并运用：收纳设计：分类、分区、拿取方便，美观与实用兼顾。", "difficulty": "把观察到的特征转化为自己的画面/作品，避免照抄范例；教师以分层任务与同伴互助突破。", "quiz": [["这节课我们最要练好的本领是？", "收纳设计", ["把颜色涂得越满越好", "只画自己最拿手的东西", "画得和范例一模一样"]], ["欣赏名作时，好的观察方法是？", "先整体看，再找线条、形状、色彩的秘密", ["只看画框好不好看", "数一数画了几笔就走", "不看作品直接画"]], ["作品完成后，最值得分享的是？", "我的创意和遇到的困难", ["谁画得最快", "谁用的颜色最多", "不用介绍，交上去就行"]]]}, {"no": 14, "unit": "巧手创新", "title": "风向标", "practice": "综合·探索", "focus": "风向标原理：箭头指向风吹来的方向，平衡与转动", "famous": "达·芬奇的飞行与风的草图——观察自然是发明的起点", "jiangxi": "鄱阳湖的风与渔船帆影、庐山云雾，风向关系着江西人的生活", "game": "风从哪里来", "game_rule": "用纸条/扇子制造风，观察飘动方向，小组判断并汇报风向", "task": "制作能转动的风向标，装饰成白鹤/小船造型并到操场实测", "materials": "吸管、彩纸、图钉、橡皮泥、木棍", "hook": "风的信件：窗外纸条飘动，猜猜风从哪个方向来送信。", "cross": "科学：风向与天气；数学：认识方向", "chant": "小眼睛，看老师；小画笔，听指挥——风从哪里来，开始啦！", "reward": "集星奖励：发现星、创意星、合作星、文化星，集满四星兑换“小小艺术家”印章。", "goals": ["审美感知：观察与欣赏中发现“风向标原理”的美，能用美术语言简单描述感受。", "艺术表现：运用线条、形状、色彩或剪贴等方法，围绕《风向标》完成一件有想法的作品。", "创意实践：在小游戏与创作中大胆尝试、与同伴合作，能说明自己的创意从哪里来。", "文化理解：联系江西本土文化与中外经典案例，感受美术与生活、家乡的联系。"], "key": "理解并运用：风向标原理：箭头指向风吹来的方向，平衡与转动。", "difficulty": "把观察到的特征转化为自己的画面/作品，避免照抄范例；教师以分层任务与同伴互助突破。", "quiz": [["这节课我们最要练好的本领是？", "风向标原理", ["把颜色涂得越满越好", "只画自己最拿手的东西", "画得和范例一模一样"]], ["欣赏名作时，好的观察方法是？", "先整体看，再找线条、形状、色彩的秘密", ["只看画框好不好看", "数一数画了几笔就走", "不看作品直接画"]], ["作品完成后，最值得分享的是？", "我的创意和遇到的困难", ["谁画得最快", "谁用的颜色最多", "不用介绍，交上去就行"]]]}, {"no": 15, "unit": "巧手创新", "title": "创意小书挡", "practice": "设计·应用", "focus": "书挡功能与造型：稳固的L形结构+主题装饰", "famous": "蒙德里安格子与凯斯·哈林的涂鸦小人——简单图形也能成为桌面艺术", "jiangxi": "滕王阁、庐山、青花瓷瓶造型都可做成江西主题小书挡", "game": "书本保卫战", "game_rule": "用不同造型书挡测试哪种最稳，记录倒下本数并改进设计", "task": "做一对主题小书挡（一人一侧合力扶书），附设计说明", "materials": "硬纸板、彩纸、剪刀、胶水", "hook": "书本保卫战：书本东倒西歪，谁能用一根手指扶住它们。", "cross": "数学：测量书本高度；劳动：整理图书角", "chant": "小眼睛，看老师；小画笔，听指挥——书本保卫战，开始啦！", "reward": "集星奖励：发现星、创意星、合作星、文化星，集满四星兑换“小小艺术家”印章。", "goals": ["审美感知：观察与欣赏中发现“书挡功能与造型”的美，能用美术语言简单描述感受。", "艺术表现：运用线条、形状、色彩或剪贴等方法，围绕《创意小书挡》完成一件有想法的作品。", "创意实践：在小游戏与创作中大胆尝试、与同伴合作，能说明自己的创意从哪里来。", "文化理解：联系江西本土文化与中外经典案例，感受美术与生活、家乡的联系。"], "key": "理解并运用：书挡功能与造型：稳固的L形结构+主题装饰。", "difficulty": "把观察到的特征转化为自己的画面/作品，避免照抄范例；教师以分层任务与同伴互助突破。", "quiz": [["这节课我们最要练好的本领是？", "书挡功能与造型", ["把颜色涂得越满越好", "只画自己最拿手的东西", "画得和范例一模一样"]], ["欣赏名作时，好的观察方法是？", "先整体看，再找线条、形状、色彩的秘密", ["只看画框好不好看", "数一数画了几笔就走", "不看作品直接画"]], ["作品完成后，最值得分享的是？", "我的创意和遇到的困难", ["谁画得最快", "谁用的颜色最多", "不用介绍，交上去就行"]]]}, {"no": 16, "unit": "红色记忆", "title": "红军桥", "practice": "欣赏·评述", "focus": "桥梁结构与红色故事：桥的造型、人物与场景的纪念意义", "famous": "油画《飞夺泸定桥》与版画中的红军形象——美术作品能保存历史记忆", "jiangxi": "井冈山红军桥、瑞金红井、于都长征出发地：江西是红色摇篮", "game": "桥上小信使", "game_rule": "小组接力传递“情报卡”过桥，途中回答一个红色小问题", "task": "画一座心中的红军桥：桥+红军战士+井冈山景色，写一句致敬的话", "materials": "彩笔、油画棒、素描纸", "hook": "桥的故事：出示红军桥老照片，猜猜桥上发生过什么故事。", "cross": "语文：红色故事讲述；音乐：红歌欣赏", "chant": "小眼睛，看老师；小画笔，听指挥——桥上小信使，开始啦！", "reward": "集星奖励：发现星、创意星、合作星、文化星，集满四星兑换“小小艺术家”印章。", "goals": ["审美感知：观察与欣赏中发现“桥梁结构与红色故事”的美，能用美术语言简单描述感受。", "艺术表现：运用线条、形状、色彩或剪贴等方法，围绕《红军桥》完成一件有想法的作品。", "创意实践：在小游戏与创作中大胆尝试、与同伴合作，能说明自己的创意从哪里来。", "文化理解：联系江西本土文化与中外经典案例，感受美术与生活、家乡的联系。"], "key": "理解并运用：桥梁结构与红色故事：桥的造型、人物与场景的纪念意义。", "difficulty": "把观察到的特征转化为自己的画面/作品，避免照抄范例；教师以分层任务与同伴互助突破。", "quiz": [["这节课我们最要练好的本领是？", "桥梁结构与红色故事", ["把颜色涂得越满越好", "只画自己最拿手的东西", "画得和范例一模一样"]], ["欣赏名作时，好的观察方法是？", "先整体看，再找线条、形状、色彩的秘密", ["只看画框好不好看", "数一数画了几笔就走", "不看作品直接画"]], ["作品完成后，最值得分享的是？", "我的创意和遇到的困难", ["谁画得最快", "谁用的颜色最多", "不用介绍，交上去就行"]]]}, {"no": 17, "unit": "传统的魅力", "title": "过端午", "practice": "综合·探索", "focus": "端午习俗与造型：龙舟、粽子、香囊的形状与纹样", "famous": "齐白石《粽子》与故宫藏端午主题绘画——节日也能入画", "jiangxi": "江西端午：赣江龙舟竞渡、艾草香囊、雄黄酒，家乡味十足", "game": "龙舟节奏赛", "game_rule": "小组按鼓点划桨动作接力，节奏齐、口号响者胜，体会合作", "task": "做一张端午贺卡/香囊设计图，融入龙舟或粽子纹样", "materials": "彩纸、剪刀、胶棒、彩笔", "hook": "粽子香囊猜猜猜：闻艾草香、摸香囊形状，猜节日和习俗。", "cross": "语文：端午诗词；劳动：包粽子体验", "chant": "小眼睛，看老师；小画笔，听指挥——龙舟节奏赛，开始啦！", "reward": "集星奖励：发现星、创意星、合作星、文化星，集满四星兑换“小小艺术家”印章。", "goals": ["审美感知：观察与欣赏中发现“端午习俗与造型”的美，能用美术语言简单描述感受。", "艺术表现：运用线条、形状、色彩或剪贴等方法，围绕《过端午》完成一件有想法的作品。", "创意实践：在小游戏与创作中大胆尝试、与同伴合作，能说明自己的创意从哪里来。", "文化理解：联系江西本土文化与中外经典案例，感受美术与生活、家乡的联系。"], "key": "理解并运用：端午习俗与造型：龙舟、粽子、香囊的形状与纹样。", "difficulty": "把观察到的特征转化为自己的画面/作品，避免照抄范例；教师以分层任务与同伴互助突破。", "quiz": [["这节课我们最要练好的本领是？", "端午习俗与造型", ["把颜色涂得越满越好", "只画自己最拿手的东西", "画得和范例一模一样"]], ["欣赏名作时，好的观察方法是？", "先整体看，再找线条、形状、色彩的秘密", ["只看画框好不好看", "数一数画了几笔就走", "不看作品直接画"]], ["作品完成后，最值得分享的是？", "我的创意和遇到的困难", ["谁画得最快", "谁用的颜色最多", "不用介绍，交上去就行"]]]}, {"no": 18, "unit": "传统的魅力", "title": "画青花纹饰", "practice": "造型·表现", "focus": "青花纹饰规律：重复、连续、对称，蓝白配色之美", "famous": "元青花《鬼谷子下山图罐》与明清青花瓷——中国蓝惊艳世界", "jiangxi": "景德镇：中国瓷都。青花瓷从江西走向世界，是家乡的文化名片", "game": "纹样接龙", "game_rule": "一人画一个纹样单元，下一人按重复/对称规则接续，全班连成一条青花带", "task": "在纸盘/瓷瓶轮廓上设计青花纹饰，做到有主纹、边纹和留白", "materials": "蓝色水彩/记号笔、纸盘、素描纸", "hook": "青花瓷片拼图：出示青花纹样局部，猜猜它原本是什么器物。", "cross": "历史：瓷器之路；数学：纹样规律与重复", "chant": "小眼睛，看老师；小画笔，听指挥——纹样接龙，开始啦！", "reward": "集星奖励：发现星、创意星、合作星、文化星，集满四星兑换“小小艺术家”印章。", "goals": ["审美感知：观察与欣赏中发现“青花纹饰规律”的美，能用美术语言简单描述感受。", "艺术表现：运用线条、形状、色彩或剪贴等方法，围绕《画青花纹饰》完成一件有想法的作品。", "创意实践：在小游戏与创作中大胆尝试、与同伴合作，能说明自己的创意从哪里来。", "文化理解：联系江西本土文化与中外经典案例，感受美术与生活、家乡的联系。"], "key": "理解并运用：青花纹饰规律：重复、连续、对称，蓝白配色之美。", "difficulty": "把观察到的特征转化为自己的画面/作品，避免照抄范例；教师以分层任务与同伴互助突破。", "quiz": [["这节课我们最要练好的本领是？", "青花纹饰规律", ["把颜色涂得越满越好", "只画自己最拿手的东西", "画得和范例一模一样"]], ["欣赏名作时，好的观察方法是？", "先整体看，再找线条、形状、色彩的秘密", ["只看画框好不好看", "数一数画了几笔就走", "不看作品直接画"]], ["作品完成后，最值得分享的是？", "我的创意和遇到的困难", ["谁画得最快", "谁用的颜色最多", "不用介绍，交上去就行"]]]}, {"no": 19, "unit": "传统的魅力", "title": "剪窗花", "practice": "造型·表现", "focus": "对称剪纸：对折剪出左右对称的图案，镂空之美", "famous": "马蒂斯晚年剪纸《蜗牛》与中国民间剪纸——剪刀也能画画", "jiangxi": "瑞昌剪纸（国家级非遗）：江西老手艺，一把剪刀剪出花鸟鱼虫", "game": "折一折猜一猜", "game_rule": "教师对折剪一刀，学生预测展开后的图案，再验证对称原理", "task": "剪一幅对称窗花（花/鱼/福字），贴在红纸上并互赠祝福", "materials": "红纸、剪刀、胶棒", "hook": "剪刀变魔术：老师对折剪一刀，展开前先猜图案。", "cross": "数学：轴对称；语文：祝福语书写", "chant": "小眼睛，看老师；小画笔，听指挥——折一折猜一猜，开始啦！", "reward": "集星奖励：发现星、创意星、合作星、文化星，集满四星兑换“小小艺术家”印章。", "goals": ["审美感知：观察与欣赏中发现“对称剪纸”的美，能用美术语言简单描述感受。", "艺术表现：运用线条、形状、色彩或剪贴等方法，围绕《剪窗花》完成一件有想法的作品。", "创意实践：在小游戏与创作中大胆尝试、与同伴合作，能说明自己的创意从哪里来。", "文化理解：联系江西本土文化与中外经典案例，感受美术与生活、家乡的联系。"], "key": "理解并运用：对称剪纸：对折剪出左右对称的图案，镂空之美。", "difficulty": "把观察到的特征转化为自己的画面/作品，避免照抄范例；教师以分层任务与同伴互助突破。", "quiz": [["这节课我们最要练好的本领是？", "对称剪纸", ["把颜色涂得越满越好", "只画自己最拿手的东西", "画得和范例一模一样"]], ["欣赏名作时，好的观察方法是？", "先整体看，再找线条、形状、色彩的秘密", ["只看画框好不好看", "数一数画了几笔就走", "不看作品直接画"]], ["作品完成后，最值得分享的是？", "我的创意和遇到的困难", ["谁画得最快", "谁用的颜色最多", "不用介绍，交上去就行"]]]}, {"no": 20, "unit": "我们来合作", "title": "我是小公民", "practice": "综合·探索", "focus": "公共标识与文明行为：用图画表达规则与责任", "famous": "世界著名公共标识设计与北京奥运图标——小图标有大作用", "jiangxi": "南昌地铁文明乘车、鄱阳湖护鸟志愿者：江西小公民在行动", "game": "文明大富翁", "game_rule": "掷骰走格，遇到文明行为前进、浪费行为后退，边玩边辨对错", "task": "小组合作设计校园文明标识牌，图文结合并到校园张贴宣讲", "materials": "卡纸、彩笔、木棍/胶贴", "hook": "文明小法官：出示校园行为图卡，举牌判断文明还是不文明。", "cross": "道德与法治：公共规则；语文：文明标语", "chant": "小眼睛，看老师；小画笔，听指挥——文明大富翁，开始啦！", "reward": "集星奖励：发现星、创意星、合作星、文化星，集满四星兑换“小小艺术家”印章。", "goals": ["审美感知：观察与欣赏中发现“公共标识与文明行为”的美，能用美术语言简单描述感受。", "艺术表现：运用线条、形状、色彩或剪贴等方法，围绕《我是小公民》完成一件有想法的作品。", "创意实践：在小游戏与创作中大胆尝试、与同伴合作，能说明自己的创意从哪里来。", "文化理解：联系江西本土文化与中外经典案例，感受美术与生活、家乡的联系。"], "key": "理解并运用：公共标识与文明行为：用图画表达规则与责任。", "difficulty": "把观察到的特征转化为自己的画面/作品，避免照抄范例；教师以分层任务与同伴互助突破。", "quiz": [["这节课我们最要练好的本领是？", "公共标识与文明行为", ["把颜色涂得越满越好", "只画自己最拿手的东西", "画得和范例一模一样"]], ["欣赏名作时，好的观察方法是？", "先整体看，再找线条、形状、色彩的秘密", ["只看画框好不好看", "数一数画了几笔就走", "不看作品直接画"]], ["作品完成后，最值得分享的是？", "我的创意和遇到的困难", ["谁画得最快", "谁用的颜色最多", "不用介绍，交上去就行"]]]}], "assets": [["景德镇青花瓷", "非遗工艺", "中国瓷都，蓝白之间惊艳世界", "纹样观察、蓝白配色、纸盘青花设计", "青花、文具、生活用品"], ["婺源徽派民居", "建筑风景", "白墙黛瓦马头墙，油菜花海绕村庄", "画房子、春夏色彩、家乡风景", "房子、色彩、回家"], ["滕王阁", "历史地标", "落霞与孤鹜齐飞，赣江边的千古名楼", "地标造型、书挡/贺卡主题", "书挡、校园、公民"], ["井冈山与红军桥", "红色文化", "中国革命的摇篮，红军桥见证烽火岁月", "红色故事、桥梁结构、致敬创作", "红军桥、勇敢"], ["鄱阳湖白鹤与江豚", "自然生态", "湿地精灵与微笑天使，江西的生态名片", "动物造型、环保与合作主题", "动物、水族馆、公民"], ["瑞昌剪纸", "非遗工艺", "国家级非遗，一把剪刀剪出花鸟世界", "对称剪纸、纹样与镂空", "窗花、虫虫、大嘴巴"], ["赣南采茶戏", "戏曲民俗", "茶香里的戏曲，丑角造型夸张生动", "人物特征、表情与动态", "童话、勇敢、幸福"], ["庐山云雾", "自然风景", "不识庐山真面目，只缘身在此山中", "冷暖色、远近虚实、风向观察", "色彩、风向标、回家"], ["龙虎山与赣江龙舟", "民俗风景", "端午龙舟竞渡，锣鼓声里见合作", "节日造型、节奏与合作游戏", "端午、幸福"], ["客家围屋", "建筑民俗", "几代同堂的圆形家园，团圆的象征", "家庭主题、圆形构图", "幸福一家、房子"], ["夏布绣与江西刺绣", "非遗工艺", "麻布上的针线画，质朴而精致", "线条纹样、手工装饰", "青花、窗花、文具"], ["南昌八一广场", "红色地标", "军旗升起的地方，城市的精神坐标", "标识设计、小公民主题", "公民、红军桥"]], "games": [["影子猜猜猜", "欣赏导入", "剪影/局部图", "特征识别与美术语言表达"], ["形状寻宝", "造型探究", "形状贴纸", "基本形概括与观察"], ["色彩温度计", "色彩教学", "冷暖色卡", "冷暖感受与色彩选择"], ["纹样接龙", "纹样教学", "长条纸", "重复、对称、连续纹样"], ["表情变变变", "人物教学", "情境卡", "表情动态与情感表达"], ["文明大富翁", "综合实践", "棋盘骰子", "规则意识与合作"], ["色彩侦探", "全课通用", "色卡", "颜色辨认与专注力（应用内可玩）"], ["知识抢答", "巩固环节", "题卡", "知识点复盘（应用内可玩）"], ["对称画板", "造型探究", "投影触控/鼠标", "对称与纹样创作（应用内可玩）"], ["记忆翻牌", "欣赏导入", "图案卡牌", "观察记忆与特征识别（应用内可玩）"], ["幸运转盘", "展示环节", "转盘", "随机点名与分组（应用内可玩）"], ["课堂计时器", "创作环节", "计时器", "时间管理与专注（应用内可玩）"], ["骰子创作", "创意实践", "大骰子", "随机组合激发想象（应用内可玩）"], ["影子剧场", "综合探索", "手电筒幕布", "造型与故事表演"], ["寻宝打卡", "观察活动", "任务卡", "校园观察与记录"], ["作品走秀", "展示评价", "音乐", "自信表达与互评"], ["形状找茬", "观察活动", "图形卡", "观察辨别（应用内可玩）"], ["调色大师", "色彩教学", "颜料", "三原色与间色（应用内可玩）"], ["纹样接龙", "纹样教学", "纹样卡", "重复规律（应用内可玩）"], ["影子猜猜", "欣赏导入", "剪影", "轮廓特征（应用内可玩）"], ["集星榜", "课堂管理", "星星贴", "小组合作激励（应用内可玩）"]], "rubric": [["教学设计", "目标对标2022版艺术课标核心素养，可观测、可评价", 10], ["教学设计", "情境真实有趣，问题链层层递进而非满堂问", 10], ["教学设计", "重难点突破有支架（示范/分层/合作），非教师包办", 10], ["课件制作", "版式统一、字号适切、图文比例合理，无廉价渐变与花哨动画", 10], ["课件制作", "素材清晰且注明来源，名作与本土文化案例典型", 10], ["课堂实施", "小游戏服务于知识点巩固，有规则、有反馈、有复盘", 10], ["课堂实施", "学生创作时间充足（≥15分钟），教师巡视指导有针对性", 10], ["课堂实施", "评价多元：自评、互评、师评结合，量规提前呈现", 10], ["育人价值", "江西文化融入自然，不贴标签、不说教", 10], ["育人价值", "板书/总结回扣目标，课后拓展可操作", 10]]};
+const COLORS=["#C05038","#C79A3B","#3E7D64","#2F6B9A","#C97B92","#7A6AA8","#6FA287","#B87A4A"];
+const PCOLOR={"欣赏·评述":"#C97B92","造型·表现":"#C05038","设计·应用":"#2F6B9A","综合·探索":"#3E7D64"};
+let cur=DATA.lessons[0];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("on");setTimeout(()=>e.classList.remove("on"),2200)}
+function show(v){
+ document.querySelectorAll(".view").forEach(e=>e.classList.remove("on"));
+ $("#v-"+v).classList.add("on");
+ document.querySelectorAll("#tabs button").forEach(b=>b.classList.toggle("on",b.dataset.v===v||(v==="detail"&&b.dataset.v==="home")));
+ window.scrollTo({top:0});
+ if(v==="studio")renderStudio();
+ if(v==="plan")renderPlan();
+}
+$("#tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b)show(b.dataset.v)});
+
+function renderLessons(){
+ const q=$("#q").value.trim();
+ let html="",lastUnit="";
+ for(const L of DATA.lessons){
+  if(q && !(L.title+L.game+L.unit).includes(q)) continue;
+  if(L.unit!==lastUnit){if(lastUnit)html+="</div>";html+=`<h2 class="unit serif">单元 · ${esc(L.unit)}</h2><div class="grid">`;lastUnit=L.unit}
+  html+=`<button class="lesson" onclick="openLesson(${L.no})">
+   <span class="no" style="color:${COLORS[(L.no-1)%8]};border-color:${COLORS[(L.no-1)%8]}">${L.no}</span>
+   <span><h3>第${L.no}课 ${esc(L.title)}<span class="tag" style="color:${PCOLOR[L.practice]||'#888'};border-color:${PCOLOR[L.practice]||'#888'}">${esc(L.practice)}</span></h3>
+   <p>${esc(L.focus)}</p></span>
+   <span class="gamechip">游戏 · ${esc(L.game)}</span></button>`;
+ }
+ if(lastUnit)html+="</div>";
+ $("#lessons").innerHTML=html||'<div class="card">没有找到相关课程，换个关键词试试。</div>';
+}
+$("#q").addEventListener("input",renderLessons);
+
+function edits(no){try{return JSON.parse(localStorage.getItem("gm-edit-"+no)||"{}")}catch(e){return{}}}
+function merged(L){return Object.assign({},L,edits(L.no))}
+
+/* ---------- v4 名师授课锦囊 ---------- */
+function teacherGuide(L){
+ const focusShort=(L.focus||"").split("：")[0];
+ return [
+  ["开场白 · 照着念","小朋友们，今天我们要去一个特别的地方探险——《"+L.title+"》。先闭上眼睛想一想："+L.hook+"睁开眼睛，把你想到的画面悄悄告诉同桌。"],
+  ["提问链 · 三层递进","①观察层：你第一眼看到了什么？②发现层："+focusShort+"藏着什么规律？③创造层：如果让你来设计，你会怎么变一变？每层停顿3秒，让思考发生。"],
+  ["过渡语 · 环节衔接","看完大师的作品，我们的手也痒痒了——先玩一个小游戏《"+L.game+"》，把本领练熟，再开始创作。"],
+  ["具体表扬 · 夸到点子上","不说“你真棒”，说“你把"+focusShort+"用得真巧，线条一重复，画面就有了节奏”；表扬方法、努力与进步，让每个孩子知道好在哪里。"],
+  ["巡视指导 · 三句话","①你想表达什么故事？②哪一处最满意？③如果再添一笔，你会添在哪里？先肯定、再提问、后建议，不直接动手替孩子改。"],
+  ["课堂节奏 · 收放自如","导入5分钟抓注意力，探究10分钟给思考，游戏7分钟释放能量，创作15分钟沉浸安静，展示3分钟收获成就。口令："+(L.chant||"小眼睛，看老师；小耳朵，认真听。")],
+  ["吸收检测 · 出口条3-2-1","下课前1分钟：说出3个发现、2个本领、1个还想知道的问题。教师快速扫读，判断目标达成，决定下节课补什么。"],
+  ["差异化 · 人人成功","基础层完成主体给支架图；进阶层添故事与背景；挑战层融入江西元素并讲解。快手孩子当小老师，慢手孩子先完成最重要的一步。"],
+  ["课前预学 · 5分钟","观察生活中与《"+L.title+"》有关的事物，拍一拍或画一画，带一个问题来课堂。"],
+  ["课后巩固 · 玩中学","把今天的本领用在生活里："+L.task+"完成后再讲给家人听——能讲清楚，才是真学会。"],
+  ["家校共育 · 一句话","请家长做孩子的第一观众：只问“你画的是什么故事？哪里最得意？”不评判像不像，保护创作自信。"],
+ ];
+}
+function teacherGuideHtml(L){
+ return `<div class="card sec guide"><h3>名师授课锦囊 · 让课堂更丰富、更好玩、更好吸收</h3>`+
+  teacherGuide(L).map(([t,b])=>`<div class="guideitem"><b>${esc(t)}</b><p>${esc(b)}</p></div>`).join("")+
+  `</div>`;
+}
+function teacherGuideText(L){
+ return "\n\n## 附录：名师授课锦囊（授课脚本）\n"+
+  teacherGuide(L).map(([t,b])=>`### ${t}\n${b}`).join("\n\n")+"\n";
+}
+
+
+/* ---------- v5 授课逐字稿 ---------- */
+function scriptText(L){
+const focusShort=(L.focus||"").split("：")[0];
+const quiz=L.quiz.map((q,i)=>`师：抢答第${i+1}题——${q[0]}\n生（预设）：${q[1]}！\n师：答对了，星星送给你们组。`).join("\n");
+return `# 第${L.no}课《${L.title}》授课逐字稿（40分钟）
+
+> 用法：方括号内为动作与课件提示；“生（预设）”为预设学生回答，实际课堂灵活接话；每环节标注时间，超时优先压缩探究环节，保创作时间。
+
+## 课前（铃响前1分钟）
+【课件停在封面页，材料分发到小组，展示区清空】
+师：小朋友们，把${L.materials.split("、")[0]||"材料"}放在桌角，小手放好——我们的美术探险马上开始。
+
+## 一、情境导入 · 发现美（0—5分钟）
+【出示导入页，播放/呈现趣味导入情境】
+师：${L.hook}
+师：先闭上眼睛想一想，再把想到的画面悄悄告诉同桌。（停顿10秒）
+生（预设）：我想到的是……（自由发言）
+师：你们的想象真丰富！今天我们就走进《${L.title}》，一起寻找「${focusShort}」的秘密。我们的旅程是：看一看、玩一玩、做一做、说一说。
+师：课堂口令——${L.chant||"小眼睛，看老师；小耳朵，认真听。"}
+生（齐）：（回应口令）
+
+## 二、欣赏探究 · 向大师与家乡学习（5—15分钟）
+【出示名作页，图片放大，留白3秒让学生看】
+师：先不说话，用眼睛慢慢看。第一眼，你看到了什么？感觉怎么样？
+生（预设）：我看到了……感觉很……（整体感受）
+师：说得真好。再靠近一点看：线条、形状、颜色里藏着什么秘密？同桌讨论一分钟。
+【小组讨论，教师巡视倾听，记录好发现】
+师：谁来分享你们组的发现？请指着画面说。
+生（预设）：我们发现……（局部发现）
+师：你用美术的眼睛看出了门道！这就是今天的本领——${L.key||L.focus}。
+【板书：发现美——${focusShort}】
+师：${L.famous}
+师：其实我们的家乡江西也有这样的美。${L.jiangxi}
+师：如果向外地小朋友介绍江西，你会选哪个画面？为什么？
+生（预设）：我选……因为……
+师：心里装着家乡美的人，画出的画最有感情。
+
+## 三、课堂小游戏 · 玩中巩固（15—22分钟）
+【出示游戏页，讲清规则并示范一轮】
+师：本领学到了，敢不敢接受挑战？游戏《${L.game}》——${L.game_rule}。
+师：规则听清了吗？玩的时候记住要用今天的本领：${focusShort}。准备——开始！
+【组织游戏，全员参与不淘汰；答错给提示再来一次；教师捕捉好方法放大表扬】
+师：停！一句话复盘：你刚才用了哪个美术本领？哪里最难？
+生（预设）：我用了……最难的是……
+${quiz}
+
+## 四、技法示范与创作实践 · 创造美（22—37分钟）
+【出示示范页，教师在实物投影下三步示范，边画边讲】
+师：看老师变魔术。第一步，定大形——先抓住主要特征，大胆落笔，不怕画错。
+师：第二步，添细节讲故事——加上能说明故事的小细节。
+师：第三步，巧装饰——颜色和纹样要有选择。老师故意留一处不完美，等你们超越我！
+师：今天的创作任务是：${L.task}
+师：基础任务完成主体；想挑战的同学添背景和故事；最厉害的挑战是融入江西元素，并给作品题字。计时开始，安静创作，音乐响起时收尾。
+【播放轻音乐，教师巡视：先肯定、再提问、后建议】
+师（巡视话术）：你想表达什么故事？哪一处最满意？如果再添一笔，你会添在哪里？
+师（对畏难学生）：先完成最重要的一步，老师陪你一起想。
+师（对快手学生）：你已经完成啦，来当小老师，帮同桌出个主意。
+【剩余3分钟提醒】师：还有3分钟，给作品做最后的打扮，写上名字。
+
+## 五、展示评价 · 小小美术馆（37—40分钟）
+【作品贴到展示区，学生走秀参观】
+师：小小美术馆开馆啦！先夸夸自己：我最满意的是……再夸夸同学：我发现你的作品……
+生（预设）：我最满意……我发现他……
+师：对照我们的量规：审美感知、艺术表现、创意实践、文化理解——每项三星。${L.reward||""}
+师：出口条时间：说出3个发现、2个本领、1个还想知道的问题。
+生（预设）：我发现了……我学会了……我想知道……
+师：今天我们用「${focusShort}」发现了美、创造了美，也记住了家乡的美。课后把本领用在生活里，画下来讲给家人听。下课！
+
+## 应急预案
+- 冷场：换“指图说话”——请学生指着画面说一处发现；或同桌先说再汇报。
+- 超时：压缩欣赏讨论，游戏只玩一轮，创作时间不低于12分钟。
+- 材料问题：备用材料盒提前备好；剪刀等工具强调安全，活动后小组长清点回收。
+- 作品雷同：出示“变一变”锦囊——换颜色、换角度、添故事，鼓励超越示范。
+`;
+}
+function scriptHtml(L){
+return `<div class="card sec guide"><h3>授课逐字稿 · 40分钟照着上</h3>
+<p class="small">教师台词、预设学生回答、追问与应急预案齐全；可语音朗读跟读备课，也可复制下载打印带进课堂。</p>
+<div class="row">
+<button class="btn" onclick="speakScript(false)">朗读全文</button>
+<button class="btn green" onclick="speakScript(true)">只读教师台词</button>
+</div>
+<div class="row" style="margin-top:10px">
+<button class="btn ghost" onclick="pauseSpeak()">暂停 / 继续</button>
+<button class="btn ghost" onclick="stopSpeak()">停止</button>
+<select onchange="setRate(this.value)" aria-label="朗读语速">
+<option value="0.8">慢速 0.8</option>
+<option value="0.95" selected>常速 0.95</option>
+<option value="1.15">快速 1.15</option>
+</select>
+</div>
+<div class="small" id="ttsstate" style="margin-top:8px"></div>
+<div class="row" style="margin-top:10px">
+<button class="btn blue" onclick="downloadScript()">下载逐字稿</button>
+<button class="btn gold" onclick="copyScript()">复制逐字稿</button>
+</div>
+<details class="scriptbox"><summary>展开逐字稿全文</summary>
+<pre>${esc(scriptText(L))}</pre>
+</details></div>`;
+}
+function downloadScript(){
+const L=merged(cur);
+saveBlob(new Blob([scriptText(L)],{type:"text/markdown;charset=utf-8"}),
+`第${L.no}课-${L.title}-授课逐字稿.md`);toast("逐字稿已下载");}
+async function copyScript(){
+try{await navigator.clipboard.writeText(scriptText(merged(cur)));toast("逐字稿已复制");}
+catch(e){toast("复制失败，请用下载逐字稿");}}
+
+
+/* ---------- v6 逐字稿语音朗读 ---------- */
+let _tts={chunks:[],i:0,playing:false,rate:0.95};
+function scriptSpeakText(L,teacherOnly){
+ let t=scriptText(L);
+ if(teacherOnly){
+  t=t.split("\n").filter(line=>/^师[：(]/.test(line.trim()))
+     .map(line=>line.replace(/^师[（(][^）)]*[）)]：/,"").replace(/^师：/,"")).join("\n");
+ }else{
+  t=t.replace(/^#.*$/gm,"").replace(/^>.*$/gm,"").replace(/^##\s*/gm,"")
+     .replace(/【[^】]*】/g,"").replace(/^生（预设）：/gm,"学生回答：")
+     .replace(/^师[（(][^）)]*[）)]：/gm,"").replace(/^师：/gm,"")
+     .replace(/^生（齐）：/gm,"学生齐答：").replace(/^-\s*/gm,"");
+ }
+ return t.replace(/\n{2,}/g,"\n").trim();
+}
+function speakScript(teacherOnly){
+ if(!("speechSynthesis" in window)){toast("当前浏览器不支持语音朗读");return;}
+ stopSpeak();
+ const text=scriptSpeakText(merged(cur),teacherOnly);
+ _tts.chunks=text.match(/[^。！？\n]+[。！？]?/g).map(x=>x.trim()).filter(Boolean);
+ _tts.i=0;_tts.playing=true;
+ toast(teacherOnly?"开始朗读教师台词":"开始朗读逐字稿全文");
+ speakNext();
+}
+function speakNext(){
+ if(!_tts.playing||_tts.i>=_tts.chunks.length){
+  if(_tts.playing)toast("朗读完成");_tts.playing=false;return;}
+ const u=new SpeechSynthesisUtterance(_tts.chunks[_tts.i]);
+ u.lang="zh-CN";u.rate=_tts.rate;u.pitch=1.05;
+ const voices=speechSynthesis.getVoices();
+ const zh=voices.find(v=>/zh[-_]CN/i.test(v.lang)&&/Ting|Mei|普通话|中文/i.test(v.name))
+       ||voices.find(v=>/^zh/i.test(v.lang));
+ if(zh)u.voice=zh;
+ u.onend=()=>{_tts.i++;speakNext();};
+ u.onerror=()=>{_tts.i++;speakNext();};
+ speechSynthesis.speak(u);
+ const st=document.querySelector("#ttsstate");
+ if(st)st.textContent=`朗读中 ${_tts.i+1} / ${_tts.chunks.length} 句`;
+}
+function pauseSpeak(){
+ if(!("speechSynthesis" in window))return;
+ if(speechSynthesis.speaking&&!speechSynthesis.paused){speechSynthesis.pause();toast("已暂停");}
+ else if(speechSynthesis.paused){speechSynthesis.resume();toast("继续朗读");}
+}
+function stopSpeak(){
+ _tts.playing=false;
+ if("speechSynthesis" in window)speechSynthesis.cancel();
+ const st=document.querySelector("#ttsstate");
+ if(st)st.textContent="";
+}
+function setRate(r){_tts.rate=parseFloat(r);toast("语速 "+r+" 倍（下一句生效）");}
+
+function openLesson(no){
+ cur=DATA.lessons.find(l=>l.no===no);
+ const L=merged(cur);
+ const secs=[["趣味导入",L.hook],["知识点",L.focus],["欣赏名作",L.famous],["江西连接",L.jiangxi],
+  ["课堂小游戏 · "+L.game,L.game_rule],["创作任务",L.task],["材料准备",L.materials],
+  ["跨学科",L.cross],["课堂口令",L.chant],["集星奖励",L.reward]];
+ $("#detail").innerHTML=`
+  <div class="card sec" style="border-top:3px solid ${COLORS[(L.no-1)%8]}">
+   <h2 class="serif" style="margin:0">第${L.no}课 ${esc(L.title)}</h2>
+   <p class="small">${esc(L.unit)} · ${esc(L.practice)} · 核心素养：审美感知 / 艺术表现 / 创意实践 / 文化理解</p>
+   <div class="row">
+    <button class="btn" onclick="startQuiz(${L.no})">知识抢答</button>
+    <button class="btn blue" onclick="show('studio')">课件工坊</button>
+    <button class="btn green" onclick="show('plan')">完整教案</button>
+   </div>
+  </div>
+  ${secs.map(([t,b])=>`<div class="card sec"><h3>${esc(t)}</h3><p>${esc(b)}</p></div>`).join("")}
+  ${teacherGuideHtml(L)}
+  ${scriptHtml(L)}
+  <div class="card sec"><h3>✏️ 教师自由编辑（自动保存到本机）</h3>
+   ${[["title","课题"],["hook","趣味导入"],["focus","知识点"],["jiangxi","江西素材"],["game_rule","游戏规则"],["task","创作任务"]].map(([k,t])=>
+    `<label class="f">${t}</label><textarea data-k="${k}">${esc(L[k])}</textarea>`).join("")}
+   <label class="f">我的思路笔记</label><textarea data-k="note" placeholder="记录你的教学灵感…">${esc(L.note||"")}</textarea>
+   <div class="row" style="margin-top:12px">
+    <button class="btn" onclick="saveEdit()">保存编辑</button>
+    <button class="btn ghost" onclick="resetEdit()">恢复默认</button>
+   </div>
+  </div>`;
+ show("detail");
+}
+function saveEdit(){
+ const o={};document.querySelectorAll("#detail textarea").forEach(t=>o[t.dataset.k]=t.value);
+ localStorage.setItem("gm-edit-"+cur.no,JSON.stringify(o));toast("已保存，下次打开还在 ✅");openLesson(cur.no);
+}
+function resetEdit(){localStorage.removeItem("gm-edit-"+cur.no);toast("已恢复默认");openLesson(cur.no)}
+function planText(){
+ const L=merged(cur);
+ return `# 第${L.no}课 ${L.title} 教学设计\n\n单元：${L.unit}｜艺术实践：${L.practice}\n对标2022版义务教育艺术课程标准\n\n## 趣味导入\n${L.hook}\n\n## 知识点\n${L.focus}\n\n## 欣赏名作\n${L.famous}\n\n## 江西文化连接\n${L.jiangxi}\n\n## 课堂小游戏：${L.game}\n${L.game_rule}\n\n## 创作任务\n${L.task}\n\n## 材料准备\n${L.materials}\n\n## 跨学科\n${L.cross}\n\n## 课堂口令\n${L.chant}\n\n## 集星奖励\n${L.reward}\n${L.note?`\n## 教师思路笔记\n${L.note}\n`:""}`+teacherGuideText(L)+"\n"+scriptText(L);
+}
+function downloadPlan(){
+ const a=document.createElement("a");
+ a.href=URL.createObjectURL(new Blob([planText()],{type:"text/markdown;charset=utf-8"}));
+ a.download=`第${cur.no}课-${merged(cur).title}-教案.md`;a.click();toast("教案已下载 ⬇");
+}
+async function copyPlan(){try{await navigator.clipboard.writeText(planText());toast("教案已复制 📋")}catch(e){toast("复制失败，请用下载教案")}}
+
+/* ---------- 游戏 v2：国风插画素材 + 闯关玩法 ---------- */
+const ART={
+ vase:`<svg viewBox="0 0 100 100"><path d="M39 10h22l-2.5 13c9.5 4.6 15.5 14.4 15.5 27C74 70 63.5 88 50 88S26 70 26 50c0-12.6 6-22.4 15.5-27z" fill="#FDFBF7" stroke="#22303A" stroke-width="3" stroke-linejoin="round"/><path d="M37 23h26M39 10h22" stroke="#C79A3B" stroke-width="4" stroke-linecap="round"/><path d="M29 46c7-6 14 5 21-1s14 5 21-1M31 66c6-5 12 4 19-1s13 4 19-1" fill="none" stroke="#2F6B9A" stroke-width="3.4" stroke-linecap="round"/><circle cx="50" cy="56" r="6.5" fill="none" stroke="#2F6B9A" stroke-width="3"/><circle cx="50" cy="56" r="2" fill="#C05038"/><path d="M35 36c-3 6-4 12-3 19" fill="none" stroke="#D7E4EC" stroke-width="4" stroke-linecap="round"/></svg>`,
+ lantern:`<svg viewBox="0 0 100 100"><path d="M50 4v8" stroke="#22303A" stroke-width="3" stroke-linecap="round"/><rect x="38" y="12" width="24" height="8" rx="3" fill="#C79A3B" stroke="#22303A" stroke-width="2.6"/><ellipse cx="50" cy="46" rx="31" ry="27" fill="#C05038" stroke="#22303A" stroke-width="3"/><path d="M50 19v54M33 24c-7 13-7 31 0 44M67 24c7 13 7 31 0 44" fill="none" stroke="#E8A08A" stroke-width="2.6"/><text x="50" y="55" text-anchor="middle" font-size="21" font-family="Songti SC,serif" font-weight="700" fill="#F3D9A4">福</text><rect x="40" y="73" width="20" height="7" rx="3" fill="#C79A3B" stroke="#22303A" stroke-width="2.6"/><path d="M44 80v10M50 80v13M56 80v10" stroke="#C79A3B" stroke-width="3" stroke-linecap="round"/></svg>`,
+ kite:`<svg viewBox="0 0 100 100"><path d="M50 6 L82 36 L50 70 L18 36Z" fill="#FDFBF7" stroke="#22303A" stroke-width="3" stroke-linejoin="round"/><path d="M50 6 L82 36 L50 36Z" fill="#E0A93E"/><path d="M50 36 L82 36 L50 70Z" fill="#3E7D64"/><path d="M18 36 L50 36 L50 70Z" fill="#C97B92"/><circle cx="50" cy="36" r="7" fill="#C05038" stroke="#FDFBF7" stroke-width="2.6"/><path d="M50 70c-5 8 6 9 1 16" fill="none" stroke="#22303A" stroke-width="2.6" stroke-linecap="round"/><circle cx="45" cy="79" r="3.4" fill="#2F6B9A"/><circle cx="54" cy="89" r="3.4" fill="#C79A3B"/></svg>`,
+ crane:`<svg viewBox="0 0 100 100"><path d="M42 78l-3 14M54 79l2 13" stroke="#22303A" stroke-width="3" stroke-linecap="round"/><ellipse cx="45" cy="62" rx="28" ry="19" fill="#FDFBF7" stroke="#22303A" stroke-width="3"/><path d="M26 58c10-11 30-12 40-1-8 10-28 11-40 1z" fill="#B9CFC0"/><path d="M63 54c9-11 7-23 15-32" fill="none" stroke="#FDFBF7" stroke-width="12" stroke-linecap="round"/><path d="M63 54c9-11 7-23 15-32" fill="none" stroke="#22303A" stroke-width="3" stroke-linecap="round" opacity=".28"/><circle cx="80" cy="19" r="10" fill="#FDFBF7" stroke="#22303A" stroke-width="3"/><circle cx="80" cy="12" r="4" fill="#C05038"/><path d="M89 20l10 3-10 4z" fill="#C79A3B" stroke="#22303A" stroke-width="2.2" stroke-linejoin="round"/><circle cx="82" cy="19" r="2.2" fill="#22303A"/><circle cx="34" cy="63" r="4" fill="#EFC3CE" opacity=".8"/></svg>`,
+ dolphin:`<svg viewBox="0 0 100 100"><path d="M10 58c7-24 33-39 56-31 11 4 18 13 22 24-7 2-12 1-16-3 1 13-8 25-22 29C33 82 14 73 10 58z" fill="#7FA8C4" stroke="#22303A" stroke-width="3" stroke-linejoin="round"/><path d="M21 67c11 8 31 8 43-4-4 11-17 16-27 13-7-2-13-5-16-9z" fill="#EAF2F7"/><path d="M44 34c3-8 10-13 18-14-2 7-7 12-14 15z" fill="#5E8DAD" stroke="#22303A" stroke-width="2.6" stroke-linejoin="round"/><circle cx="72" cy="46" r="3.2" fill="#22303A"/><path d="M76 55c3 2 7 2 10-1" fill="none" stroke="#22303A" stroke-width="2.6" stroke-linecap="round"/><circle cx="66" cy="54" r="4" fill="#EFC3CE" opacity=".85"/><path d="M14 86q9-6 18 0t18 0 18 0 18 0" fill="none" stroke="#2F6B9A" stroke-width="3" stroke-linecap="round"/></svg>`,
+ pavilion:`<svg viewBox="0 0 100 100"><path d="M12 30 L50 10 L88 30 L77 30 L77 39 L23 39 L23 30Z" fill="#3E7D64" stroke="#22303A" stroke-width="3" stroke-linejoin="round"/><rect x="30" y="39" width="40" height="15" fill="#F3EAD8" stroke="#22303A" stroke-width="2.6"/><path d="M18 63 L50 45 L82 63 L72 63 L72 71 L28 71 L28 63Z" fill="#C05038" stroke="#22303A" stroke-width="3" stroke-linejoin="round"/><rect x="33" y="71" width="34" height="15" fill="#FDFBF7" stroke="#22303A" stroke-width="2.6"/><path d="M44 86V76a6 6 0 0 1 12 0v10" fill="#7A4A32"/><rect x="24" y="86" width="52" height="6" rx="3" fill="#C79A3B"/><circle cx="26" cy="46" r="3.4" fill="#E0A93E"/><circle cx="74" cy="46" r="3.4" fill="#E0A93E"/></svg>`,
+ fish:`<svg viewBox="0 0 100 100"><path d="M12 50c15-19 38-27 55-16 8 5 12 10 14 16-2 6-6 11-14 16C50 77 27 69 12 50z" fill="#E0A93E" stroke="#22303A" stroke-width="3" stroke-linejoin="round"/><path d="M80 50l15-17v34z" fill="#C05038" stroke="#22303A" stroke-width="3" stroke-linejoin="round"/><path d="M38 36c6 8 6 20 0 28M52 32c7 10 7 26 0 36" fill="none" stroke="#C79A3B" stroke-width="3"/><path d="M45 62c6-2 11 1 13 7-6 3-12 1-15-4z" fill="#C97B92"/><circle cx="30" cy="45" r="4" fill="#22303A"/><circle cx="31.5" cy="43.5" r="1.3" fill="#fff"/><path d="M18 57c4 3 9 3 13 0" fill="none" stroke="#22303A" stroke-width="2.6" stroke-linecap="round"/><circle cx="88" cy="22" r="4" fill="none" stroke="#7FA8C4" stroke-width="2.4"/><circle cx="78" cy="14" r="2.8" fill="none" stroke="#7FA8C4" stroke-width="2.2"/></svg>`,
+ boat:`<svg viewBox="0 0 100 100"><path d="M50 8v52" stroke="#7A4A32" stroke-width="4" stroke-linecap="round"/><path d="M54 13 L84 54 L54 54Z" fill="#FDFBF7" stroke="#22303A" stroke-width="3" stroke-linejoin="round"/><path d="M46 21 L22 54 L46 54Z" fill="#E8D9BC" stroke="#22303A" stroke-width="3" stroke-linejoin="round"/><path d="M50 8l14 5-14 5z" fill="#C05038"/><path d="M10 62h80l-11 19H25z" fill="#C05038" stroke="#22303A" stroke-width="3" stroke-linejoin="round"/><path d="M24 70h52" stroke="#E8A08A" stroke-width="3" stroke-linecap="round"/><path d="M12 90q9-6 18 0t18 0 18 0 18 0" fill="none" stroke="#2F6B9A" stroke-width="3" stroke-linecap="round"/></svg>`,
+ house:`<svg viewBox="0 0 100 100"><path d="M18 44 L50 18 L82 44 L82 86 L18 86Z" fill="#FDFBF7" stroke="#22303A" stroke-width="3" stroke-linejoin="round"/><path d="M8 47 L50 13 L92 47 L81 47 L50 23 L19 47Z" fill="#33424E" stroke="#22303A" stroke-width="3" stroke-linejoin="round"/><path d="M42 86V63a8 8 0 0 1 16 0v23z" fill="#C05038" stroke="#22303A" stroke-width="2.6"/><circle cx="54" cy="74" r="2" fill="#E0A93E"/><circle cx="30" cy="58" r="7" fill="#D7E4EC" stroke="#22303A" stroke-width="2.6"/><rect x="64" y="52" width="12" height="12" rx="3" fill="#F3D9A4" stroke="#22303A" stroke-width="2.6"/><path d="M14 90h72" stroke="#3E7D64" stroke-width="4" stroke-linecap="round"/><circle cx="20" cy="82" r="4" fill="#C97B92"/><circle cx="82" cy="82" r="4" fill="#E0A93E"/></svg>`,
+ tree:`<svg viewBox="0 0 100 100"><path d="M46 60h9l3 30H42z" fill="#7A4A32" stroke="#22303A" stroke-width="2.6" stroke-linejoin="round"/><circle cx="50" cy="34" r="27" fill="#6FA287" stroke="#22303A" stroke-width="3"/><circle cx="27" cy="50" r="17" fill="#3E7D64" stroke="#22303A" stroke-width="3"/><circle cx="73" cy="50" r="17" fill="#3E7D64" stroke="#22303A" stroke-width="3"/><circle cx="38" cy="28" r="4" fill="#C05038"/><circle cx="61" cy="40" r="4" fill="#E0A93E"/><circle cx="48" cy="52" r="4" fill="#C97B92"/><circle cx="70" cy="24" r="3.4" fill="#C05038"/><path d="M16 92h68" stroke="#3E7D64" stroke-width="4" stroke-linecap="round"/></svg>`,
+ sun:`<svg viewBox="0 0 100 100"><g stroke="#E0A93E" stroke-width="6" stroke-linecap="round"><path d="M50 5v12M50 83v12M5 50h12M83 50h12M18 18l8 8M74 74l8 8M82 18l-8 8M26 74l-8 8"/></g><circle cx="50" cy="50" r="26" fill="#F0BE55" stroke="#22303A" stroke-width="3"/><circle cx="41" cy="46" r="3" fill="#22303A"/><circle cx="59" cy="46" r="3" fill="#22303A"/><path d="M41 57c5 5 13 5 18 0" fill="none" stroke="#22303A" stroke-width="3" stroke-linecap="round"/><circle cx="35" cy="55" r="4.4" fill="#E8A08A" opacity=".85"/><circle cx="65" cy="55" r="4.4" fill="#E8A08A" opacity=".85"/></svg>`,
+ flower:`<svg viewBox="0 0 100 100"><path d="M50 56v36" stroke="#3E7D64" stroke-width="5" stroke-linecap="round"/><path d="M50 76c-13 2-19-5-20-15 11-1 18 5 20 15zM50 84c13 2 19-5 20-15-11-1-18 5-20 15z" fill="#6FA287" stroke="#22303A" stroke-width="2.4" stroke-linejoin="round"/><g fill="#C97B92" stroke="#22303A" stroke-width="2.6"><circle cx="50" cy="18" r="12"/><circle cx="31" cy="31" r="12"/><circle cx="69" cy="31" r="12"/><circle cx="38" cy="48" r="12"/><circle cx="62" cy="48" r="12"/></g><circle cx="50" cy="35" r="11" fill="#F0BE55" stroke="#22303A" stroke-width="2.6"/><circle cx="46" cy="33" r="1.8" fill="#22303A"/><circle cx="54" cy="33" r="1.8" fill="#22303A"/><path d="M45 39c3 3 7 3 10 0" fill="none" stroke="#22303A" stroke-width="2.4" stroke-linecap="round"/></svg>`,
+ dragon:`<svg viewBox="0 0 100 100"><path d="M18 80c24 9 52-3 56-29" fill="none" stroke="#3E7D64" stroke-width="16" stroke-linecap="round"/><path d="M24 82c20 6 42-3 47-23" fill="none" stroke="#B9CFC0" stroke-width="5" stroke-linecap="round"/><circle cx="76" cy="42" r="18" fill="#6FA287" stroke="#22303A" stroke-width="3"/><path d="M65 28l-7-15 15 8M85 27l4-15 9 13" fill="#E0A93E" stroke="#22303A" stroke-width="2.4" stroke-linejoin="round"/><circle cx="80" cy="39" r="3.4" fill="#22303A"/><circle cx="88" cy="48" r="2.4" fill="#22303A"/><path d="M88 54c6 1 9 4 10 8M70 56c-5 4-11 5-16 3" fill="none" stroke="#C05038" stroke-width="3" stroke-linecap="round"/><path d="M34 66l-8-9M52 58l-5-11" stroke="#E0A93E" stroke-width="5" stroke-linecap="round"/></svg>`,
+ tiger:`<svg viewBox="0 0 100 100"><circle cx="25" cy="23" r="13" fill="#E0A93E" stroke="#22303A" stroke-width="3"/><circle cx="75" cy="23" r="13" fill="#E0A93E" stroke="#22303A" stroke-width="3"/><circle cx="25" cy="23" r="6" fill="#F3D9A4"/><circle cx="75" cy="23" r="6" fill="#F3D9A4"/><circle cx="50" cy="54" r="37" fill="#EFA83E" stroke="#22303A" stroke-width="3"/><path d="M50 18v12M34 24l5 10M66 24l-5 10M16 48h12M72 48h12" stroke="#22303A" stroke-width="3.4" stroke-linecap="round"/><ellipse cx="50" cy="68" rx="19" ry="14" fill="#FDF3DF"/><circle cx="37" cy="50" r="3.4" fill="#22303A"/><circle cx="63" cy="50" r="3.4" fill="#22303A"/><path d="M45 63h10l-5 6z" fill="#C05038"/><path d="M50 69v5M50 74c-4 4-10 4-13 0M50 74c4 4 10 4 13 0" fill="none" stroke="#22303A" stroke-width="2.6" stroke-linecap="round"/><circle cx="28" cy="64" r="4.6" fill="#E8A08A" opacity=".8"/><circle cx="72" cy="64" r="4.6" fill="#E8A08A" opacity=".8"/></svg>`,
+ whale:`<svg viewBox="0 0 100 100"><path d="M12 62c4-23 27-37 50-32 14 3 22 12 24 25-8 14-27 22-45 18C27 70 15 69 12 62z" fill="#2F6B9A" stroke="#22303A" stroke-width="3" stroke-linejoin="round"/><path d="M23 69c13 7 35 6 49-6-6 12-21 17-34 14-7-1-12-4-15-8z" fill="#EAF2F7"/><path d="M84 44l13-13c1 10-2 18-9 22z" fill="#2F6B9A" stroke="#22303A" stroke-width="2.6" stroke-linejoin="round"/><circle cx="34" cy="54" r="3.4" fill="#22303A"/><path d="M24 63c4 3 9 3 13 0" fill="none" stroke="#22303A" stroke-width="2.6" stroke-linecap="round"/><path d="M52 24c0-7-5-9-9-13M60 24c2-7 8-9 12-12" fill="none" stroke="#7FA8C4" stroke-width="3.4" stroke-linecap="round"/><circle cx="40" cy="9" r="3.4" fill="#7FA8C4"/><circle cx="75" cy="9" r="3.4" fill="#7FA8C4"/></svg>`,
+ bird:`<svg viewBox="0 0 100 100"><ellipse cx="47" cy="59" rx="29" ry="24" fill="#C05038" stroke="#22303A" stroke-width="3"/><circle cx="72" cy="37" r="17" fill="#C05038" stroke="#22303A" stroke-width="3"/><path d="M62 24c-2-8 2-14 8-18 1 7-1 13-5 18z" fill="#E0A93E" stroke="#22303A" stroke-width="2.4" stroke-linejoin="round"/><path d="M88 37l12 5-12 6z" fill="#E0A93E" stroke="#22303A" stroke-width="2.4" stroke-linejoin="round"/><path d="M28 52c12-9 29-7 37 5-9 10-27 11-37-5z" fill="#E8A08A"/><circle cx="76" cy="34" r="3.2" fill="#22303A"/><circle cx="64" cy="45" r="4.4" fill="#EFC3CE" opacity=".85"/><path d="M40 82l-2 10M54 82l2 10" stroke="#22303A" stroke-width="3" stroke-linecap="round"/></svg>`,
+ cloud:`<svg viewBox="0 0 100 100"><path d="M27 73a16 16 0 1 1 5-31 23 23 0 0 1 41-5 17 17 0 1 1 5 36z" fill="#FDFBF7" stroke="#22303A" stroke-width="3" stroke-linejoin="round"/><circle cx="42" cy="56" r="3" fill="#22303A"/><circle cx="60" cy="56" r="3" fill="#22303A"/><path d="M44 65c4 4 8 4 12 0" fill="none" stroke="#22303A" stroke-width="2.8" stroke-linecap="round"/><circle cx="34" cy="64" r="4.4" fill="#EFC3CE"/><circle cx="68" cy="64" r="4.4" fill="#EFC3CE"/><path d="M34 84l-3 8M52 84l-3 8M70 84l-3 8" stroke="#7FA8C4" stroke-width="3.4" stroke-linecap="round"/></svg>`,
+ star:`<svg viewBox="0 0 100 100"><path d="M50 7l12.5 28 30 3.5-22.5 20.5 6.5 29.5L50 73.5 23.5 88.5 30 59 7.5 38.5l30-3.5z" fill="#F0BE55" stroke="#22303A" stroke-width="3" stroke-linejoin="round"/><circle cx="42" cy="47" r="3" fill="#22303A"/><circle cx="58" cy="47" r="3" fill="#22303A"/><path d="M42 57c5 5 11 5 16 0" fill="none" stroke="#22303A" stroke-width="2.8" stroke-linecap="round"/><circle cx="35" cy="55" r="4.2" fill="#E8A08A" opacity=".85"/><circle cx="65" cy="55" r="4.2" fill="#E8A08A" opacity=".85"/></svg>`,
+ drum:`<svg viewBox="0 0 100 100"><path d="M24 30h52l-4 48H28z" fill="#C05038" stroke="#22303A" stroke-width="3" stroke-linejoin="round"/><ellipse cx="50" cy="30" rx="27" ry="10" fill="#F3EAD8" stroke="#22303A" stroke-width="3"/><path d="M27 52h46" stroke="#E0A93E" stroke-width="5"/><circle cx="36" cy="66" r="3.4" fill="#F3D9A4"/><circle cx="50" cy="66" r="3.4" fill="#F3D9A4"/><circle cx="64" cy="66" r="3.4" fill="#F3D9A4"/><path d="M28 14l18 12M76 10L58 24" stroke="#7A4A32" stroke-width="5" stroke-linecap="round"/><circle cx="26" cy="12" r="6" fill="#E0A93E" stroke="#22303A" stroke-width="2.4"/><circle cx="78" cy="8" r="6" fill="#E0A93E" stroke="#22303A" stroke-width="2.4"/></svg>`,
+ papercut:`<svg viewBox="0 0 100 100"><rect x="16" y="16" width="68" height="68" rx="5" fill="#C05038" stroke="#22303A" stroke-width="3"/><rect x="24" y="24" width="52" height="52" rx="5" fill="none" stroke="#F3D9A4" stroke-width="2.6"/><g fill="#F7F3EB"><circle cx="50" cy="36" r="7"/><circle cx="36" cy="50" r="7"/><circle cx="64" cy="50" r="7"/><circle cx="50" cy="64" r="7"/></g><circle cx="50" cy="50" r="6" fill="#F0BE55"/><path d="M30 30l6 6M70 30l-6 6M30 70l6-6M70 70l-6-6" stroke="#F7F3EB" stroke-width="3" stroke-linecap="round"/></svg>`,
+ face:`<svg viewBox="0 0 100 100"><circle cx="50" cy="54" r="36" fill="#FBE3C2" stroke="#22303A" stroke-width="3"/><path d="M50 18c-3-8 3-13 10-14-1 7-5 12-10 14z" fill="#3E7D64" stroke="#22303A" stroke-width="2.4" stroke-linejoin="round"/><circle cx="37" cy="50" r="3.6" fill="#22303A"/><circle cx="63" cy="50" r="3.6" fill="#22303A"/><path d="M31 40c4-3 9-3 13 0M56 40c4-3 9-3 13 0" fill="none" stroke="#22303A" stroke-width="3" stroke-linecap="round"/><path d="M38 66c7 7 17 7 24 0" fill="none" stroke="#22303A" stroke-width="3.4" stroke-linecap="round"/><circle cx="28" cy="62" r="5.4" fill="#E8A08A" opacity=".85"/><circle cx="72" cy="62" r="5.4" fill="#E8A08A" opacity=".85"/></svg>`,
+ pencil:`<svg viewBox="0 0 100 100"><path d="M22 78 L66 20l14 14L36 92l-18 4z" fill="#F0BE55" stroke="#22303A" stroke-width="3" stroke-linejoin="round"/><path d="M66 20l8-10 16 16-10 8z" fill="#C97B92" stroke="#22303A" stroke-width="3" stroke-linejoin="round"/><path d="M22 78l14 14M36 92l-18 4 4-18" fill="#F3EAD8" stroke="#22303A" stroke-width="2.6" stroke-linejoin="round"/><path d="M18 96l4-10 6 6z" fill="#22303A"/><path d="M34 70L72 26" stroke="#C79A3B" stroke-width="4" stroke-linecap="round"/></svg>`,
+ sign:`<svg viewBox="0 0 100 100"><path d="M48 22v68" stroke="#7A4A32" stroke-width="7" stroke-linecap="round"/><path d="M48 26h34l10 9-10 9H48z" fill="#3E7D64" stroke="#22303A" stroke-width="3" stroke-linejoin="round"/><path d="M52 52H22l-10 9 10 9h30z" fill="#C05038" stroke="#22303A" stroke-width="3" stroke-linejoin="round"/><circle cx="48" cy="18" r="7" fill="#E0A93E" stroke="#22303A" stroke-width="2.6"/><path d="M30 92h40" stroke="#3E7D64" stroke-width="4" stroke-linecap="round"/></svg>`,
+ map:`<svg viewBox="0 0 100 100"><path d="M14 24l22-8 28 8 22-8v58l-22 8-28-8-22 8z" fill="#F3EAD8" stroke="#22303A" stroke-width="3" stroke-linejoin="round"/><path d="M36 16v58M64 24v58" stroke="#D8CFBA" stroke-width="3"/><path d="M24 66c12-4 12-20 26-22 10-1 14-8 24-10" fill="none" stroke="#C05038" stroke-width="3.4" stroke-dasharray="2 7" stroke-linecap="round"/><circle cx="24" cy="66" r="4.4" fill="#2F6B9A"/><path d="M76 22c7 0 11 5 11 11 0 8-11 18-11 18S65 41 65 33c0-6 4-11 11-11z" fill="#C05038" stroke="#22303A" stroke-width="2.6"/><circle cx="76" cy="33" r="4" fill="#FDFBF7"/></svg>`,
+ thermo:`<svg viewBox="0 0 100 100"><rect x="42" y="8" width="16" height="62" rx="8" fill="#FDFBF7" stroke="#22303A" stroke-width="3"/><rect x="47" y="34" width="6" height="36" rx="3" fill="#C05038"/><circle cx="50" cy="78" r="15" fill="#C05038" stroke="#22303A" stroke-width="3"/><path d="M62 20h12M62 34h12M62 48h12" stroke="#22303A" stroke-width="3" stroke-linecap="round"/><circle cx="26" cy="26" r="9" fill="#F0BE55"/><path d="M20 62c6-6 14-6 20 0M14 74c7-7 17-7 24 0" fill="none" stroke="#7FA8C4" stroke-width="3.4" stroke-linecap="round"/></svg>`
+};
+const SCENE=(c1,c2)=>`<svg class="bg" viewBox="0 0 800 160" preserveAspectRatio="none"><rect width="800" height="160" fill="${c1}"/><circle cx="716" cy="36" r="24" fill="#C9A86A"/><g fill="#ffffffcc"><ellipse cx="120" cy="34" rx="46" ry="15"/><ellipse cx="152" cy="26" rx="34" ry="13"/><ellipse cx="560" cy="26" rx="40" ry="13"/></g><path d="M0 160 L140 96 L300 138 L470 88 L640 132 L800 100 L800 160Z" fill="${c2}"/><path d="M0 160 L200 122 L420 150 L620 118 L800 142 L800 160Z" fill="#00000018"/></svg>`;
+let AC=null;
+function beep(f=660,d=.12,type="sine",g=.12){try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();
+ const o=AC.createOscillator(),v=AC.createGain();o.type=type;o.frequency.value=f;v.gain.value=g;
+ o.connect(v);v.connect(AC.destination);o.start();v.gain.exponentialRampToValueAtTime(.001,AC.currentTime+d);o.stop(AC.currentTime+d)}catch(e){}}
+const sfx={pop:()=>beep(520,.09,"triangle"),good:()=>{beep(659,.12);setTimeout(()=>beep(880,.16),110)},
+ bad:()=>beep(220,.2,"sawtooth",.06),win:()=>[523,659,784,1046].forEach((f,i)=>setTimeout(()=>beep(f,.18),i*130)),
+ roll:()=>[300,420,360,520].forEach((f,i)=>setTimeout(()=>beep(f,.07,"triangle"),i*90))};
+function confetti(n=42){const cs=["#C05038","#C79A3B","#3E7D64","#2F6B9A","#C97B92","#7A6AA8"];
+ for(let i=0;i<n;i++){const d=document.createElement("div");d.className="confetti";
+ d.style.left=Math.random()*100+"vw";d.style.background=cs[i%6];
+ d.style.animationDuration=(1.6+Math.random()*1.4)+"s";d.style.animationDelay=(Math.random()*.35)+"s";
+ document.body.appendChild(d);setTimeout(()=>d.remove(),3600)}}
+function mascotSay(t){return `<div class="mascot">${ART.crane}<div class="bubble">${t}</div></div>`}
+function stageGame(title,sub,c1,c2,body){
+ $("#gstage").innerHTML=`<div class="stage"><div class="scene">${SCENE(c1,c2)}<h3>${title}</h3><div style="opacity:.94;font-size:14px;margin-top:3px">${sub}</div></div><div class="body">${body}</div></div>`;
+ $("#gstage").scrollIntoView({behavior:"smooth",block:"start"});
+}
+const GAMES=[
+ ["quiz","vase","知识抢答","答题闯关集星","#C05038"],["flip","lantern","记忆翻牌","国风图案配对","#2F6B9A"],
+ ["mix","flower","调色大师","混色挑战任务","#B87A4A"],["pattern","kite","纹样接龙","找规律过关","#3E7D64"],
+ ["dice","star","骰子创作","掷出创意灵感","#7A6AA8"],["stars","dragon","集星榜","四队加星竞赛","#C97B92"],
+ ["find","fish","形状找茬","火眼金睛大挑战","#3E8577"],["shadow","dolphin","影子猜猜","看剪影猜朋友","#3E6484"],
+ ["draw","sun","对称画板","画一半变完整","#A85A6E"],["color","flower","色彩侦探","找目标颜色","#3E8577"],
+ ["temp","thermo","冷暖温度计","感受色彩冷暖","#C97B92"],["cut","papercut","对称剪窗花","剪出对称之美","#C05038"],
+ ["face","face","表情变变变","拼出情绪表情","#E0A93E"],["sort","pencil","文具回家","分类收纳挑战","#3E7D64"],
+ ["route","sign","路标大冒险","方向记忆闯关","#2F6B9A"],["treasure","map","江西寻宝","地图找宝贝","#C79A3B"],
+ ["drum","drum","龙舟节奏","听鼓声敲节奏","#C05038"],["wheel","star","幸运转盘","点名+计时器","#B87A4A"]];
+$("#gmenu").innerHTML=GAMES.map(([k,a,t,s,c])=>
+ `<button class="gcard" style="--gc:${c}" onclick="play('${k}')">${ART[a]}<b>${t}</b><span>${s}</span></button>`).join("");
+$("#glibrary").innerHTML=`<div class="card sec guide" style="grid-column:1/-1"><h3>名师游戏组织指南</h3>
+     <div class="guideitem"><b>游戏前</b><p>一句话讲清规则，先示范一轮；说清“玩的时候要用到哪个本领”，让目标可见。</p></div>
+     <div class="guideitem"><b>游戏中</b><p>全员参与不淘汰，答错给提示再来一次；教师巡视捕捉好方法，及时放大表扬。</p></div>
+     <div class="guideitem"><b>游戏后</b><p>一句话复盘：“你刚才用了哪个美术本领？”把热闹沉淀为方法，再进入创作。</p></div></div>`+
+    DATA.games.concat([["冷暖温度计","色彩教学","词语卡","冷暖感受（应用内可玩）"],["对称剪窗花","造型探究","触控剪纸","轴对称与镂空（应用内可玩）"],["表情变变变","人物教学","表情部件","情绪表达（应用内可玩）"],["文具回家","综合实践","分类盒","分类与收纳（应用内可玩）"],["路标大冒险","观察活动","方向键","方向与记忆（应用内可玩）"],["江西寻宝","欣赏导入","宝藏地图","本土文化识别（应用内可玩）"],["龙舟节奏","综合探索","鼓","节奏与合作（应用内可玩）"]]).map(g=>`<div class="card mat"><h3>${esc(g[0])}</h3><p>${esc(g[1])} · ${esc(g[2])}</p><p>巩固：${esc(g[3])}</p></div>`).join("");
+    if(false)$("#glibrary").innerHTML=DATA.games.concat([
+ ["冷暖温度计","色彩教学","词语卡","冷暖感受（应用内可玩）"],["对称剪窗花","造型探究","触控剪纸","轴对称与镂空（应用内可玩）"],
+ ["表情变变变","人物教学","表情部件","情绪表达（应用内可玩）"],["文具回家","综合实践","分类盒","分类与收纳（应用内可玩）"],
+ ["路标大冒险","观察活动","方向键","方向与记忆（应用内可玩）"],["江西寻宝","欣赏导入","宝藏地图","本土文化识别（应用内可玩）"],
+ ["龙舟节奏","综合探索","鼓","节奏与合作（应用内可玩）"]]).map(g=>`<div class="card mat"><h3>${esc(g[0])}</h3><p>${esc(g[1])} · ${esc(g[2])}</p><p>巩固：${esc(g[3])}</p></div>`).join("");
+function play(k){sfx.pop();({quiz:()=>startQuiz(cur.no),flip:gameFlip,mix:gameMix,pattern:gamePattern,
+ dice:gameDice,stars:gameStars,find:gameFind,shadow:gameShadow,draw:gameDraw,color:gameColor,wheel:gameWheel,
+ temp:gameTemp,cut:gameCut,face:gameFace,sort:gameSort,route:gameRoute,treasure:gameTreasure,drum:gameDrum}[k])()}
+
+/* 知识抢答：连对火焰 + 计时 + 集星 */
+let quizState=null,quizTimer=null;
+function startQuiz(no){cur=DATA.lessons.find(l=>l.no===no)||cur;show("games");
+ quizState={i:0,score:0,streak:0};renderQuiz()}
+function renderQuiz(){
+ clearInterval(quizTimer);
+ const qs=cur.quiz;
+ if(quizState.i>=qs.length){
+  const full=quizState.score===qs.length;
+  if(full){sfx.win();confetti()}else sfx.good();
+  stageGame("🏆 抢答完成",`第${cur.no}课《${esc(cur.title)}》`,"#C05038","#3E7D64",
+   mascotSay(full?"太棒啦！全部答对，你是今天的<b>知识小达人</b>！":"答得不错！记住错题，下次全对！")+
+   `<div class="hud"><div><small>答对</small>${quizState.score} / ${qs.length}</div>
+    <div><small>集星</small>${"⭐".repeat(quizState.score)||"—"}</div>
+    <div><small>最高连对</small>🔥 ${quizState.best||0}</div></div>
+    <button class="bigbtn" style="background:var(--red)" onclick="startQuiz(${cur.no})">再来一轮</button>
+    <button class="bigbtn" style="background:var(--blue)" onclick="openLesson(${cur.no})">回到本课</button>`);
+  return;
+ }
+ const[q,right,wrongs]=qs[quizState.i];
+ const opts=[right,...wrongs].map((t,i)=>({t,ok:i===0})).sort(()=>Math.random()-.5);
+ const abc=["#C05038","#2F6B9A","#3E7D64","#C79A3B"];
+ stageGame("❓ 知识抢答",`第${cur.no}课《${esc(cur.title)}》`,"#C05038","#3E7D64",
+  `<div class="hud"><div><small>题目</small>${quizState.i+1} / ${qs.length}</div>
+   <div><small>集星</small>${"⭐".repeat(quizState.score)||"—"}</div>
+   <div><small>连对火焰</small>🔥 ${quizState.streak}</div></div>
+   <div class="timerbar"><i id="tbar" style="width:100%"></i></div>
+   ${mascotSay("<b>"+esc(q)+"</b>")}
+   ${opts.map((o,i)=>`<button class="qopt" onclick="answer(this,${o.ok})"><span class="abc" style="background:${abc[i]}">${"ABCD"[i]}</span>${esc(o.t)}</button>`).join("")}
+   <div class="feedback" id="fb"></div>`);
+ let t=20;const bar=$("#tbar");
+ quizTimer=setInterval(()=>{t--;if(bar)bar.style.width=(t/20*100)+"%";
+  if(t<=0){clearInterval(quizTimer);answer(null,false,true)}},1000);
+}
+function answer(btn,ok,timeout){
+ clearInterval(quizTimer);
+ document.querySelectorAll(".qopt").forEach(b=>b.disabled=true);
+ if(btn)btn.classList.add(ok?"right":"wrong");
+ if(ok){quizState.score++;quizState.streak++;quizState.best=Math.max(quizState.best||0,quizState.streak);sfx.good();if(btn)btn.classList.add("pop")}
+ else{quizState.streak=0;sfx.bad();if(btn)btn.classList.add("shake")}
+ const fb=$("#fb");if(fb)fb.textContent=timeout?"⏰ 时间到啦！下一题加油！":ok?"✅ 答对啦，集一颗星！":"💡 没关系，记住它，下次抢答更快！";
+ setTimeout(()=>{quizState.i++;renderQuiz()},1400);
+}
+
+/* 记忆翻牌：插画卡牌 3D 翻转 + 步数 */
+function gameFlip(){
+ const names=[["vase","青花瓷"],["lantern","红灯笼"],["kite","风筝"],["crane","白鹤"],["dolphin","江豚"],["pavilion","滕王阁"]];
+ const deck=[...names,...names].sort(()=>Math.random()-.5);
+ window._flip={open:[],done:0,steps:0};
+ stageGame("🃏 记忆翻牌","翻开两张相同的江西宝贝配对","#2F6B9A","#3E7D64",
+  mascotSay("我是鹤小美！记住每张牌的位置，把 <b>6 对江西宝贝</b> 都找出来吧！")+
+  `<div class="hud"><div><small>已配对</small><span id="fdone">0</span> / 6</div>
+   <div><small>翻牌次数</small><span id="fsteps">0</span></div></div>
+   <div class="flipgrid">${deck.map(([a,t])=>`<button class="fcard" data-a="${a}" onclick="flipCard(this)">
+    <span class="face back">${ART.cloud}</span><span class="face front">${ART[a]}</span></button>`).join("")}</div>
+   <div class="feedback" id="fb"></div>
+   <button class="bigbtn" style="background:var(--blue)" onclick="gameFlip()">🔀 重新洗牌</button>`);
+}
+function flipCard(b){
+ const s=window._flip;if(b.classList.contains("open")||s.open.length>=2)return;
+ sfx.pop();b.classList.add("open");s.open.push(b);
+ if(s.open.length===2){
+  s.steps++;$("#fsteps").textContent=s.steps;
+  const[a,c]=s.open;
+  if(a.dataset.a===c.dataset.a){
+   setTimeout(()=>{a.classList.add("done");c.classList.add("done");sfx.good()},260);
+   s.done++;s.open=[];$("#fdone").textContent=s.done;
+   $("#fb").textContent=s.done===6?"":`✅ 配对成功 ${s.done}/6`;
+   if(s.done===6){sfx.win();confetti();
+    $("#fb").innerHTML=`🏆 全部配对成功！用了 ${s.steps} 次，记忆力真棒！`;}
+  }else setTimeout(()=>{[a,c].forEach(x=>x.classList.remove("open"));s.open=[]},850);
+ }
+}
+
+/* 调色大师：颜料罐 + 目标色挑战 */
+const MIXBASE={红:[228,64,52],黄:[245,190,40],蓝:[39,111,191],白:[255,255,255],黑:[45,45,45]};
+const MIXTARGETS=[["绿色","黄 + 蓝",[90,170,80]],["橙色","红 + 黄",[240,140,50]],["紫色","红 + 蓝",[140,90,180]],["粉色","红 + 白",[240,160,180]]];
+function potSVG(c){return `<svg viewBox="0 0 100 100"><path d="M22 34h56l-6 52a8 8 0 0 1-8 7H36a8 8 0 0 1-8-7z" fill="#fff" stroke="#D8CFBA" stroke-width="3.5"/><ellipse cx="50" cy="34" rx="28" ry="9" fill="rgb(${c})"/><path d="M64 8l14 22-7 5L58 15z" fill="#8a5a33"/><circle cx="50" cy="62" r="11" fill="rgb(${c})"/></svg>`}
+function gameMix(level=0){
+ const tg=MIXTARGETS[level%MIXTARGETS.length];
+ window._mix={r:255,g:255,b:255,n:0,level,tg,done:false};
+ stageGame("🎨 调色大师",`第 ${level+1} 关 · 调出目标颜色`,"#B87A4A","#3E7D64",
+  mascotSay(`小画家，点颜料罐往碗里加颜色，调出 <b>${tg[0]}</b> 吧！小提示：${tg[1]}`)+
+  `<div style="text-align:center"><span class="target">🎯 目标色 <i style="background:rgb(${tg[2]})"></i>${tg[0]}</span></div>
+   <div class="bowlwrap"><svg viewBox="0 0 200 130">
+    <path d="M18 34h164c-4 46-38 78-82 78S22 80 18 34z" fill="#fff" stroke="#D8CFBA" stroke-width="4"/>
+    <ellipse id="paint" cx="100" cy="36" rx="80" ry="15" fill="#ffffff"/>
+    <path d="M60 122h80" stroke="#D8CFBA" stroke-width="7" stroke-linecap="round"/></svg>
+    <div class="feedback" id="fb">碗里是白色，开始加颜料吧</div></div>
+   <div class="pots">${Object.keys(MIXBASE).map(k=>
+    `<button class="pot" onclick="addPaint('${k}')">${potSVG(MIXBASE[k])}${k}</button>`).join("")}</div>
+   <div class="row"><button class="btn ghost" onclick="gameMix(${level})">🧽 洗碗重来</button>
+   <button class="btn gold" onclick="gameMix(${level+1})">下一关 →</button></div>`);
+}
+function addPaint(k){
+ const s=window._mix;if(s.done)return;sfx.pop();
+ const c=MIXBASE[k];
+ if(s.n===0){s.r=c[0];s.g=c[1];s.b=c[2]}else{s.r=(s.r+c[0])/2;s.g=(s.g+c[1])/2;s.b=(s.b+c[2])/2}
+ s.n++;
+ $("#paint").setAttribute("fill",`rgb(${s.r|0},${s.g|0},${s.b|0})`);
+ const d=Math.hypot(s.r-s.tg[2][0],s.g-s.tg[2][1],s.b-s.tg[2][2]);
+ if(d<70){s.done=true;sfx.win();confetti(30);
+  $("#fb").innerHTML=`🏆 调出${s.tg[0]}啦！你就是调色大师！点「下一关」继续挑战。`;}
+ else $("#fb").textContent=d<130?"🔥 很接近啦，再加一点点！":"🎨 继续加颜料试试，想想提示哦。";
+}
+
+/* 纹样接龙：插画纹样 + 闯关 */
+const PATTERNS=[
+ [["vase","lantern","vase","lantern","vase"],"lantern","ABAB 交替出现"],
+ [["flower","flower","star","flower","flower"],"star","AAB 两个一组的规律"],
+ [["lantern","cloud","star","lantern","cloud"],"star","ABC 三个一组的循环"],
+ [["kite","fish","fish","kite","fish"],"fish","ABBA 对称的规律"],
+ [["sun","tree","house","sun","tree"],"house","ABC 循环，看看开头"]];
+function gamePattern(level=0){
+ const p=PATTERNS[level%PATTERNS.length];
+ const pool=["vase","lantern","flower","star","kite","fish","cloud","sun","tree","house"];
+ const opts=[...new Set([p[1],...pool.sort(()=>Math.random()-.5)])].slice(0,4).sort(()=>Math.random()-.5);
+ stageGame("🧩 纹样接龙",`第 ${level+1} 关 · 青花纹样的秘密`,"#3E7D64","#2F6B9A",
+  mascotSay("瓷器上的纹样都有规律！仔细看，下一个应该放哪个图案？")+
+  `<div class="patrow">${p[0].map(a=>`<span class="pat">${ART[a]}</span>`).join("")}<span class="pat q">?</span></div>
+   <div class="patopts">${opts.map(o=>`<button onclick="patAns(this,'${o}','${p[1]}','${p[2]}',${level})">${ART[o]}</button>`).join("")}</div>
+   <div class="feedback" id="fb"></div>`);
+}
+function patAns(b,o,right,hint,level){
+ if(o===right){b.classList.add("right","pop");sfx.win();confetti(24);
+  $("#fb").textContent="✅ 找到规律啦："+hint+"！";
+  setTimeout(()=>gamePattern(level+1),1600);}
+ else{b.classList.add("wrong","shake");sfx.bad();
+  $("#fb").textContent="💡 再观察一下：图案是怎么重复的呢？";}
+}
+
+/* 骰子创作：滚动动画 + 创意任务卡 */
+function gameDice(rolling=false){
+ const C=[["红色","#C05038"],["蓝色","#2F6B9A"],["黄色","#C79A3B"],["绿色","#3E7D64"],["粉色","#C97B92"],["紫色","#7A6AA8"]];
+ const S=[["圆形","sun"],["三角形","tree"],["波浪线","fish"],["星形","star"],["云朵形","cloud"],["花形","flower"]];
+ const T=[["滕王阁","pavilion"],["青花瓷","vase"],["鄱阳湖白鹤","crane"],["微笑江豚","dolphin"],["赣江龙舟","boat"],["婺源民居","house"]];
+ const pick=a=>a[Math.random()*a.length|0];
+ const c=pick(C),s=pick(S),t=pick(T);
+ stageGame("🎲 骰子创作","掷出颜色、形状与江西主题","#7A6AA8","#3E7D64",
+  mascotSay("掷骰子啦！把三个结果组合起来，就是你的创作任务！")+
+  `<div class="dicerow">
+    <div class="die ${rolling?"rolling":""}"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="36" fill="${c[1]}"/><circle cx="38" cy="38" r="11" fill="#ffffff55"/></svg><b>${c[0]}</b><small>主色调</small></div>
+    <div class="die ${rolling?"rolling":""}">${ART[s[1]]}<b>${s[0]}</b><small>主要形状</small></div>
+    <div class="die ${rolling?"rolling":""}">${ART[t[1]]}<b>${t[0]}</b><small>江西主题</small></div>
+   </div>
+   <div class="prompt">🎨 <b>创作任务：</b>用<b style="color:${c[1]}">${c[0]}</b>作主色，多用<b>${s[0]}</b>，画一幅<b>${t[0]}</b>的作品，再给它起个好听的名字！</div>
+   <button class="bigbtn" style="background:var(--purple)" onclick="rollDice()">🎲 掷骰子</button>`);
+}
+function rollDice(){sfx.roll();let n=0;
+ const iv=setInterval(()=>{gameDice(true);if(++n>=5){clearInterval(iv);sfx.good()}},150)}
+
+/* 集星榜：吉祥物队伍 + 皇冠 */
+function gameStars(){
+ const teams=[["青龙队","dragon","#3E7D64"],["朱雀队","bird","#C05038"],["金虎队","tiger","#B87A4A"],["蓝鲸队","whale","#2F6B9A"]];
+ window._stars=window._stars||[0,0,0,0];
+ stageGame("集星榜","四支队伍，谁的星星最多？","#C97B92","#3E7D64",
+  mascotSay("答对问题、合作愉快、创意十足，都可以给队伍加星！")+
+  `<div class="teamgrid">${teams.map(([t,a,c],i)=>`<div class="teamcard" style="background:${c}" id="tc${i}">
+    <span class="crown" id="crown${i}"></span>${ART[a]}<div><b>${t}</b></div>
+    <div class="tstars" id="st${i}"></div><div class="score2" id="sc${i}"></div>
+    <button onclick="addStar(${i},1)">⭐ 加星</button><button onclick="addStar(${i},-1)">－</button></div>`).join("")}</div>
+   <button class="bigbtn" style="background:var(--pink)" onclick="window._stars=[0,0,0,0];gameStars()">🔄 新的一轮</button>`);
+ renderStars();
+}
+function renderStars(){
+ const max=Math.max(...window._stars);
+ window._stars.forEach((n,i)=>{
+  $("#st"+i).textContent="⭐".repeat(Math.min(n,15))||"☆";
+  $("#sc"+i).textContent=n+" 颗星";
+  $("#crown"+i).textContent=(n>0&&n===max)?"👑":"";});
+}
+function addStar(i,d){
+ window._stars[i]=Math.max(0,window._stars[i]+d);
+ if(d>0){sfx.good();const el=$("#tc"+i);el.classList.remove("pop");void el.offsetWidth;el.classList.add("pop");
+  if(window._stars[i]>0&&window._stars[i]%10===0)confetti(36);}
+ renderStars();
+}
+
+/* 形状找茬：插画网格找不同 */
+function gameFind(level=1){
+ const pool=["fish","flower","kite","lantern","vase","star","sun","tree","cloud","boat"];
+ const base=pool[Math.random()*pool.length|0];
+ let diff=pool[Math.random()*pool.length|0];if(diff===base)diff=pool[(pool.indexOf(base)+3)%pool.length];
+ const n=level>=3?16:12, pos=Math.random()*n|0;
+ window._find={level,t0:Date.now()};
+ stageGame("形状找茬",`第 ${level} 关 · 火眼金睛大挑战`,"#3E8577","#3E7D64",
+  mascotSay("这么多图案里藏着一个<b>不一样</b>的，你能一眼找出来吗？")+
+  `<div class="findgrid">${Array.from({length:n},(_,i)=>
+   `<button onclick="findAns(this,${i===pos},${level})">${ART[i===pos?diff:base]}</button>`).join("")}</div>
+   <div class="feedback" id="fb"></div>`);
+}
+function findAns(b,ok,level){
+ if(ok){b.classList.add("right","pop");sfx.win();confetti(24);
+  const sec=((Date.now()-window._find.t0)/1000).toFixed(1);
+  $("#fb").textContent=`🏆 找到啦！只用了 ${sec} 秒，火眼金睛！`;
+  setTimeout(()=>gameFind(level+1),1700);}
+ else{b.classList.add("wrong","shake");sfx.bad();
+  $("#fb").textContent="💡 不是这个，再仔细看看每个图案。";}
+}
+
+/* 影子猜猜：剪影猜江西朋友 */
+const SHADOWS=[["dolphin","微笑江豚"],["crane","鄱阳湖白鹤"],["pavilion","滕王阁"],["lantern","红灯笼"],
+ ["kite","风筝"],["fish","小鲤鱼"],["boat","赣江小船"],["house","婺源民居"]];
+function gameShadow(score=0,round=1){
+ const item=SHADOWS[Math.random()*SHADOWS.length|0];
+ const opts=[...new Set([item,...SHADOWS.sort(()=>Math.random()-.5)])].slice(0,4).sort(()=>Math.random()-.5);
+ stageGame("🌑 影子猜猜",`第 ${round} 题 · 已答对 ${score} 题`,"#3E6484","#3E7D64",
+  mascotSay("只看影子，你能猜出这是哪位江西朋友吗？")+
+  `<div class="shadowbox"><span class="sil">${ART[item[0]]}</span></div>
+   <div class="row" style="margin-top:13px">${opts.slice(0,2).map(o=>
+    `<button class="qopt" style="justify-content:center" onclick="shadowAns(this,'${o[1]}','${item[1]}',${score},${round})">${o[1]}</button>`).join("")}</div>
+   <div class="row">${opts.slice(2).map(o=>
+    `<button class="qopt" style="justify-content:center" onclick="shadowAns(this,'${o[1]}','${item[1]}',${score},${round})">${o[1]}</button>`).join("")}</div>
+   <div class="feedback" id="fb"></div>`);
+}
+function shadowAns(b,o,right,score,round){
+ document.querySelectorAll(".qopt").forEach(x=>x.disabled=true);
+ const sil=document.querySelector(".shadowbox .sil");if(sil)sil.classList.remove("sil");
+ if(o===right){b.classList.add("right","pop");sfx.win();confetti(22);score++;
+  $("#fb").textContent="✅ 猜对啦，就是"+right+"！";}
+ else{b.classList.add("wrong","shake");sfx.bad();
+  $("#fb").textContent="💡 揭晓啦，它是"+right+"，记住它的影子哦。";}
+ setTimeout(()=>gameShadow(score,round+1),1900);
+}
+
+/* 对称画板：触控镜像绘画 */
+function gameDraw(){
+ stageGame("🦋 对称画板","画左边，右边自动变出来","#A85A6E","#3E7D64",
+  mascotSay("在画板左边画一画，右边会像照镜子一样出现！试试画蝴蝶翅膀、青花纹样。")+
+  `<div class="drawwrap"><canvas id="drawcv" width="600" height="600"></canvas>
+   <div class="palette" id="pal"></div>
+   <div class="row"><button class="btn ghost" onclick="gameDraw()">🧽 清空</button>
+   <button class="btn" style="background:var(--pink)" onclick="saveDraw()">⬇ 保存作品</button></div></div>`);
+ const cv=$("#drawcv"),ctx=cv.getContext("2d");
+ ctx.fillStyle="#fff";ctx.fillRect(0,0,600,600);
+ ctx.strokeStyle="#DDD3BF";ctx.setLineDash([8,8]);ctx.lineWidth=3;
+ ctx.beginPath();ctx.moveTo(300,0);ctx.lineTo(300,600);ctx.stroke();ctx.setLineDash([]);
+ let color="#2F6B9A",drawing=false,last=null;
+ const colors=["#2F6B9A","#C05038","#C79A3B","#3E7D64","#C97B92","#7A6AA8","#22303A"];
+ $("#pal").innerHTML=colors.map((c,i)=>`<button style="background:${c}" class="${i===0?"on":""}" data-c="${c}" aria-label="颜色"></button>`).join("");
+ $("#pal").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+  color=b.dataset.c;sfx.pop();
+  document.querySelectorAll("#pal button").forEach(x=>x.classList.toggle("on",x===b))});
+ function pos(e){const r=cv.getBoundingClientRect();
+  return[(e.clientX-r.left)/r.width*600,(e.clientY-r.top)/r.height*600]}
+ function line(a,b){ctx.strokeStyle=color;ctx.lineWidth=9;ctx.lineCap="round";
+  ctx.beginPath();ctx.moveTo(a[0],a[1]);ctx.lineTo(b[0],b[1]);ctx.stroke();
+  ctx.beginPath();ctx.moveTo(600-a[0],a[1]);ctx.lineTo(600-b[0],b[1]);ctx.stroke()}
+ cv.addEventListener("pointerdown",e=>{drawing=true;last=pos(e);line(last,last);cv.setPointerCapture(e.pointerId)});
+ cv.addEventListener("pointermove",e=>{if(!drawing)return;const p=pos(e);line(last,p);last=p});
+ cv.addEventListener("pointerup",()=>drawing=false);
+ cv.addEventListener("pointercancel",()=>drawing=false);
+}
+function saveDraw(){
+ const a=document.createElement("a");
+ a.href=$("#drawcv").toDataURL("image/png");a.download="对称画板作品.png";a.click();
+ sfx.win();toast("作品已保存 🦋");
+}
+
+/* ---------- materials & rubric ---------- */
+function customMats(){try{return JSON.parse(localStorage.getItem("gm-mats")||"[]")}catch(e){return[]}}
+function addCustomMat(){
+ const name=$("#cm-name").value.trim();if(!name){toast("请填写素材名称");return}
+ const arr=customMats();
+ arr.push([name,$("#cm-cat").value.trim()||"家乡素材",$("#cm-desc").value.trim(),
+  $("#cm-use").value.trim(),"教师自加"]);
+ localStorage.setItem("gm-mats",JSON.stringify(arr));
+ toast("素材已保存 ✅");renderMats();
+}
+function renderMats(){
+ const q=$("#mq").value.trim();
+ $("#mats").innerHTML=[...DATA.assets,...customMats()].filter(a=>!q||a.join("").includes(q)).map(a=>`
+  <div class="card mat"><h3>${esc(a[0])}<span class="tag" style="background:var(--green)">${esc(a[1])}</span></h3>
+  <p>${esc(a[2])}</p><p>课堂用法：${esc(a[3])}</p><p>适合课题：${esc(a[4])}</p>
+  <button class="btn green" onclick="useMat('${esc(a[0])}')">融入当前课（第${cur.no}课）</button></div>`).join("")
+  ||'<div class="card">没有找到素材。</div>';
+}
+$("#mq").addEventListener("input",renderMats);
+function useMat(name){
+ const o=edits(cur.no);o.jiangxi=name+"："+([...DATA.assets,...customMats()].find(a=>a[0]===name)||[])[2];
+ localStorage.setItem("gm-edit-"+cur.no,JSON.stringify(o));
+ toast(`已把「${name}」融入第${cur.no}课 ✅`);
+}
+const NATIONAL_RUBRIC=[
+ ["理念与目标","大概念统领，目标对标2022版课标核心素养，可观测、可评价",10],
+ ["理念与目标","真实情境与问题链驱动，学生主体地位突出",10],
+ ["内容与文化","名作案例典型且注明出处，江西文化融入自然不贴标签",10],
+ ["内容与文化","教材挖掘深入，知识点提炼准确，育人价值明确",10],
+ ["过程与方法","小游戏紧扣知识点，有规则、有反馈、有复盘",10],
+ ["过程与方法","示范有支架、任务分层，创作时间充足（≥15分钟）",10],
+ ["评价与反馈","量规提前呈现，自评互评师评结合，反馈具体可操作",10],
+ ["课件与板书","版式雅致统一、字号适切，无廉价渐变与花哨动画",10],
+ ["课件与板书","板书随进程生成，结构清晰，体现学习痕迹",10],
+ ["创新与亮点","有可提炼的教学创新点，说课能讲清设计逻辑",10]];
+$("#rubrics").innerHTML=NATIONAL_RUBRIC.map((r,i)=>`
+ <label class="card rub"><input type="checkbox" onchange="calcScore()">
+ <span><b>${esc(r[0])}</b>（${r[2]}分）<br><span class="small">${esc(r[1])}</span></span></label>`).join("");
+function calcScore(){
+ const n=document.querySelectorAll("#rubrics input:checked").length,sc=n*10;
+ $("#score").textContent=sc;$("#bar").style.width=sc+"%";
+ $("#grade").textContent=sc>=90?"国家级参赛竞争力强，继续打磨细节！":sc>=70?"基础扎实，再补几项更出彩。":sc>=40?"继续完善，逐项对照。":"逐项勾选自查，每项 10 分。";
+}
+
+/* ---------- 课件工坊 + 教案设计（对标桌面版） ---------- */
+const ACCENTS=[["青花蓝","#2F6B9A"],["珊瑚红","#C05038"],["杏黄","#C79A3B"],["柳绿","#3E7D64"],
+ ["桃粉","#C97B92"],["葡萄紫","#7A6AA8"],["湖蓝","#3E8577"],["赣江青","#1d6e5a"]];
+const PAGE_DEFS=[["journey","学习之旅"],["intro","情境导入"],["famous","欣赏名作"],["jiangxi","江西连接"],
+ ["explore","探究发现"],["demo","技法示范"],["game","课堂小游戏"],["quiz","知识抢答"],["task","创作任务"],
+ ["rubric","评价量规"],["show","展示分享"],["extend","拓展传承"],["board","板书设计"]];
+const TOGGLEABLE=["famous","jiangxi","game","quiz","rubric","board"];
+const INSP={scene:["去鄱阳湖边写生","在滕王阁下听故事","逛景德镇瓷器集市","跟着龙舟去比赛","在婺源油菜花田里","走进客家围屋","夜游赣江看灯火","去井冈山看红军桥","在瑞昌学剪纸","听赣南采茶戏"],
+ play:["先玩影子猜猜再创作","小组接力一人一笔","抽签决定颜色","闭眼摸一摸再画","用骰子决定主题","交换作品添一笔","限时三分钟速写","找朋友组队合作","把作品讲成故事","举办小小美术馆"],
+ mat:["彩纸剪贴","水彩晕染","黏土捏塑","纸盘绘画","树叶拓印","蜡笔刮画","毛线粘贴","废旧材料拼搭","手指点画","宣纸水墨"],
+ jiangxi:["青花纹样","白鹤羽毛","江豚微笑","灯笼光影","油菜花黄","围屋圆窗","龙舟鳞片","剪纸窗花","云雾山峦","采茶戏花脸"]};
+function meta(){try{return JSON.parse(localStorage.getItem("gm-meta")||"{}")}catch(e){return{}}}
+function saveMeta(){const m={};["teacher","school","klass","period"].forEach(k=>m[k]=$("#m-"+k).value);
+ localStorage.setItem("gm-meta",JSON.stringify(m));toast("教师信息已保存 ✅")}
+function studioState(no){const e=edits(no);
+ return{accent:e.accent||ACCENTS[(no-1)%8][1],disabled:e.disabled_pages||[],custom:e.custom_slides||[]}}
+function renderStudio(){
+ const L=merged(cur),m=meta(),st=studioState(cur.no);
+ $("#studio").innerHTML=`
+ <div class="card sec" style="border-top:3px solid ${st.accent}">
+  <h3>课件工坊 · 第${cur.no}课</h3>
+  <label class="f">选择课程</label>
+  <select id="st-lesson" onchange="cur=DATA.lessons.find(l=>l.no==this.value);renderStudio();renderPlan()">
+   ${DATA.lessons.map(l=>`<option value="${l.no}" ${l.no===cur.no?"selected":""}>第${l.no}课 ${esc(merged(l).title)}</option>`).join("")}
+  </select>
+  <div class="row">
+   <div><label class="f">教师</label><input id="m-teacher" value="${esc(m.teacher||"")}" placeholder="如：王老师"></div>
+   <div><label class="f">学校</label><input id="m-school" value="${esc(m.school||"")}" placeholder="江西省＿＿小学"></div>
+  </div>
+  <div class="row">
+   <div><label class="f">班级</label><input id="m-klass" value="${esc(m.klass||"")}" placeholder="二年级（ ）班"></div>
+   <div><label class="f">课时</label><input id="m-period" value="${esc(m.period||"1课时")}" placeholder="1课时"></div>
+  </div>
+  <button class="btn blue" style="margin-top:12px" onclick="saveMeta()">💾 保存教师信息</button>
+ </div>
+ <div class="card sec"><h3>✏️ 全字段自由编辑</h3>
+  ${[["title","课题"],["hook","趣味导入"],["focus","知识点"],["famous","名作案例"],["jiangxi","江西素材"],
+     ["game","小游戏名称"],["game_rule","游戏规则"],["task","创作任务"],["materials","材料准备"],["cross","跨学科"]]
+     .map(([k,t])=>`<label class="f">${t}</label><textarea data-k="${k}">${esc(L[k])}</textarea>`).join("")}
+  <label class="f">我的思路笔记（随教案导出）</label>
+  <textarea data-k="note" placeholder="记录你的教学灵感…">${esc(L.note||"")}</textarea>
+  <div class="row" style="margin-top:12px">
+   <button class="btn" onclick="saveStudioEdit()">保存编辑</button>
+   <button class="btn ghost" onclick="resetEdit();renderStudio()">恢复默认</button>
+  </div>
+ </div>
+ <div class="card sec"><h3>🎨 本课主题色</h3>
+  <div class="palette" style="justify-content:flex-start">
+   ${ACCENTS.map(([t,c])=>`<button title="${t}" aria-label="${t}" style="background:${c}"
+     class="${st.accent===c?"on":""}" onclick="setAccent('${c}')"></button>`).join("")}
+  </div>
+  <h3 style="margin-top:16px">📄 课件页面开关</h3>
+  <div class="row" style="flex-wrap:wrap">
+   ${TOGGLEABLE.map(k=>{const t=PAGE_DEFS.find(p=>p[0]===k)[1],off=st.disabled.includes(k);
+    return `<button class="btn ${off?"ghost":"green"}" style="flex:0 0 auto" onclick="togglePage('${k}')">${off?"⬜":"✅"} ${t}</button>`}).join("")}
+  </div>
+  <h3 style="margin-top:16px">➕ 自定义课件页</h3>
+  <div id="custom-list">${st.custom.map((c,i)=>`
+   <div class="card" style="margin:8px 0"><b>${esc(c.title)}</b><p class="small">${esc(c.body)}</p>
+   <button class="btn ghost" onclick="delCustom(${i})">删除此页</button></div>`).join("")||'<p class="small">还没有自定义页，添加你的专属环节吧。</p>'}
+  </div>
+  <label class="f">新页标题</label><input id="cu-title" placeholder="如：我们的家乡小调查">
+  <label class="f">新页内容（用分号分隔多行）</label><textarea id="cu-body" placeholder="第一行；第二行；第三行"></textarea>
+  <button class="btn blue" style="margin-top:11px" onclick="addCustom()">➕ 添加自定义页</button>
+ </div>
+ <div class="card sec"><h3>💡 创意灵感卡</h3>
+  <div class="prompt" id="insp">点下方按钮，随机组合情境 × 玩法 × 材料 × 江西元素。</div>
+  <div class="row" style="margin-top:12px">
+   <button class="btn gold" onclick="drawInspiration()">🎲 抽一张灵感卡</button>
+   <button class="btn ghost" onclick="inspireTo('task')">写入创作任务</button>
+   <button class="btn ghost" onclick="inspireTo('game_rule')">写入游戏规则</button>
+  </div>
+ </div>
+ <div class="card sec"><h3>📑 课件结构预览（${slidePlan(cur).length} 页）</h3>
+  <ol style="line-height:2;margin:6px 0;padding-left:24px">
+   ${slidePlan(cur).map(s=>`<li>${esc(s.title)}</li>`).join("")}
+  </ol>
+  <div class="row">
+   <button class="btn" onclick="downloadPptx()">⬇ 生成本课 PPT</button>
+   <button class="btn blue" onclick="downloadAllPptx()">⬇ 一键全册 20 课 PPT</button>
+  </div>
+  <p class="small">PPT 为 16:9，共 ${slidePlan(cur).length} 页，含封面、学习之旅、情境导入、欣赏名作、江西连接、探究、示范、游戏、抢答、创作、量规、展示、拓展、板书；名作页请插入高清图并注明出处。</p>
+ </div>`;
+}
+function saveStudioEdit(){
+ const o=edits(cur.no);
+ document.querySelectorAll("#studio textarea[data-k]").forEach(t=>o[t.dataset.k]=t.value);
+ localStorage.setItem("gm-edit-"+cur.no,JSON.stringify(o));
+ toast("编辑已保存 ✅");renderStudio();renderLessons();
+}
+function setAccent(c){const o=edits(cur.no);o.accent=c;
+ localStorage.setItem("gm-edit-"+cur.no,JSON.stringify(o));sfx.pop();renderStudio()}
+function togglePage(k){const o=edits(cur.no);o.disabled_pages=o.disabled_pages||[];
+ const i=o.disabled_pages.indexOf(k);
+ if(i>=0)o.disabled_pages.splice(i,1);else o.disabled_pages.push(k);
+ localStorage.setItem("gm-edit-"+cur.no,JSON.stringify(o));sfx.pop();renderStudio()}
+function addCustom(){const t=$("#cu-title").value.trim(),b=$("#cu-body").value.trim();
+ if(!t||!b){toast("请填写标题和内容");return}
+ const o=edits(cur.no);o.custom_slides=o.custom_slides||[];
+ o.custom_slides.push({title:t,body:b});
+ localStorage.setItem("gm-edit-"+cur.no,JSON.stringify(o));toast("自定义页已添加 ✅");renderStudio()}
+function delCustom(i){const o=edits(cur.no);o.custom_slides.splice(i,1);
+ localStorage.setItem("gm-edit-"+cur.no,JSON.stringify(o));renderStudio()}
+let _insp="";
+function drawInspiration(){const pick=a=>a[Math.random()*a.length|0];
+ _insp=`情境：${pick(INSP.scene)}｜玩法：${pick(INSP.play)}｜材料：${pick(INSP.mat)}｜江西元素：${pick(INSP.jiangxi)}`;
+ $("#insp").textContent="💡 "+_insp;sfx.good()}
+function inspireTo(field){if(!_insp){toast("先抽一张灵感卡");return}
+ const o=edits(cur.no);o[field]=_insp;
+ localStorage.setItem("gm-edit-"+cur.no,JSON.stringify(o));
+ toast("已写入，保存编辑后生效 ✅");renderStudio()}
+
+/* 课件页计划（与桌面版 14 页结构一致） */
+function slidePlan(lesson){
+ const L=merged(lesson),st=studioState(lesson.no),m=meta();
+ const pages=[{key:"cover",title:`封面 · 第${L.no}课 ${L.title}`,
+   lines:[`${L.unit} · ${L.practice} · ${m.period||"1课时"}`,L.focus,
+    `${m.school||"江西省＿＿＿＿小学"} ${m.klass||"二年级（ ）班"} 执教：${m.teacher||"＿＿＿＿"}老师`,
+    `课堂小游戏：《${L.game}》`]}];
+ const defs={
+  journey:["学习之旅 · 今天，我们要去哪里？",["看一看：欣赏名作与江西家乡美",`玩一玩：小游戏《${L.game}》`,`做一做：${L.task}`,"说一说：展示作品，讲清创意"]],
+  intro:["情境导入 · 先想一想，再看一看",[`趣味导入：${L.hook}`,`生活问题：生活中你在哪里见过和《${L.title}》有关的事物？`,`观察任务：${L.focus}`,"学习目标：发现美、动手做、大胆想、讲清家乡文化"]],
+  famous:["欣赏名作 · 向大师学一招",[`经典案例：${L.famous}`,"观察方法：先整体感受，再找线条、形状、色彩",`我的发现：把最打动你的一处细节记下来`,"教师提示：此处插入高清名作图片，注明作者与出处"]],
+  jiangxi:["江西连接 · 家乡的美就在身边",[`江西素材：${L.jiangxi}`,"文化理解：美术也在老街、田野、节日和手艺中","小讨论：向外地小朋友介绍江西，你会选哪个画面？"]],
+  explore:["探究发现 · 知识点小锦囊",[`本课重点：${L.key||L.focus}`,`突破难点：${L.difficulty||""}`,"美术语言：线条、形状、色彩、疏密、对称、遮挡"]],
+  demo:["技法示范 · 老师示范三步走",["第一步：观察定特征，先画大形","第二步：添细节讲故事，注意疏密与遮挡","第三步：上色装饰有选择，留一点空白",`材料准备：${L.materials}`]],
+  game:[`课堂小游戏 · 《${L.game}》`,[`规则：${L.game_rule}`,`巩固知识点：${L.focus}`,L.chant||"","复盘：你刚才用了哪个美术本领？"]],
+  quiz:["游戏挑战 · 知识抢答",L.quiz.map((q,i)=>`${i+1}. ${q[0]}（答案：${q[1]}）`)],
+  task:["创作任务 · 动手创造美",[L.task,`材料：${L.materials}`,"基础层完成主体，进阶层添背景故事，挑战层融入江西元素"]],
+  rubric:["评价量规 · 小小美术馆",["审美感知：能发现并描述美","艺术表现：线条、形状、色彩运用","创意实践：想法独特，敢于尝试","文化理解：融入江西元素，讲清故事"]],
+  show:["展示分享 · 说说我的作品",["自评：我最满意的地方是……","互评：我发现了……我建议……","教师点评：对照量规，每项三星"]],
+  extend:["拓展传承 · 把美带回家",[`跨学科：${L.cross}`,L.reward||"","课后：把今天的本领用在生活里，画给家人看"]],
+  board:["板书设计",[`《${L.title}》`,`发现美：${(L.focus||"").split("：")[0]}`,"创造美：大形 → 细节 → 色彩","传承美：江西元素"]],
+ };
+ for(const[k]of PAGE_DEFS){
+  if(st.disabled.includes(k))continue;
+  if(k==="board")for(const c of st.custom)
+   pages.push({key:"custom",title:c.title,lines:c.body.split(/[；;]/).map(x=>x.trim()).filter(Boolean)});
+  const d=defs[k];pages.push({key:k,title:d[0],lines:d[1]});
+ }
+ return pages;
+}
+
+/* ---------- 浏览器内 PPTX 生成（零依赖 zip+XML） ---------- */
+const CRC_TABLE=(()=>{const t=[];for(let n=0;n<256;n++){let c=n;
+ for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(bytes){let c=0xFFFFFFFF;
+ for(const b of bytes)c=CRC_TABLE[(c^b)&0xFF]^(c>>>8);return(c^0xFFFFFFFF)>>>0}
+function zipStore(files){
+ const enc=new TextEncoder();let offset=0;const chunks=[],central=[];
+ for(const[name,text]of files){
+  const data=typeof text==="string"?enc.encode(text):text;
+  const nameB=enc.encode(name),crc=crc32(data);
+  const head=new DataView(new ArrayBuffer(30));
+  head.setUint32(0,0x04034b50,true);head.setUint16(4,20,true);
+  head.setUint16(8,0,true);head.setUint32(14,crc,true);
+  head.setUint32(18,data.length,true);head.setUint32(22,data.length,true);
+  head.setUint16(26,nameB.length,true);
+  chunks.push(new Uint8Array(head.buffer),nameB,data);
+  const cen=new DataView(new ArrayBuffer(46));
+  cen.setUint32(0,0x02014b50,true);cen.setUint16(4,20,true);cen.setUint16(6,20,true);
+  cen.setUint32(16,crc,true);cen.setUint32(20,data.length,true);
+  cen.setUint32(24,data.length,true);cen.setUint16(28,nameB.length,true);
+  cen.setUint32(42,offset,true);
+  central.push(new Uint8Array(cen.buffer),nameB);
+  offset+=30+nameB.length+data.length;
+ }
+ const cenSize=central.reduce((a,c)=>a+c.length,0);
+ const end=new DataView(new ArrayBuffer(22));
+ end.setUint32(0,0x06054b50,true);end.setUint16(8,files.length,true);
+ end.setUint16(10,files.length,true);end.setUint32(12,cenSize,true);
+ end.setUint32(16,offset,true);
+ return new Blob([...chunks,...central,new Uint8Array(end.buffer)],
+  {type:"application/vnd.openxmlformats-officedocument.presentationml.presentation"});
+}
+const xesc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+const EMU=914400;
+function shapeXML(id,x,y,w,h,fill,text,size,bold,color){
+ const tx=text?`<p:txBody><a:bodyPr wrap="square"><a:normAutofit/></a:bodyPr><a:lstStyle/>
+  ${String(text).split("\n").map(line=>`<a:p><a:r><a:rPr lang="zh-CN" sz="${size*100}" ${bold?'b="1"':""}>
+   <a:solidFill><a:srgbClr val="${color}"/></a:solidFill>
+   <a:latin typeface="Microsoft YaHei"/><a:ea typeface="Microsoft YaHei"/></a:rPr>
+   <a:t>${xesc(line)}</a:t></a:r></a:p>`).join("")}</p:txBody>`:"";
+ return `<p:sp><p:nvSpPr><p:cNvPr id="${id}" name="s${id}"/><p:cNvSpPr/><p:nvPr/></p:nvSpPr>
+ <p:spPr><a:xfrm><a:off x="${x*EMU|0}" y="${y*EMU|0}"/><a:ext cx="${w*EMU|0}" cy="${h*EMU|0}"/></a:xfrm>
+ <a:prstGeom prst="roundRect"><a:avLst><a:gd name="adj" fmla="val 4000"/></a:avLst></a:prstGeom>
+ ${fill?`<a:solidFill><a:srgbClr val="${fill}"/></a:solidFill>`:"<a:noFill/>"}
+ <a:ln><a:noFill/></a:ln></p:spPr>${tx}</p:sp>`;
+}
+function slideXML(slide,idx,total,accentHex){
+ const acc=accentHex.replace("#","").toUpperCase();
+ let shapes="",id=2;
+ if(idx===0){
+  shapes+=shapeXML(id++,0,0,13.333,7.5,"FDF6E9");
+  shapes+=shapeXML(id++,0,0,4.4,7.5,acc);
+  shapes+=shapeXML(id++,.55,.6,3.4,.5,"义务教育教科书 · 艺术",15,true,"DCEBFA");
+  shapes+=shapeXML(id++,.55,1.15,3.5,1,"赣美版\n二年级下册",32,true,"FFFFFF");
+  shapes+=shapeXML(id++,.55,5.9,1.05,1.05,"E4573D","赣\n美",22,true,"FFFFFF");
+  shapes+=shapeXML(id++,5.0,1.35,7.7,1.7,slide.title.replace("封面 · ",""),40,true,"33302A");
+  shapes+=shapeXML(id++,5.0,3.25,7.6,2.6,slide.lines.join("\n"),17,false,"5A5344");
+  shapes+=shapeXML(id++,5.0,6.55,7.6,.4,"对标《义务教育艺术课程标准（2022年版）》· 省级比赛版课件",11,false,"7A7264");
+ }else{
+  shapes+=shapeXML(id++,0,0,13.333,7.5,"FDF6E9");
+  shapes+=shapeXML(id++,0,0,13.333,1.18,acc);
+  shapes+=shapeXML(id++,.6,.24,10.5,.75,slide.title,29,true,"FFFFFF");
+  shapes+=shapeXML(id++,11.55,.3,1.2,.55,`${idx+1} / ${total}`,15,true,"FFFFFF");
+  shapes+=shapeXML(id++,.6,1.55,12.13,5.35,"FFFFFF");
+  let y=1.85;
+  for(const line of slide.lines){
+   shapes+=shapeXML(id++,.95,y+.12,.22,.22,"F0A92E");
+   shapes+=shapeXML(id++,1.35,y,11.2,1.05,line,19,false,"33302A");
+   y+=Math.min(1.25,Math.max(.72,Math.ceil(line.length/34)*.52));
+  }
+  shapes+=shapeXML(id++,.6,7.02,8,.35,"赣美艺术 · 教师工作台",11,false,"7A7264");
+ }
+ return `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<p:sld xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"
+ xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+ xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main">
+<p:cSld><p:spTree><p:nvGrpSpPr><p:cNvPr id="1" name=""/><p:cNvGrpSpPr/><p:nvPr/></p:nvGrpSpPr>
+<p:grpSpPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="0" cy="0"/><a:chOff x="0" y="0"/><a:chExt cx="0" cy="0"/></a:xfrm></p:grpSpPr>
+${shapes}</p:spTree></p:cSld></p:sld>`;
+}
+function pptxBlob(lesson){
+ const pages=slidePlan(lesson),st=studioState(lesson.no);
+ const files=[];
+ files.push(["[Content_Types].xml",`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">
+<Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>
+<Default Extension="xml" ContentType="application/xml"/>
+<Override PartName="/ppt/presentation.xml" ContentType="application/vnd.openxmlformats-officedocument.presentationml.presentation.main+xml"/>
+${pages.map((_,i)=>`<Override PartName="/ppt/slides/slide${i+1}.xml" ContentType="application/vnd.openxmlformats-officedocument.presentationml.slide+xml"/>`).join("")}
+<Override PartName="/ppt/slideLayouts/slideLayout1.xml" ContentType="application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml"/>
+<Override PartName="/ppt/slideMasters/slideMaster1.xml" ContentType="application/vnd.openxmlformats-officedocument.presentationml.slideMaster+xml"/>
+<Override PartName="/ppt/theme/theme1.xml" ContentType="application/vnd.openxmlformats-officedocument.theme+xml"/>
+</Types>`]);
+ files.push(["_rels/.rels",`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
+<Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="ppt/presentation.xml"/>
+</Relationships>`]);
+ files.push(["ppt/presentation.xml",`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<p:presentation xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"
+ xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+ xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main">
+<p:sldMasterIdLst><p:sldMasterId id="2147483648" r:id="rId1"/></p:sldMasterIdLst>
+<p:sldIdLst>${pages.map((_,i)=>`<p:sldId id="${256+i}" r:id="rId${i+2}"/>`).join("")}</p:sldIdLst>
+<p:sldSz cx="12192000" cy="6858000" type="screen16x9"/></p:presentation>`]);
+ files.push(["ppt/_rels/presentation.xml.rels",`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
+<Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideMaster" Target="slideMasters/slideMaster1.xml"/>
+${pages.map((_,i)=>`<Relationship Id="rId${i+2}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide" Target="slides/slide${i+1}.xml"/>`).join("")}
+</Relationships>`]);
+ pages.forEach((s,i)=>{
+  files.push([`ppt/slides/slide${i+1}.xml`,slideXML(s,i,pages.length,st.accent)]);
+  files.push([`ppt/slides/_rels/slide${i+1}.xml.rels`,`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
+<Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout" Target="../slideLayouts/slideLayout1.xml"/>
+</Relationships>`]);
+ });
+ files.push(["ppt/slideLayouts/slideLayout1.xml",`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<p:sldLayout xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"
+ xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+ xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" type="blank">
+<p:cSld name="Blank"><p:spTree><p:nvGrpSpPr><p:cNvPr id="1" name=""/><p:cNvGrpSpPr/><p:nvPr/></p:nvGrpSpPr>
+<p:grpSpPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="0" cy="0"/><a:chOff x="0" y="0"/><a:chExt cx="0" cy="0"/></a:xfrm></p:grpSpPr>
+</p:spTree></p:cSld></p:sldLayout>`]);
+ files.push(["ppt/slideLayouts/_rels/slideLayout1.xml.rels",`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
+<Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideMaster" Target="../slideMasters/slideMaster1.xml"/>
+</Relationships>`]);
+ files.push(["ppt/slideMasters/slideMaster1.xml",`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<p:sldMaster xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"
+ xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+ xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main">
+<p:cSld><p:spTree><p:nvGrpSpPr><p:cNvPr id="1" name=""/><p:cNvGrpSpPr/><p:nvPr/></p:nvGrpSpPr>
+<p:grpSpPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="0" cy="0"/><a:chOff x="0" y="0"/><a:chExt cx="0" cy="0"/></a:xfrm></p:grpSpPr>
+</p:spTree></p:cSld>
+<p:clrMap bg1="lt1" tx1="dk1" bg2="lt2" tx2="dk2" accent1="accent1" accent2="accent2" accent3="accent3" accent4="accent4" accent5="accent5" accent6="accent6" hlink="hlink" folHlink="folHlink"/>
+<p:sldLayoutIdLst><p:sldLayoutId id="2147483649" r:id="rId1"/></p:sldLayoutIdLst>
+<p:txStyles><p:titleStyle/><p:bodyStyle/><p:otherStyle/></p:txStyles></p:sldMaster>`]);
+ files.push(["ppt/slideMasters/_rels/slideMaster1.xml.rels",`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
+<Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout" Target="../slideLayouts/slideLayout1.xml"/>
+<Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/theme" Target="../theme/theme1.xml"/>
+</Relationships>`]);
+ files.push(["ppt/theme/theme1.xml",`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<a:theme xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" name="GanMei">
+<a:themeElements>
+<a:clrScheme name="GanMei"><a:dk1><a:sysClr val="windowText" lastClr="000000"/></a:dk1>
+<a:lt1><a:sysClr val="window" lastClr="FFFFFF"/></a:lt1><a:dk2><a:srgbClr val="33302A"/></a:dk2>
+<a:lt2><a:srgbClr val="FDF6E9"/></a:lt2><a:accent1><a:srgbClr val="276FBF"/></a:accent1>
+<a:accent2><a:srgbClr val="E4573D"/></a:accent2><a:accent3><a:srgbClr val="2FA37C"/></a:accent3>
+<a:accent4><a:srgbClr val="F0A92E"/></a:accent4><a:accent5><a:srgbClr val="E86A92"/></a:accent5>
+<a:accent6><a:srgbClr val="7C5CBF"/></a:accent6><a:hlink><a:srgbClr val="276FBF"/></a:hlink>
+<a:folHlink><a:srgbClr val="7C5CBF"/></a:folHlink></a:clrScheme>
+<a:fontScheme name="GanMei"><a:majorFont><a:latin typeface="Microsoft YaHei"/><a:ea typeface="Microsoft YaHei"/></a:majorFont>
+<a:minorFont><a:latin typeface="Microsoft YaHei"/><a:ea typeface="Microsoft YaHei"/></a:minorFont></a:fontScheme>
+<a:fmtScheme name="GanMei"><a:fillStyleLst><a:solidFill><a:schemeClr val="phClr"/></a:solidFill></a:fillStyleLst>
+<a:lnStyleLst><a:ln><a:solidFill><a:schemeClr val="phClr"/></a:solidFill></a:ln></a:lnStyleLst>
+<a:effectStyleLst><a:effectStyle><a:effectLst/></a:effectStyle></a:effectStyleLst>
+<a:bgFillStyleLst><a:solidFill><a:schemeClr val="phClr"/></a:solidFill></a:bgFillStyleLst></a:fmtScheme>
+</a:themeElements></a:theme>`]);
+ return zipStore(files);
+}
+function saveBlob(blob,name){const a=document.createElement("a");
+ a.href=URL.createObjectURL(blob);a.download=name;a.click();
+ setTimeout(()=>URL.revokeObjectURL(a.href),4000)}
+function downloadPptx(){saveBlob(pptxBlob(cur),`第${cur.no}课-${merged(cur).title}-课件.pptx`);
+ sfx.win();toast("PPT 已生成 ⬇")}
+async function downloadAllPptx(){
+ toast("正在生成全册 20 课 PPT…");
+ for(const L of DATA.lessons){
+  saveBlob(pptxBlob(L),`第${String(L.no).padStart(2,"0")}课-${merged(L).title}-课件.pptx`);
+  await new Promise(r=>setTimeout(r,450));
+ }
+ sfx.win();confetti();toast("全册 20 课 PPT 已生成 ✅");
+}
+
+/* ---------- 完整教案（对标桌面版国家级参赛规格） ---------- */
+function fullPlan(lesson){
+ const L=merged(lesson),m=meta(),st=studioState(lesson.no);
+ const goals=(L.goals||[]).map((g,i)=>`${i+1}. ${g}`).join("\n");
+ const focusShort=(L.focus||"").split("：")[0];
+ return `# 义务教育教科书《艺术·美术》教学设计（国家级参赛版）
+
+**版本**：赣美版（江西美术出版社）二年级下册　|　**单元**：《${L.unit}》
+**课题**：第${L.no}课《${L.title}》　|　**艺术实践**：${L.practice}　|　**课时**：${m.period||"1课时（40分钟）"}
+**学校**：${m.school||"________"}　|　**班级**：${m.klass||"________"}　|　**执教**：${m.teacher||"________"}
+**课标依据**：《义务教育艺术课程标准（2022年版）》第一学段（1—2年级）· 2026年教学适用
+
+## 一、设计理念与大概念
+本课以大概念「用美术语言发现生活与家乡之美」统领全课，遵循“真实情境—问题驱动—游戏巩固—创作表现—展示评价”的学习路径：
+以《${L.title}》为载体，把知识点「${L.focus}」转化为学生可观察、可操作、可表达的美术实践；
+以江西本土文化为情感纽带，让学生在欣赏名作与家乡素材的对照中，逐步形成审美感知、艺术表现、创意实践与文化理解四项核心素养的协同发展。
+设计追求三点：**有根**（扎根课标与教材）、**有魂**（融入江西文化而不贴标签）、**有趣**（游戏服务于学习而非热闹）。
+
+## 二、教材分析
+1. **单元位置**：本课位于《${L.unit}》单元，属于“${L.practice}”艺术实践，与单元内其他课题共同指向学生观察、表现与创造能力的递进发展。
+2. **核心内容**：${L.focus}。教材以生活化、游戏化的方式呈现，教师需把隐含的美术语言显性化，帮助学生从“看见”走向“看懂”、从“模仿”走向“创造”。
+3. **经典与本土双案例**：名作案例——${L.famous}；江西连接——${L.jiangxi}。双案例对照，既拓宽审美视野，又增强文化认同。
+4. **育人价值**：在观察、游戏与创作中培养专注、合作、表达与热爱家乡的情感，落实立德树人根本任务。
+
+## 三、学情分析
+1. **已有经验**：二年级学生对《${L.title}》相关生活经验较丰富，形象思维占主导，好奇心强、动手意愿高，乐于在游戏中学习。
+2. **学习困难**：${L.difficulty}
+3. **差异应对**：采用分层任务（基础—进阶—挑战）、同伴互助与教师巡视指导，让不同水平学生都能获得成功体验；对表达内向的学生提供“先画后说、指图说话”的支架。
+
+## 四、教学目标（核心素养导向 · 可观测）
+${goals}
+**达成标准**：学生能用美术语言说出至少一个发现，完成一件有想法的作品，并在展示中讲清自己的创意与一处江西元素。
+
+## 五、教学重点、难点与突破策略
+- **重点**：${L.key||L.focus}
+- **难点**：${L.difficulty}
+- **突破策略**：①问题链引导观察（整体感受→局部发现→方法提炼）；②小游戏反复运用知识点；③教师三步示范（定大形→添细节→巧装饰）提供可迁移的方法支架；④分层创作与即时评价降低畏难情绪。
+
+## 六、评价设计（逆向设计 · 教学评一致）
+1. **表现性任务**：${L.task}
+2. **评价量规（每项三星）**：
+   - 审美感知：能发现并用美术语言描述${focusShort}之美；
+   - 艺术表现：能运用线条、形状、色彩等方法完成作品，画面完整；
+   - 创意实践：想法独特、敢于尝试，能说明创意来源；
+   - 文化理解：自然融入江西元素，表达对家乡文化的喜爱。
+3. **过程评价**：游戏复盘、巡视观察、作品走秀中的自评与互评；${L.reward||""}
+4. **评价反馈**：教师点评具体到方法与亮点，给出一条可操作的改进建议，避免笼统表扬。
+
+## 七、教学准备
+- **教师**：课件（${slidePlan(lesson).length}页）、名作高清图（注明出处）、江西本土素材图、示范材料、评价星级贴、计时器
+- **学生**：${L.materials}
+- **环境**：小组围坐便于合作游戏与互评；作品展示区（小小美术馆）提前布置；剪刀等工具强调安全使用与收纳
+
+## 八、教学过程（40分钟）
+### （一）情境导入 · 发现美（5分钟）
+- **教师活动**：${L.hook}出示生活情境，抛出主问题：“${focusShort}藏着什么秘密？”
+- **学生活动**：观察、猜想、自由发言，用一句话说出第一感受。
+- **课堂口令**：${L.chant||""}
+- **设计意图**：以悬念与生活经验激活兴趣，揭示课题与学习之旅（看一看—玩一玩—做一做—说一说）。
+- **评价证据**：学生能主动观察并表达感受。
+
+### （二）欣赏探究 · 向大师与家乡学习（10分钟）
+- **教师活动**：呈现名作案例（${L.famous}），用问题链引导：先整体看什么感觉？再找线条、形状、色彩的秘密；最后提炼方法。
+- **学生活动**：小组讨论、指图汇报，完成“发现卡”记录。
+- **江西连接**：${L.jiangxi}讨论“向外地小朋友介绍江西，你会选哪个画面？为什么？”
+- **设计意图**：经典与本土对照，在比较中理解${focusShort}，渗透文化理解。
+- **评价证据**：学生能说出至少一个美术语言发现。
+
+### （三）课堂小游戏 · 玩中巩固（7分钟）
+- **游戏**：《${L.game}》——${L.game_rule}。
+- **组织**：讲清规则与安全要求→分组游戏→一句话复盘：“你刚才用了哪个美术本领？哪里最难？”
+- **知识抢答**：${L.quiz.map((q,i)=>`${i+1}. ${q[0]}（答案：${q[1]}）`).join("；")}
+- **设计意图**：游戏是知识点的“练习场”，在反复运用中实现从理解到迁移；复盘让热闹沉淀为方法。
+- **评价证据**：学生能在游戏中正确运用本课知识点并说出理由。
+
+### （四）技法示范与创作实践 · 创造美（15分钟）
+- **教师示范**：三步法——定大形（抓主要特征）→添细节讲故事→上色/装饰有选择；示范中故意留一处“不完美”，鼓励学生超越老师。
+- **创作任务**：${L.task}
+- **分层要求**：基础层完成主体、画面完整；进阶层添背景与故事细节；挑战层融入江西元素并题字说明。
+- **教师巡视**：针对共性问题二次示范；用具体语言表扬好方法；提醒时间与材料收纳。
+- **评价证据**：作品完成度、创意表达与专注投入状态。
+
+### （五）展示评价 · 小小美术馆（3分钟）
+- **学生活动**：作品走秀，自评说最满意处，互评说一个发现与一条建议。
+- **教师总结**：对照量规点评，回扣大概念——“今天我们用${focusShort}发现了美、创造了美，也记住了家乡的美。”
+- **激励**：${L.reward||""}
+
+## 九、板书设计
+《${L.title}》
+发现美：${focusShort}（看—找—说）
+创造美：定大形 → 添细节 → 巧装饰
+传承美：江西元素 · 家乡之美
+（板书随教学进程生成，关键词由学生发现后教师书写，体现学习痕迹。）
+
+## 十、作业与拓展（分层 · 可选）
+- **基础**：观察生活中一处与《${L.title}》相关的美，画下来并讲给家人听。
+- **进阶**：用今天的方法为家人或班级做一件小作品（贺卡、标识、装饰等）。
+- **挑战**：查一查江西相关文化资料，下节课做一分钟小小讲解员。
+- **跨学科连接**：${L.cross}
+
+## 十一、参赛亮点提炼（说课要点）
+1. **大概念统领**：以“用美术语言发现生活与家乡之美”贯穿目标、活动与评价，教学评一致。
+2. **双案例对照**：世界名作与江西本土文化同框，文化理解落地生根。
+3. **游戏即学习**：《${L.game}》紧扣知识点设计，有规则、有反馈、有复盘。
+4. **分层与支架**：三步示范+三层任务，让每个孩子都能成功、都能挑战。
+5. **评价可视化**：量规提前呈现，集星激励与作品走秀让成长看得见。
+
+## 十二、安全、材料与版权说明
+工具使用前强调安全规范，活动后有序收纳；课件图片选用高清素材并注明来源，名作图用于课堂教学欣赏，参赛提交时附素材来源清单。
+${st.custom.length?`\n## 十三、教师自定义环节\n${st.custom.map(c=>`### ${c.title}\n${c.body.split(/[；;]/).join("\n")}`).join("\n\n")}\n`:""}
+## 教学反思（课后填写）
+- 目标达成（对照四项核心素养）：
+- 游戏效果（是否真正巩固知识点）：
+- 作品亮点与典型问题：
+- 分层任务与个别指导情况：
+- 改进措施（下一次如何优化）：
+${L.note?`\n## 教师思路笔记\n${L.note}\n`:""}`+teacherGuideText(L)+"\n\n"+scriptText(L);
+}
+function renderPlan(){
+ $("#plan").innerHTML=`
+ <div class="card sec"><h3>教案设计 · 第${cur.no}课《${esc(merged(cur).title)}》</h3>
+  <label class="f">选择课程</label>
+  <select onchange="cur=DATA.lessons.find(l=>l.no==this.value);renderPlan();renderStudio()">
+   ${DATA.lessons.map(l=>`<option value="${l.no}" ${l.no===cur.no?"selected":""}>第${l.no}课 ${esc(merged(l).title)}</option>`).join("")}
+  </select>
+  <div class="row" style="margin-top:13px">
+   <button class="btn" onclick="downloadFullPlan()">⬇ 下载教案</button>
+   <button class="btn green" onclick="copyFullPlan()">📋 复制全文</button>
+   <button class="btn blue" onclick="downloadPptx()">⬇ 生成 PPT</button>
+   <button class="btn gold" onclick="downloadScript()">下载逐字稿</button>
+  </div>
+ </div>
+ <div class="card sec"><pre style="white-space:pre-wrap;font:inherit;line-height:1.75;margin:0">${esc(fullPlan(cur))}</pre></div>`;
+}
+function downloadFullPlan(){
+ saveBlob(new Blob([fullPlan(cur)],{type:"text/markdown;charset=utf-8"}),
+  `第${cur.no}课-${merged(cur).title}-教案.md`);toast("教案已下载 ⬇")}
+async function copyFullPlan(){try{await navigator.clipboard.writeText(fullPlan(cur));
+ toast("教案已复制 📋")}catch(e){toast("复制失败，请用下载教案")}}
+
+/* ---------- 补齐桌面版游戏：色彩侦探 / 幸运转盘 / 计时器 ---------- */
+function gameColor(score=0,round=1){
+ const cols=[["青花蓝","#2F6B9A"],["朱砂红","#C05038"],["稻穗金","#C79A3B"],["荷叶绿","#3E7D64"],
+  ["桃粉","#C97B92"],["葡萄紫","#7A6AA8"],["湖蓝","#3E8577"],["油菜花黄","#C9A86A"]];
+ const target=cols[Math.random()*cols.length|0];
+ const opts=[...new Set([target,...cols.sort(()=>Math.random()-.5)])].slice(0,6).sort(()=>Math.random()-.5);
+ stageGame("🕵️ 色彩侦探",`第 ${round} 题 · 已找到 ${score} 次`,"#3E8577","#3E7D64",
+  mascotSay(`侦探任务：找到 <b>${target[0]}</b>！它藏在下面的颜料里。`)+
+  `<div class="findgrid" style="grid-template-columns:repeat(3,1fr)">
+   ${opts.map(([t,c])=>`<button style="background:${c};min-height:86px;color:#fff;font-weight:900;font-size:16px"
+     onclick="colorAns(this,'${t}','${target[0]}',${score},${round})">${t}</button>`).join("")}
+   </div><div class="feedback" id="fb"></div>`);
+}
+function colorAns(b,t,target,score,round){
+ if(t===target){b.classList.add("pop");sfx.win();confetti(20);score++;
+  $("#fb").textContent="✅ 找到啦，色彩侦探好眼力！";
+  setTimeout(()=>gameColor(score,round+1),1300);}
+ else{b.classList.add("shake");sfx.bad();
+  $("#fb").textContent="💡 这不是目标色，再看看色卡的名字和颜色。";}
+}
+function gameWheel(){
+ stageGame("🎡 幸运转盘","随机点名 · 公平分组","#C79A3B","#3E7D64",
+  mascotSay("输入全班人数，转动转盘，看看幸运儿是谁！")+
+  `<label class="f">全班人数</label><input id="wn" type="number" value="40" min="2" max="99">
+   <div style="text-align:center;margin:16px 0">
+    <div id="wheelnum" style="font-size:76px;font-weight:900;color:var(--red)">?</div>
+    <div class="small" id="wheelmsg">准备好了吗？</div>
+   </div>
+   <button class="bigbtn" style="background:var(--gold);color:#4A3A1E" onclick="spinWheel()">🎡 转动转盘</button>
+   <h3 class="serif" style="margin-top:22px">⏱ 课堂计时器</h3>
+   <div style="text-align:center;font-size:54px;font-weight:900" id="clock">00:00</div>
+   <div class="row">
+    ${[1,3,5,10].map(m=>`<button class="btn blue" onclick="setTimer(${m})">${m} 分钟</button>`).join("")}
+   </div>
+   <div class="row" style="margin-top:10px">
+    <button class="btn green" onclick="toggleTimer()">▶ 开始 / 暂停</button>
+    <button class="btn ghost" onclick="setTimer(0)">清零</button>
+   </div>`);
+ window._timer={left:0,on:false,iv:null};
+}
+function spinWheel(){
+ const n=Math.max(2,Math.min(99,parseInt($("#wn").value)||40));
+ sfx.roll();let ticks=0;
+ const iv=setInterval(()=>{
+  $("#wheelnum").textContent=1+(Math.random()*n|0);
+  if(++ticks>=16){clearInterval(iv);
+   const win=1+(Math.random()*n|0);
+   $("#wheelnum").textContent=win;$("#wheelnum").classList.add("pop");
+   $("#wheelmsg").textContent=`🎉 幸运儿是 ${win} 号同学！`;
+   sfx.win();confetti(30);}
+ },90);
+}
+function fmtClock(s){return String(s/60|0).padStart(2,"0")+":"+String(s%60).padStart(2,"0")}
+function setTimer(mins){const t=window._timer;if(!t)return;
+ clearInterval(t.iv);t.on=false;t.left=mins*60;$("#clock").textContent=fmtClock(t.left)}
+function toggleTimer(){const t=window._timer;if(!t||t.left<=0){toast("先选择分钟数");return}
+ t.on=!t.on;sfx.pop();
+ clearInterval(t.iv);
+ if(t.on)t.iv=setInterval(()=>{t.left--;$("#clock").textContent=fmtClock(Math.max(0,t.left));
+  if(t.left<=0){clearInterval(t.iv);t.on=false;sfx.win();confetti(30);
+   toast("⏰ 时间到啦！")}},1000);
+}
+
+
+
+/* ---------- v3 新增 7 个趣味游戏 ---------- */
+/* 冷暖温度计 */
+const TEMP_WORDS=[["桃花",1],["荷花",1],["蝉鸣",1],["西瓜",1],["炉火",1],["枫叶",1],["梅雨",0],["雪花",0],["冰淇淋",0],["海风",0],["月亮",0],["清泉",0]];
+function gameTemp(score=0,round=1){
+ const item=TEMP_WORDS[Math.random()*TEMP_WORDS.length|0];
+ window._temp={item,score,round};
+ stageGame("冷暖温度计",`第 ${round} 题 · 已答对 ${score} 题`,"#C97B92","#2F6B9A",
+  mascotSay(`「<b>${item[0]}</b>」让你感觉温暖还是凉爽？选一选！`)+
+  `<div class="tempbar"><i style="width:${Math.min(100,score*14+18)}%"></i></div>
+   <div class="row">
+    <button class="bigbtn" style="background:#C05038;margin-top:0" onclick="tempAns(1)">温暖</button>
+    <button class="bigbtn" style="background:#2F6B9A;margin-top:0" onclick="tempAns(0)">凉爽</button>
+   </div><div class="feedback" id="fb"></div>`);
+}
+function tempAns(v){
+ const t=window._temp;if(!t)return;
+ if(v===t.item[1]){sfx.good();confetti(16);$("#fb").textContent="答对啦！颜色和词语都有冷暖感觉。";
+  setTimeout(()=>gameTemp(t.score+1,t.round+1),1150);}
+ else{sfx.bad();$("#fb").textContent="再感受一下，它更接近哪一种？";}
+}
+/* 对称剪窗花 */
+function gameCut(){
+ window._cut=new Set();
+ stageGame("对称剪窗花","点一点，剪出四面对称的窗花","#C05038","#C79A3B",
+  mascotSay("在左上小格里点一点，其他三边会一起变！剪好后可以保存作品。")+
+  `<div class="cutwrap"><div class="cutgrid" id="cutgrid"></div></div>
+   <div class="row" style="margin-top:14px">
+    <button class="btn ghost" onclick="cutRandom()">随机花样</button>
+    <button class="btn ghost" onclick="gameCut()">清空重剪</button>
+    <button class="btn" onclick="cutSave()">保存窗花</button>
+   </div><div class="feedback" id="fb">已剪 0 处</div>`);
+ cutRender();
+}
+function cutRender(){
+ const g=$("#cutgrid");if(!g)return;let h="";
+ for(let y=0;y<8;y++)for(let x=0;x<8;x++){
+  const key=Math.min(x,7-x)+","+Math.min(y,7-y);
+  h+=`<button class="${window._cut.has(key)?"on":""}" onclick="cutTap(${Math.min(x,7-x)},${Math.min(y,7-y)})" aria-label="剪纸格"></button>`;
+ }
+ g.innerHTML=h;$("#fb").textContent=`已剪 ${window._cut.size} 处`;
+}
+function cutTap(x,y){const k=x+","+y;sfx.pop();
+ window._cut.has(k)?window._cut.delete(k):window._cut.add(k);cutRender();}
+function cutRandom(){window._cut=new Set();sfx.roll();
+ for(let i=0;i<9;i++)window._cut.add((Math.random()*4|0)+","+(Math.random()*4|0));cutRender();}
+function cutSave(){
+ const c=document.createElement("canvas");c.width=c.height=800;const x=c.getContext("2d");
+ x.fillStyle="#F7F3EB";x.fillRect(0,0,800,800);x.fillStyle="#C05038";
+ x.fillRect(60,60,680,680);x.fillStyle="#F7F3EB";
+ for(let j=0;j<8;j++)for(let i=0;i<8;i++){
+  const k=Math.min(i,7-i)+","+Math.min(j,7-j);
+  if(window._cut.has(k)){x.beginPath();x.arc(60+i*85+42,60+j*85+42,30,0,7);x.fill();}
+ }
+ c.toBlob(b=>{saveBlob(b,"我的对称窗花.png");sfx.win();confetti(26);toast("窗花已保存");});
+}
+/* 表情变变变 */
+const FACES=[["开心","弯弯眼","上扬眉","大笑嘴"],["惊讶","圆圆眼","高高眉","圆圆嘴"],
+ ["难过","垂垂眼","八字眉","下弯嘴"],["勇敢","坚定眼","平直眉","抿紧嘴"]];
+function gameFace(){
+ const target=FACES[Math.random()*FACES.length|0];
+ window._face={target,pick:{}};
+ stageGame("表情变变变","拼出目标表情","#C97B92","#C79A3B",
+  mascotSay(`请拼出「<b>${target[0]}</b>」的表情：选眼睛、眉毛和嘴巴。`)+
+  `<div class="facebox" id="facebox"></div>
+   ${[["眼睛",1],["眉毛",2],["嘴巴",3]].map(([label,idx])=>
+    `<label class="f">${label}</label><div class="faceopts">${
+      FACES.map(f=>`<button data-part="${idx}" onclick="facePick(${idx},'${f[idx]}',this)">${f[idx]}</button>`).join("")
+    }</div>`).join("")}
+   <button class="bigbtn" style="background:#C05038" onclick="faceCheck()">完成啦</button>
+   <div class="feedback" id="fb"></div>`);
+ faceRender();
+}
+function faceRender(){
+ const p=window._face.pick;
+ const eyes=p[1]==="圆圆眼"?'<circle cx="37" cy="50" r="6" fill="#22303A"/><circle cx="63" cy="50" r="6" fill="#22303A"/>'
+  :p[1]==="垂垂眼"?'<path d="M30 52c5 4 10 4 14 0M56 52c5 4 10 4 14 0" fill="none" stroke="#22303A" stroke-width="3.4" stroke-linecap="round"/>'
+  :p[1]==="坚定眼"?'<path d="M30 50h14M56 50h14" stroke="#22303A" stroke-width="4" stroke-linecap="round"/>'
+  :'<path d="M30 52c5-6 10-6 14 0M56 52c5-6 10-6 14 0" fill="none" stroke="#22303A" stroke-width="3.4" stroke-linecap="round"/>';
+ const brows=p[2]==="高高眉"?'<path d="M30 34c5-4 10-4 14 0M56 34c5-4 10-4 14 0" fill="none" stroke="#22303A" stroke-width="3.4" stroke-linecap="round"/>'
+  :p[2]==="八字眉"?'<path d="M30 38l14-6M70 38L56 32" stroke="#22303A" stroke-width="3.4" stroke-linecap="round"/>'
+  :p[2]==="平直眉"?'<path d="M30 38h14M56 38h14" stroke="#22303A" stroke-width="3.4" stroke-linecap="round"/>'
+  :'<path d="M30 40c5-3 10-3 14 0M56 40c5-3 10-3 14 0" fill="none" stroke="#22303A" stroke-width="3.4" stroke-linecap="round"/>';
+ const mouth=p[3]==="圆圆嘴"?'<circle cx="50" cy="68" r="7" fill="#8A4A3A"/>'
+  :p[3]==="下弯嘴"?'<path d="M38 72c7-6 17-6 24 0" fill="none" stroke="#22303A" stroke-width="3.4" stroke-linecap="round"/>'
+  :p[3]==="抿紧嘴"?'<path d="M39 68h22" stroke="#22303A" stroke-width="4" stroke-linecap="round"/>'
+  :'<path d="M36 64c8 9 20 9 28 0-3 10-25 10-28 0z" fill="#8A4A3A"/>';
+ $("#facebox").innerHTML=`<svg viewBox="0 0 100 100"><circle cx="50" cy="54" r="37" fill="#FBE3C2" stroke="#22303A" stroke-width="3"/>${brows}${eyes}${mouth}<circle cx="27" cy="62" r="5.4" fill="#E8A08A" opacity=".85"/><circle cx="73" cy="62" r="5.4" fill="#E8A08A" opacity=".85"/></svg>`;
+}
+function facePick(idx,val,btn){
+ window._face.pick[idx]=val;sfx.pop();
+ document.querySelectorAll(`.faceopts button[data-part="${idx}"]`).forEach(b=>b.classList.toggle("on",b===btn));
+ faceRender();
+}
+function faceCheck(){
+ const t=window._face.target,p=window._face.pick;
+ if(p[1]===t[1]&&p[2]===t[2]&&p[3]===t[3]){
+  sfx.win();confetti(30);$("#fb").innerHTML=`太棒了，这就是「${t[0]}」！ <button class="btn green" onclick="gameFace()">再来一个</button>`;
+ }else{sfx.bad();$("#fb").textContent="还差一点，看看眉毛、眼睛、嘴巴哪里不一样。";}
+}
+/* 文具回家 */
+const SORT_ITEMS=[["铅笔","书写"],["橡皮","书写"],["尺子","书写"],["剪刀","手工"],["胶棒","手工"],["彩纸","手工"],["画笔","绘画"],["颜料","绘画"],["调色盘","绘画"]];
+function gameSort(score=0,round=1){
+ if(round>8){stageGame("文具回家","分类完成","#3E7D64","#C79A3B",
+   mascotSay(`你送对了 <b>${score} / 8</b> 件文具，收纳小达人！`)+
+   `<button class="bigbtn" style="background:#3E7D64" onclick="gameSort()">再玩一次</button>`);
+  if(score>=7){sfx.win();confetti(34);}return;}
+ const item=SORT_ITEMS[Math.random()*SORT_ITEMS.length|0];
+ window._sort={item,score,round};
+ stageGame("文具回家",`第 ${round} / 8 件 · 已送对 ${score} 件`,"#3E7D64","#C79A3B",
+  mascotSay(`「<b>${item[0]}</b>」应该回哪个家？`)+
+  `<div class="sortitem">${ART.pencil}<b>${item[0]}</b></div>
+   <div class="bins">
+    <button onclick="sortAns('书写')">书写之家</button>
+    <button onclick="sortAns('手工')">手工之家</button>
+    <button onclick="sortAns('绘画')">绘画之家</button>
+   </div><div class="feedback" id="fb"></div>`);
+}
+function sortAns(v){const t=window._sort;if(!t)return;
+ if(v===t.item[1]){sfx.good();$("#fb").textContent="送对啦，文具回家了！";
+  setTimeout(()=>gameSort(t.score+1,t.round+1),900);}
+ else{sfx.bad();$("#fb").textContent="想一想，它平时是用来做什么的？";}}
+/* 路标大冒险：方向记忆 */
+const DIRS=[["↑","上"],["↓","下"],["←","左"],["→","右"]];
+function gameRoute(level=1){
+ const seq=Array.from({length:level+2},()=>Math.random()*4|0);
+ window._route={seq,idx:0,level,show:true};
+ stageGame("路标大冒险",`第 ${level} 关 · 记住 ${seq.length} 个方向`,"#2F6B9A","#3E7D64",
+  mascotSay("先看路标顺序，再按同样的顺序点方向键。")+
+  `<div class="routeseq" id="routeseq">准备…</div>
+   <div class="dirpad">
+    <span></span><button onclick="routeTap(0)">↑</button><span></span>
+    <button onclick="routeTap(2)">←</button><button onclick="routeTap(1)">↓</button><button onclick="routeTap(3)">→</button>
+   </div><div class="feedback" id="fb">仔细看…</div>`);
+ seq.forEach((d,i)=>setTimeout(()=>{
+  const e=$("#routeseq");if(!e)return;
+  e.textContent=DIRS[d][0];e.classList.remove("pop");void e.offsetWidth;e.classList.add("pop");beep(440+d*90,.14,"triangle");
+ },650*(i+1)));
+ setTimeout(()=>{const e=$("#routeseq"),f=$("#fb");if(!e)return;
+  e.textContent="?";f.textContent="轮到你啦，按顺序点方向键。";
+  if(window._route)window._route.show=false;},650*(seq.length+1));
+}
+function routeTap(d){
+ const t=window._route;if(!t||t.show)return;
+ if(d===t.seq[t.idx]){sfx.pop();t.idx++;
+  $("#routeseq").textContent=DIRS[d][0];
+  if(t.idx>=t.seq.length){sfx.win();confetti(26);
+   $("#fb").innerHTML=`过关！ <button class="btn green" onclick="gameRoute(${t.level+1})">下一关</button>`;}
+  else $("#fb").textContent=`对了 ${t.idx} / ${t.seq.length}，继续！`;
+ }else{sfx.bad();$("#fb").innerHTML=`顺序不对，再试一次。 <button class="btn blue" onclick="gameRoute(${t.level})">重新看</button>`;}
+}
+/* 江西寻宝 */
+const TREASURES=[["vase","青花瓷"],["crane","白鹤"],["lantern","红灯笼"],["pavilion","滕王阁"],["dolphin","江豚"],["kite","风筝"]];
+function gameTreasure(score=0,round=1){
+ const target=TREASURES[Math.random()*TREASURES.length|0];
+ const decoys=["fish","flower","star","sun","tree","boat","house","cloud","bird","tiger","whale","dragon"]
+  .sort(()=>Math.random()-.5).slice(0,11);
+ const cells=[target[0],...decoys].sort(()=>Math.random()-.5);
+ window._treasure={target,score,round,left:3};
+ stageGame("江西寻宝",`第 ${round} 轮 · 已找到 ${score} 件宝贝`,"#C79A3B","#3E7D64",
+  mascotSay(`宝藏地图上藏着「<b>${target[1]}</b>」，把它找出来！`)+
+  `<div class="findgrid treasuregrid">${cells.map(k=>
+    `<button onclick="treasureTap(this,'${k}')">${ART[k]}</button>`).join("")}</div>
+   <div class="feedback" id="fb">还有 3 次机会</div>`);
+}
+function treasureTap(btn,k){
+ const t=window._treasure;if(!t||btn.disabled)return;
+ if(k===t.target[0]){btn.classList.add("right");sfx.win();confetti(24);
+  $("#fb").innerHTML=`找到${t.target[1]}啦！ <button class="btn green" onclick="gameTreasure(${t.score+1},${t.round+1})">继续寻宝</button>`;}
+ else{btn.classList.add("wrong");btn.disabled=true;sfx.bad();t.left--;
+  $("#fb").textContent=t.left>0?`这不是${t.target[1]}，还有 ${t.left} 次机会`
+   :"机会用完啦，点「继续寻宝」换一张地图。";
+  if(t.left<=0)$("#fb").innerHTML+=` <button class="btn blue" onclick="gameTreasure(${t.score},${t.round+1})">继续寻宝</button>`;}
+}
+/* 龙舟节奏 */
+function gameDrum(level=1){
+ const beats=2+level;
+ window._drum={beats,taps:0,level,listening:true};
+ stageGame("龙舟节奏",`第 ${level} 关 · 听清鼓声次数`,"#C05038","#2F6B9A",
+  mascotSay("先听鼓手敲几下，再敲同样的次数，龙舟才能划得齐！")+
+  `<button class="drumbtn" id="drumbtn" onclick="drumTap()">${ART.drum}<b>敲鼓</b></button>
+   <div class="feedback" id="fb">听鼓声…</div>
+   <div class="row"><button class="btn ghost" onclick="gameDrum(${level})">再听一次</button>
+   <button class="btn" onclick="drumCheck()">敲完了</button></div>`);
+ for(let i=0;i<beats;i++)setTimeout(()=>{
+  const b=$("#drumbtn");if(!b)return;
+  b.classList.remove("pop");void b.offsetWidth;b.classList.add("pop");
+  beep(150,.22,"sine",.28);beep(90,.3,"triangle",.2);
+ },700*(i+1));
+ setTimeout(()=>{const f=$("#fb");if(f)f.textContent="轮到你敲啦！";
+  if(window._drum)window._drum.listening=false;},700*(beats+1));
+}
+function drumTap(){
+ const t=window._drum;if(!t||t.listening)return;
+ t.taps++;beep(150,.22,"sine",.28);
+ const b=$("#drumbtn");b.classList.remove("pop");void b.offsetWidth;b.classList.add("pop");
+ $("#fb").textContent=`已敲 ${t.taps} 下`;
+}
+function drumCheck(){
+ const t=window._drum;if(!t||t.listening)return;
+ if(t.taps===t.beats){sfx.win();confetti(30);
+  $("#fb").innerHTML=`节奏完全对上，龙舟冲刺！ <button class="btn green" onclick="gameDrum(${t.level+1})">下一关</button>`;}
+ else{sfx.bad();$("#fb").textContent=`敲了 ${t.taps} 下，和鼓声不一样，再听一次试试。`;t.taps=0;}
+}
+
+/* ===== iPhone：系统分享保存文件 / 安装引导 ===== */
+const _origSaveBlob = saveBlob;
+saveBlob = async function(blob, name){
+  const file = new File([blob], name, {type: blob.type || "application/octet-stream"});
+  if (navigator.canShare && navigator.canShare({files:[file]})) {
+    try { await navigator.share({files:[file], title:name}); return; }
+    catch(e){ if (e && e.name === "AbortError") return; }
+  }
+  _origSaveBlob(blob, name);
+};
+async function shareApp(){
+  const data = {title:"赣美艺术·教师工作台",
+    text:"赣美版二年级下册艺术：20 课课件、教案与课堂游戏，iPhone 可添加到主屏幕使用。",
+    url: location.href};
+  try { if (navigator.share) await navigator.share(data);
+        else { await navigator.clipboard.writeText(location.href); toast("链接已复制 📋"); } }
+  catch(e){}
+}
+function hideInstall(){
+  document.getElementById("installTip").classList.remove("on");
+  try{ localStorage.setItem("ganmei-ios-install-dismissed","1"); }catch(e){}
+}
+(function(){
+  const standalone = window.navigator.standalone === true ||
+    window.matchMedia("(display-mode: standalone)").matches;
+  const isIOS = /iPhone|iPad|iPod/.test(navigator.userAgent) ||
+    (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  let dismissed = false;
+  try{ dismissed = localStorage.getItem("ganmei-ios-install-dismissed") === "1"; }catch(e){}
+  if (isIOS && !standalone && !dismissed)
+    document.getElementById("installTip").classList.add("on");
+})();
+
+renderLessons();renderMats();
+if("serviceWorker" in navigator && location.protocol.startsWith("http"))
+ navigator.serviceWorker.register("sw.js").catch(()=>{});
+</script>
+</body>
+</html>

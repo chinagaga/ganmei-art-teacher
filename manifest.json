@@ -1,0 +1,31 @@
+{
+ "name": "赣美艺术·教师工作台",
+ "short_name": "赣美艺术",
+ "description": "赣美版二年级下册艺术：20 课课件、教案、课堂游戏与江西文化素材",
+ "lang": "zh-CN",
+ "start_url": ".",
+ "scope": ".",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#F7F3EB",
+ "theme_color": "#F7F3EB",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "apple-touch-icon.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  }
+ ]
+}
