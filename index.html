@@ -748,17 +748,18 @@ ${quiz}
 }
 function scriptHtml(L){
 return `<div class="card sec guide"><h3>授课逐字稿 · 40分钟照着上</h3>
-<p class="small">教师台词、预设学生回答、追问与应急预案齐全；可语音朗读跟读备课，也可复制下载打印带进课堂。</p>
+<p class="small">教师台词、预设学生回答、追问与应急预案齐全；下方是录制好的教师台词朗读（约4分钟），可跟读备课，也可复制下载打印带进课堂。</p>
 <div class="row">
-<button class="btn" onclick="speakScript(false)">朗读全文</button>
-<button class="btn green" onclick="speakScript(true)">只读教师台词</button>
+<button class="btn" onclick="playRecorded()">播放录制朗读</button>
+<button class="btn green" onclick="downloadAudio()">下载本课音频</button>
 </div>
+<audio id="scriptaudio" controls preload="none" style="width:100%;margin-top:10px" src="audio/lesson${String(L.no).padStart(2,"0")}.mp3"></audio>
 <div class="row" style="margin-top:10px">
 <button class="btn ghost" onclick="pauseSpeak()">暂停 / 继续</button>
 <button class="btn ghost" onclick="stopSpeak()">停止</button>
 <select onchange="setRate(this.value)" aria-label="朗读语速">
 <option value="0.8">慢速 0.8</option>
-<option value="0.95" selected>常速 0.95</option>
+<option value="1" selected>常速 1.0</option>
 <option value="1.15">快速 1.15</option>
 </select>
 </div>
@@ -795,42 +796,34 @@ function scriptSpeakText(L,teacherOnly){
  }
  return t.replace(/\n{2,}/g,"\n").trim();
 }
-function speakScript(teacherOnly){
- if(!("speechSynthesis" in window)){toast("当前浏览器不支持语音朗读");return;}
- stopSpeak();
- const text=scriptSpeakText(merged(cur),teacherOnly);
- _tts.chunks=text.match(/[^。！？\n]+[。！？]?/g).map(x=>x.trim()).filter(Boolean);
- _tts.i=0;_tts.playing=true;
- toast(teacherOnly?"开始朗读教师台词":"开始朗读逐字稿全文");
- speakNext();
-}
-function speakNext(){
- if(!_tts.playing||_tts.i>=_tts.chunks.length){
-  if(_tts.playing)toast("朗读完成");_tts.playing=false;return;}
- const u=new SpeechSynthesisUtterance(_tts.chunks[_tts.i]);
- u.lang="zh-CN";u.rate=_tts.rate;u.pitch=1.05;
- const voices=speechSynthesis.getVoices();
- const zh=voices.find(v=>/zh[-_]CN/i.test(v.lang)&&/Ting|Mei|普通话|中文/i.test(v.name))
-       ||voices.find(v=>/^zh/i.test(v.lang));
- if(zh)u.voice=zh;
- u.onend=()=>{_tts.i++;speakNext();};
- u.onerror=()=>{_tts.i++;speakNext();};
- speechSynthesis.speak(u);
+function playRecorded(){
+ const a=document.querySelector("#scriptaudio");if(!a)return;
+ a.playbackRate=_tts.rate===0.95?1:_tts.rate;
+ a.play();toast("播放录制朗读 · 教师台词");
  const st=document.querySelector("#ttsstate");
- if(st)st.textContent=`朗读中 ${_tts.i+1} / ${_tts.chunks.length} 句`;
+ if(st)st.textContent="录制朗读播放中（Mellow Saxophone 声音）";
+}
+function downloadAudio(){
+ const L=merged(cur);
+ const a=document.createElement("a");
+ a.href="audio/lesson"+String(L.no).padStart(2,"0")+".mp3";
+ a.download="第"+L.no+"课-"+L.title+"-逐字稿朗读.mp3";
+ document.body.appendChild(a);a.click();a.remove();toast("本课音频开始下载");
 }
 function pauseSpeak(){
- if(!("speechSynthesis" in window))return;
- if(speechSynthesis.speaking&&!speechSynthesis.paused){speechSynthesis.pause();toast("已暂停");}
- else if(speechSynthesis.paused){speechSynthesis.resume();toast("继续朗读");}
+ const a=document.querySelector("#scriptaudio");if(!a)return;
+ if(a.paused){a.play();toast("继续播放");}else{a.pause();toast("已暂停");}
 }
 function stopSpeak(){
- _tts.playing=false;
- if("speechSynthesis" in window)speechSynthesis.cancel();
+ const a=document.querySelector("#scriptaudio");
+ if(a){a.pause();a.currentTime=0;}
  const st=document.querySelector("#ttsstate");
  if(st)st.textContent="";
 }
-function setRate(r){_tts.rate=parseFloat(r);toast("语速 "+r+" 倍（下一句生效）");}
+function setRate(r){_tts.rate=parseFloat(r);
+ const a=document.querySelector("#scriptaudio");
+ if(a)a.playbackRate=_tts.rate;
+ toast("播放速度 "+r+" 倍");}
 
 function openLesson(no){
  cur=DATA.lessons.find(l=>l.no===no);
