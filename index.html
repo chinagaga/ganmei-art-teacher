@@ -510,6 +510,20 @@ nav.tabs button.on b svg{background:#FBEED3;box-shadow:inset 0 0 0 1px #E8D9B4}
 .speedbar .sp.on small{color:#C79A3B}
 .speedbar .sp.on::after{background:#C79A3B}
 .speedbar .sp:active{background:#EFE7D6}
+
+/* 保存文件弹层 */
+.savemask{position:fixed;inset:0;background:rgba(34,48,58,.45);display:none;align-items:flex-end;justify-content:center;z-index:99}
+.savemask.on{display:flex}
+.savebox{background:#FDFBF7;width:100%;max-width:520px;border-radius:5px 5px 0 0;padding:22px 20px calc(20px + env(safe-area-inset-bottom));
+ box-shadow:0 -8px 30px rgba(34,48,58,.25);border-top:3px solid #C79A3B}
+.savebox h3{margin:0 0 6px;font-size:18px;letter-spacing:.12em;color:#22303A}
+.savebox .fname{font-size:13px;color:#7C7668;word-break:break-all;margin-bottom:16px;line-height:1.6}
+.savebox .big{width:100%;min-height:54px;border-radius:5px;border:1px solid #1F4A6E;background:#2F6B9A;color:#fff;
+ font-family:inherit;font-size:16px;font-weight:700;letter-spacing:.18em;cursor:pointer;
+ box-shadow:0 3px 0 #1F4A6E,0 7px 14px rgba(31,74,110,.28),inset 0 1px 0 rgba(255,255,255,.4)}
+.savebox .big:active{transform:translateY(3px);box-shadow:0 0 0 #1F4A6E}
+.savebox .cancel{width:100%;min-height:48px;margin-top:10px;border-radius:5px;border:1px solid #DDD3BF;background:transparent;
+ font-family:inherit;font-size:15px;letter-spacing:.18em;color:#7C7668;cursor:pointer}
 </style>
 </head>
 <body>
@@ -895,10 +909,8 @@ function planText(){
  return `# 第${L.no}课 ${L.title} 教学设计\n\n单元：${L.unit}｜艺术实践：${L.practice}\n对标2022版义务教育艺术课程标准\n\n## 趣味导入\n${L.hook}\n\n## 知识点\n${L.focus}\n\n## 欣赏名作\n${L.famous}\n\n## 江西文化连接\n${L.jiangxi}\n\n## 课堂小游戏：${L.game}\n${L.game_rule}\n\n## 创作任务\n${L.task}\n\n## 材料准备\n${L.materials}\n\n## 跨学科\n${L.cross}\n\n## 课堂口令\n${L.chant}\n\n## 集星奖励\n${L.reward}\n${L.note?`\n## 教师思路笔记\n${L.note}\n`:""}`+teacherGuideText(L)+"\n"+scriptText(L);
 }
 function downloadPlan(){
- const a=document.createElement("a");
- a.href=URL.createObjectURL(new Blob([planText()],{type:"text/markdown;charset=utf-8"}));
- a.download=`第${cur.no}课-${merged(cur).title}-教案.md`;a.click();toast("教案已下载 ⬇");
-}
+ saveBlob(new Blob([planText()],{type:"text/markdown;charset=utf-8"}),
+  "第"+cur.no+"课-"+merged(cur).title+"-教案.md");}
 async function copyPlan(){try{await navigator.clipboard.writeText(planText());toast("教案已复制 📋")}catch(e){toast("复制失败，请用下载教案")}}
 
 /* ---------- 游戏 v2：国风插画素材 + 闯关玩法 ---------- */
@@ -1585,13 +1597,12 @@ function saveBlob(blob,name){const a=document.createElement("a");
  setTimeout(()=>URL.revokeObjectURL(a.href),4000)}
 function downloadPptx(){saveBlob(pptxBlob(cur),`第${cur.no}课-${merged(cur).title}-课件.pptx`);
  sfx.win();toast("PPT 已生成 ⬇")}
-async function downloadAllPptx(){
- toast("正在生成全册 20 课 PPT…");
- for(const L of DATA.lessons){
-  saveBlob(pptxBlob(L),`第${String(L.no).padStart(2,"0")}课-${merged(L).title}-课件.pptx`);
-  await new Promise(r=>setTimeout(r,450));
- }
- sfx.win();confetti();toast("全册 20 课 PPT 已生成 ✅");
+function downloadAllPptx(){
+ const files=DATA.lessons.map(L=>new File([pptxBlob(L)],
+  "第"+String(L.no).padStart(2,"0")+"课-"+merged(L).title+"-课件.pptx",
+  {type:"application/vnd.openxmlformats-officedocument.presentationml.presentation"}));
+ if(_isIOS()){showSave(files,"全册 20 课 PPT 已生成");}
+ else{files.forEach((f,i)=>setTimeout(()=>_origSaveBlob(f,f.name),i*450));}
 }
 
 /* ---------- 完整教案（对标桌面版国家级参赛规格） ---------- */
@@ -2005,13 +2016,29 @@ function drumCheck(){
 
 /* ===== iPhone：系统分享保存文件 / 安装引导 ===== */
 const _origSaveBlob = saveBlob;
-saveBlob = async function(blob, name){
-  const file = new File([blob], name, {type: blob.type || "application/octet-stream"});
-  if (navigator.canShare && navigator.canShare({files:[file]})) {
-    try { await navigator.share({files:[file], title:name}); return; }
-    catch(e){ if (e && e.name === "AbortError") return; }
-  }
-  _origSaveBlob(blob, name);
+let _pendingFiles=[];
+function _isIOS(){return /iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);}
+function showSave(files,title){
+ _pendingFiles=files;
+ document.getElementById("savetitle").textContent=title||"文件已生成";
+ document.getElementById("savefname").textContent=files.length>1?("共 "+files.length+" 个文件："+files[0].name+" 等"):files[0].name;
+ document.getElementById("savemask").classList.add("on");
+}
+function closeSave(){document.getElementById("savemask").classList.remove("on");_pendingFiles=[];}
+document.getElementById("savebtn").addEventListener("click",async()=>{
+ const files=_pendingFiles;if(!files.length)return;
+ if(navigator.canShare&&navigator.canShare({files})){
+  try{await navigator.share({files,title:files[0].name});closeSave();return;}
+  catch(e){if(e&&e.name==="AbortError")return;}
+ }
+ // 兜底：逐个打开文件，用户在预览页分享保存
+ for(const f of files){const u=URL.createObjectURL(f);window.open(u,"_blank");}
+ closeSave();
+});
+saveBlob = function(blob,name){
+ const file=new File([blob],name,{type:blob.type||"application/octet-stream"});
+ if(_isIOS()){showSave([file]);return;}
+ _origSaveBlob(blob,name);
 };
 async function shareApp(){
   const data = {title:"赣美艺术·教师工作台",
@@ -2040,5 +2067,11 @@ renderLessons();renderMats();
 if("serviceWorker" in navigator && location.protocol.startsWith("http"))
  navigator.serviceWorker.register("sw.js").catch(()=>{});
 </script>
+<div class="savemask" id="savemask"><div class="savebox">
+<h3 id="savetitle">文件已生成</h3>
+<div class="fname" id="savefname"></div>
+<button class="big" id="savebtn">保存到「文件」</button>
+<button class="cancel" onclick="closeSave()">取消</button>
+</div></div>
 </body>
 </html>
