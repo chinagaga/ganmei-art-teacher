@@ -483,6 +483,33 @@ nav.tabs button.on b svg{background:#FBEED3;box-shadow:inset 0 0 0 1px #E8D9B4}
 .scriptbox pre{white-space:pre-wrap;font:inherit;line-height:1.8;margin:0;
  padding:0 14px 14px;color:#4A4438;max-height:60vh;overflow:auto}
 
+
+/* 播放控制 · 雅致纸面按键 */
+.playerbar{display:flex;gap:12px;margin-top:14px}
+.phys{flex:1;min-height:54px;border-radius:5px;border:1px solid #DDD3BF;background:#FDFBF7;
+ font-family:inherit;font-size:15px;font-weight:600;letter-spacing:.22em;color:#22303A;cursor:pointer;
+ display:flex;align-items:center;justify-content:center;gap:10px;
+ box-shadow:0 2px 0 #E4DAC6,0 6px 14px rgba(34,48,58,.07),inset 0 1px 0 #FFFFFF;
+ transition:transform .07s ease,box-shadow .07s ease,border-color .07s ease;
+ -webkit-tap-highlight-color:transparent;user-select:none}
+.phys:active{transform:translateY(2px);box-shadow:0 0 0 #E4DAC6,0 2px 6px rgba(34,48,58,.09),inset 0 2px 5px rgba(34,48,58,.06)}
+.phys .seal{width:26px;height:26px;border-radius:5px;display:flex;align-items:center;justify-content:center;
+ font-size:10px;color:#fff;letter-spacing:0;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 1px 3px rgba(34,48,58,.18)}
+.phys.pause .seal{background:#C79A3B}
+.phys.stop .seal{background:#C05038}
+.phys.pause{border-color:#E3D2A8}.phys.stop{border-color:#E8C4BA}
+.speedbar{display:flex;margin-top:12px;border:1px solid #DDD3BF;border-radius:5px;background:#FDFBF7;
+ box-shadow:inset 0 1px 0 #FFFFFF,0 4px 10px rgba(34,48,58,.05);overflow:hidden}
+.speedbar .sp{flex:1;min-height:50px;border:none;background:transparent;cursor:pointer;position:relative;
+ font-family:inherit;font-size:15px;font-weight:600;letter-spacing:.06em;color:#9A927E;
+ transition:color .1s ease,background .1s ease;-webkit-tap-highlight-color:transparent}
+.speedbar .sp+.sp{border-left:1px solid #EDE4D2}
+.speedbar .sp small{display:block;font-size:10px;font-weight:600;letter-spacing:.34em;margin-top:2px;color:#B4AB94}
+.speedbar .sp::after{content:"";position:absolute;left:22%;right:22%;bottom:6px;height:2px;border-radius:5px;background:transparent;transition:background .1s ease}
+.speedbar .sp.on{color:#1F4A6E;background:#F1EAD9}
+.speedbar .sp.on small{color:#C79A3B}
+.speedbar .sp.on::after{background:#C79A3B}
+.speedbar .sp:active{background:#EFE7D6}
 </style>
 </head>
 <body>
@@ -754,14 +781,14 @@ return `<div class="card sec guide"><h3>授课逐字稿 · 40分钟照着上</h3
 <button class="btn green" onclick="downloadAudio()">下载本课音频</button>
 </div>
 <audio id="scriptaudio" controls preload="none" style="width:100%;margin-top:10px" src="audio/lesson${String(L.no).padStart(2,"0")}.mp3"></audio>
-<div class="row" style="margin-top:10px">
-<button class="btn ghost" onclick="pauseSpeak()">暂停 / 继续</button>
-<button class="btn ghost" onclick="stopSpeak()">停止</button>
-<select onchange="setRate(this.value)" aria-label="朗读语速">
-<option value="0.8">慢速 0.8</option>
-<option value="1" selected>常速 1.0</option>
-<option value="1.15">快速 1.15</option>
-</select>
+<div class="playerbar">
+<button class="phys pause" id="pausebtn" onclick="pauseSpeak()"><span class="seal" id="pauseico">❚❚</span><span id="pauselabel">暂停</span></button>
+<button class="phys stop" onclick="stopSpeak()"><span class="seal">■</span><span>停止</span></button>
+</div>
+<div class="speedbar" role="group" aria-label="播放速度">
+<button class="sp" data-rate="0.8" onclick="setRate(0.8,this)">0.8<small>慢速</small></button>
+<button class="sp on" data-rate="1" onclick="setRate(1,this)">1.0<small>常速</small></button>
+<button class="sp" data-rate="1.15" onclick="setRate(1.15,this)">1.15<small>快速</small></button>
 </div>
 <div class="small" id="ttsstate" style="margin-top:8px"></div>
 <div class="row" style="margin-top:10px">
@@ -812,15 +839,20 @@ function downloadAudio(){
 }
 function pauseSpeak(){
  const a=document.querySelector("#scriptaudio");if(!a)return;
- if(a.paused){a.play();toast("继续播放");}else{a.pause();toast("已暂停");}
+ const ico=document.querySelector("#pauseico"),lab=document.querySelector("#pauselabel");
+ if(a.paused){a.play();toast("继续播放");if(ico)ico.textContent="❚❚";if(lab)lab.textContent="暂停";}
+ else{a.pause();toast("已暂停");if(ico)ico.textContent="▶";if(lab)lab.textContent="继续";}
 }
 function stopSpeak(){
  const a=document.querySelector("#scriptaudio");
  if(a){a.pause();a.currentTime=0;}
+ const ico=document.querySelector("#pauseico"),lab=document.querySelector("#pauselabel");
+ if(ico)ico.textContent="❚❚";if(lab)lab.textContent="暂停";
  const st=document.querySelector("#ttsstate");
  if(st)st.textContent="";
 }
-function setRate(r){_tts.rate=parseFloat(r);
+function setRate(r,el){_tts.rate=parseFloat(r);
+ document.querySelectorAll(".speedbar .sp").forEach(b=>b.classList.toggle("on",parseFloat(b.dataset.rate)===_tts.rate));
  const a=document.querySelector("#scriptaudio");
  if(a)a.playbackRate=_tts.rate;
  toast("播放速度 "+r+" 倍");}
